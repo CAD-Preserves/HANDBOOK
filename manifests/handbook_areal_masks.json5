@@ -182,7 +182,7 @@
       "id": "prehistoric_neolithic_mena_iran",
       "domain": [
         -10000,
-        -3200
+        -539
       ],
       "domain_group": "sites_handbook_mena",
       "json5_path": "histmap/1.data_raw/population_regional/HANDBOOK/1.prehistory_antiquity/1.prehistoric_neolithic_mena_iran/prehistoric_neolithic_mena_iran.json5",
