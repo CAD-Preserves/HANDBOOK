@@ -1,0 +1,900 @@
+{
+  "region": "HANDBOOK",
+  "schema_version": "3.0_attested_subadmin",
+  "years": [
+    {
+      "year": -3000,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2900,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2800,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2700,
+      "units": 32,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2600,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2500,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2400,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2300,
+      "units": 31,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2200,
+      "units": 38,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2100,
+      "units": 37,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -2000,
+      "units": 36,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1900,
+      "units": 34,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1800,
+      "units": 43,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1700,
+      "units": 44,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1600,
+      "units": 44,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1500,
+      "units": 41,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1400,
+      "units": 39,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1300,
+      "units": 39,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1200,
+      "units": 41,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1100,
+      "units": 59,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -1000,
+      "units": 51,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -900,
+      "units": 51,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -800,
+      "units": 52,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -700,
+      "units": 98,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -600,
+      "units": 70,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -500,
+      "units": 66,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -400,
+      "units": 68,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -300,
+      "units": 83,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -200,
+      "units": 88,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": -100,
+      "units": 90,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 0,
+      "units": 74,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 100,
+      "units": 51,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 200,
+      "units": 53,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 300,
+      "units": 84,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 400,
+      "units": 86,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 500,
+      "units": 104,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 600,
+      "units": 110,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 700,
+      "units": 53,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 800,
+      "units": 61,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 900,
+      "units": 74,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1000,
+      "units": 98,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1100,
+      "units": 86,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1200,
+      "units": 74,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1300,
+      "units": 110,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1400,
+      "units": 106,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1500,
+      "units": 105,
+      "enumerated": 0,
+      "total_pop": 0
+    },
+    {
+      "year": 1600,
+      "units": 72,
+      "enumerated": 22,
+      "total_pop": 15799330
+    },
+    {
+      "year": 1700,
+      "units": 76,
+      "enumerated": 22,
+      "total_pop": 16316170
+    },
+    {
+      "year": 1710,
+      "units": 81,
+      "enumerated": 25,
+      "total_pop": 15527032
+    },
+    {
+      "year": 1720,
+      "units": 83,
+      "enumerated": 25,
+      "total_pop": 15356255
+    },
+    {
+      "year": 1730,
+      "units": 81,
+      "enumerated": 25,
+      "total_pop": 15201498
+    },
+    {
+      "year": 1740,
+      "units": 81,
+      "enumerated": 25,
+      "total_pop": 15061911
+    },
+    {
+      "year": 1750,
+      "units": 87,
+      "enumerated": 25,
+      "total_pop": 14936699
+    },
+    {
+      "year": 1760,
+      "units": 88,
+      "enumerated": 25,
+      "total_pop": 14825112
+    },
+    {
+      "year": 1770,
+      "units": 88,
+      "enumerated": 25,
+      "total_pop": 14726446
+    },
+    {
+      "year": 1780,
+      "units": 87,
+      "enumerated": 25,
+      "total_pop": 14640040
+    },
+    {
+      "year": 1790,
+      "units": 87,
+      "enumerated": 25,
+      "total_pop": 14565273
+    },
+    {
+      "year": 1800,
+      "units": 92,
+      "enumerated": 27,
+      "total_pop": 14628719
+    },
+    {
+      "year": 1810,
+      "units": 119,
+      "enumerated": 27,
+      "total_pop": 15162517
+    },
+    {
+      "year": 1820,
+      "units": 119,
+      "enumerated": 27,
+      "total_pop": 15752602
+    },
+    {
+      "year": 1830,
+      "units": 123,
+      "enumerated": 27,
+      "total_pop": 16405850
+    },
+    {
+      "year": 1840,
+      "units": 121,
+      "enumerated": 27,
+      "total_pop": 17633140
+    },
+    {
+      "year": 1850,
+      "units": 101,
+      "enumerated": 27,
+      "total_pop": 19020288
+    },
+    {
+      "year": 1860,
+      "units": 102,
+      "enumerated": 42,
+      "total_pop": 30309382
+    },
+    {
+      "year": 1870,
+      "units": 101,
+      "enumerated": 47,
+      "total_pop": 33691908
+    },
+    {
+      "year": 1880,
+      "units": 116,
+      "enumerated": 57,
+      "total_pop": 46309726
+    },
+    {
+      "year": 1890,
+      "units": 111,
+      "enumerated": 57,
+      "total_pop": 49806746
+    },
+    {
+      "year": 1900,
+      "units": 107,
+      "enumerated": 62,
+      "total_pop": 55363689
+    },
+    {
+      "year": 1910,
+      "units": 108,
+      "enumerated": 62,
+      "total_pop": 60895216
+    },
+    {
+      "year": 1920,
+      "units": 191,
+      "enumerated": 140,
+      "total_pop": 64968809
+    },
+    {
+      "year": 1930,
+      "units": 190,
+      "enumerated": 128,
+      "total_pop": 60756304
+    },
+    {
+      "year": 1940,
+      "units": 210,
+      "enumerated": 149,
+      "total_pop": 76080662
+    },
+    {
+      "year": 1950,
+      "units": 258,
+      "enumerated": 177,
+      "total_pop": 101575874
+    },
+    {
+      "year": 1951,
+      "units": 258,
+      "enumerated": 177,
+      "total_pop": 103249748
+    },
+    {
+      "year": 1952,
+      "units": 258,
+      "enumerated": 177,
+      "total_pop": 104117050
+    },
+    {
+      "year": 1953,
+      "units": 259,
+      "enumerated": 178,
+      "total_pop": 105208046
+    },
+    {
+      "year": 1954,
+      "units": 261,
+      "enumerated": 180,
+      "total_pop": 106677118
+    },
+    {
+      "year": 1955,
+      "units": 261,
+      "enumerated": 180,
+      "total_pop": 107723307
+    },
+    {
+      "year": 1956,
+      "units": 261,
+      "enumerated": 180,
+      "total_pop": 108821502
+    },
+    {
+      "year": 1957,
+      "units": 262,
+      "enumerated": 181,
+      "total_pop": 111936188
+    },
+    {
+      "year": 1958,
+      "units": 266,
+      "enumerated": 197,
+      "total_pop": 117675229
+    },
+    {
+      "year": 1959,
+      "units": 266,
+      "enumerated": 197,
+      "total_pop": 119920825
+    },
+    {
+      "year": 1960,
+      "units": 269,
+      "enumerated": 199,
+      "total_pop": 125863999
+    },
+    {
+      "year": 1961,
+      "units": 270,
+      "enumerated": 200,
+      "total_pop": 129589982
+    },
+    {
+      "year": 1962,
+      "units": 281,
+      "enumerated": 206,
+      "total_pop": 131008513
+    },
+    {
+      "year": 1963,
+      "units": 288,
+      "enumerated": 219,
+      "total_pop": 137274566
+    },
+    {
+      "year": 1964,
+      "units": 289,
+      "enumerated": 220,
+      "total_pop": 141478295
+    },
+    {
+      "year": 1965,
+      "units": 289,
+      "enumerated": 220,
+      "total_pop": 144944054
+    },
+    {
+      "year": 1966,
+      "units": 290,
+      "enumerated": 221,
+      "total_pop": 149537514
+    },
+    {
+      "year": 1967,
+      "units": 292,
+      "enumerated": 221,
+      "total_pop": 153189950
+    },
+    {
+      "year": 1968,
+      "units": 292,
+      "enumerated": 225,
+      "total_pop": 157218189
+    },
+    {
+      "year": 1969,
+      "units": 294,
+      "enumerated": 229,
+      "total_pop": 162358304
+    },
+    {
+      "year": 1970,
+      "units": 293,
+      "enumerated": 229,
+      "total_pop": 166375031
+    },
+    {
+      "year": 1971,
+      "units": 293,
+      "enumerated": 229,
+      "total_pop": 170408508
+    },
+    {
+      "year": 1972,
+      "units": 293,
+      "enumerated": 233,
+      "total_pop": 175088326
+    },
+    {
+      "year": 1973,
+      "units": 302,
+      "enumerated": 240,
+      "total_pop": 183037586
+    },
+    {
+      "year": 1974,
+      "units": 334,
+      "enumerated": 275,
+      "total_pop": 200447734
+    },
+    {
+      "year": 1975,
+      "units": 335,
+      "enumerated": 275,
+      "total_pop": 203909540
+    },
+    {
+      "year": 1976,
+      "units": 342,
+      "enumerated": 280,
+      "total_pop": 208422907
+    },
+    {
+      "year": 1977,
+      "units": 343,
+      "enumerated": 281,
+      "total_pop": 220173295
+    },
+    {
+      "year": 1978,
+      "units": 343,
+      "enumerated": 281,
+      "total_pop": 223700812
+    },
+    {
+      "year": 1979,
+      "units": 343,
+      "enumerated": 281,
+      "total_pop": 227428680
+    },
+    {
+      "year": 1980,
+      "units": 345,
+      "enumerated": 295,
+      "total_pop": 248412864
+    },
+    {
+      "year": 1981,
+      "units": 347,
+      "enumerated": 310,
+      "total_pop": 255232820
+    },
+    {
+      "year": 1982,
+      "units": 348,
+      "enumerated": 329,
+      "total_pop": 272335029
+    },
+    {
+      "year": 1983,
+      "units": 351,
+      "enumerated": 335,
+      "total_pop": 279817038
+    },
+    {
+      "year": 1984,
+      "units": 380,
+      "enumerated": 363,
+      "total_pop": 291727861
+    },
+    {
+      "year": 1985,
+      "units": 383,
+      "enumerated": 366,
+      "total_pop": 298862123
+    },
+    {
+      "year": 1986,
+      "units": 383,
+      "enumerated": 366,
+      "total_pop": 305100291
+    },
+    {
+      "year": 1987,
+      "units": 383,
+      "enumerated": 368,
+      "total_pop": 313622220
+    },
+    {
+      "year": 1988,
+      "units": 383,
+      "enumerated": 370,
+      "total_pop": 320498458
+    },
+    {
+      "year": 1989,
+      "units": 387,
+      "enumerated": 375,
+      "total_pop": 327899116
+    },
+    {
+      "year": 1990,
+      "units": 389,
+      "enumerated": 377,
+      "total_pop": 334979349
+    },
+    {
+      "year": 1991,
+      "units": 389,
+      "enumerated": 377,
+      "total_pop": 341450383
+    },
+    {
+      "year": 1992,
+      "units": 474,
+      "enumerated": 455,
+      "total_pop": 345531446
+    },
+    {
+      "year": 1993,
+      "units": 475,
+      "enumerated": 456,
+      "total_pop": 352716824
+    },
+    {
+      "year": 1994,
+      "units": 483,
+      "enumerated": 464,
+      "total_pop": 358726802
+    },
+    {
+      "year": 1995,
+      "units": 491,
+      "enumerated": 472,
+      "total_pop": 364556518
+    },
+    {
+      "year": 1996,
+      "units": 493,
+      "enumerated": 474,
+      "total_pop": 375462735
+    },
+    {
+      "year": 1997,
+      "units": 495,
+      "enumerated": 476,
+      "total_pop": 377591497
+    },
+    {
+      "year": 1998,
+      "units": 497,
+      "enumerated": 478,
+      "total_pop": 395269536
+    },
+    {
+      "year": 1999,
+      "units": 498,
+      "enumerated": 479,
+      "total_pop": 402924465
+    },
+    {
+      "year": 2000,
+      "units": 499,
+      "enumerated": 480,
+      "total_pop": 410833026
+    },
+    {
+      "year": 2001,
+      "units": 499,
+      "enumerated": 481,
+      "total_pop": 417490693
+    },
+    {
+      "year": 2002,
+      "units": 499,
+      "enumerated": 482,
+      "total_pop": 424254953
+    },
+    {
+      "year": 2003,
+      "units": 501,
+      "enumerated": 484,
+      "total_pop": 431359338
+    },
+    {
+      "year": 2004,
+      "units": 504,
+      "enumerated": 487,
+      "total_pop": 440138732
+    },
+    {
+      "year": 2005,
+      "units": 505,
+      "enumerated": 487,
+      "total_pop": 447621543
+    },
+    {
+      "year": 2006,
+      "units": 505,
+      "enumerated": 487,
+      "total_pop": 455499201
+    },
+    {
+      "year": 2007,
+      "units": 505,
+      "enumerated": 487,
+      "total_pop": 463619912
+    },
+    {
+      "year": 2008,
+      "units": 505,
+      "enumerated": 487,
+      "total_pop": 471445684
+    },
+    {
+      "year": 2009,
+      "units": 506,
+      "enumerated": 488,
+      "total_pop": 479728574
+    },
+    {
+      "year": 2010,
+      "units": 507,
+      "enumerated": 489,
+      "total_pop": 489816398
+    },
+    {
+      "year": 2011,
+      "units": 509,
+      "enumerated": 491,
+      "total_pop": 497712047
+    },
+    {
+      "year": 2012,
+      "units": 511,
+      "enumerated": 493,
+      "total_pop": 509419463
+    },
+    {
+      "year": 2013,
+      "units": 512,
+      "enumerated": 494,
+      "total_pop": 518548800
+    },
+    {
+      "year": 2014,
+      "units": 513,
+      "enumerated": 495,
+      "total_pop": 529154886
+    },
+    {
+      "year": 2015,
+      "units": 598,
+      "enumerated": 580,
+      "total_pop": 538832075
+    },
+    {
+      "year": 2016,
+      "units": 598,
+      "enumerated": 580,
+      "total_pop": 548202746
+    },
+    {
+      "year": 2017,
+      "units": 618,
+      "enumerated": 599,
+      "total_pop": 557700547
+    },
+    {
+      "year": 2018,
+      "units": 618,
+      "enumerated": 599,
+      "total_pop": 566372959
+    },
+    {
+      "year": 2019,
+      "units": 609,
+      "enumerated": 590,
+      "total_pop": 574278520
+    },
+    {
+      "year": 2020,
+      "units": 623,
+      "enumerated": 604,
+      "total_pop": 581967007
+    },
+    {
+      "year": 2021,
+      "units": 628,
+      "enumerated": 609,
+      "total_pop": 588696113
+    },
+    {
+      "year": 2022,
+      "units": 595,
+      "enumerated": 576,
+      "total_pop": 596200054
+    },
+    {
+      "year": 2023,
+      "units": 628,
+      "enumerated": 609,
+      "total_pop": 602686384
+    },
+    {
+      "year": 2024,
+      "units": 628,
+      "enumerated": 609,
+      "total_pop": 605488660
+    },
+    {
+      "year": 2025,
+      "units": 628,
+      "enumerated": 609,
+      "total_pop": 606514947
+    },
+    {
+      "year": 2026,
+      "units": 628,
+      "enumerated": 609,
+      "total_pop": 606131108
+    }
+  ]
+}

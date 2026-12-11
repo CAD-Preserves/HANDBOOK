@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_ancient_mesopotamia_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial map for Ancient Mesopotamia to 539 BC (3500BC to 539BC, n=2.923) displays five pastel basins (Lower Mesopotamia, Middle Euphrates, Assyria and Upper Tigris, Akkad and Central, Diyala and East Tigris) with dense alluvial site clusters, crisp Tigris-Euphrates hydrology, bottom legend, and six legible non-occluding city labels (Nineveh, Babylon, Nippur, Uruk, Lagash, Ur).",
+      "approved": true
+    },
+    {
+      "file": "fig2_ancient_mesopotamia_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (3500BC to 539BC) rises from roughly 960k to 2,6M, pauses gently across the Late Bronze transition, and ascends to 3,6M by 539BC inside a translucent uncertainty band; right Leading Units in 539BC ranks five blue bars from Lower Mesopotamia (1,35M) and Akkad and Central (980k) down to Middle Euphrates (420k) and Diyala and East (290k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_ancient_mesopotamia_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Bronze Age Mesopotamia highlights intense viridis settlement corridors along the Euphrates, Tigris and Khabur with plain European decimal colorbar ticks (0,01, 0,1, 1); right Mean Density (539BC) plots five crisp teal bars led by Akkad and Central (12,8), Lower Mesopotamia (8,7) and Assyria and Upper (5,8) down to Middle Euphrates (4,1) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_ancient_mesopotamia_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=2.923) shows a smooth monotonic log-log curve with zero flat horizontal placeholder shelves, rendered MathText Zipf fit (alpha=0,56, R^2=0,71) and clean human ticks (1 to 1k; 100 to 100k); right Leading Catalogued Settlements ranks twelve unique Mesopotamian centres from Babylon (172k), Nineveh (114k) and Nimrud (63,8k) down to Nippur (29,8k).",
+      "approved": true
+    }
+  ]
+}

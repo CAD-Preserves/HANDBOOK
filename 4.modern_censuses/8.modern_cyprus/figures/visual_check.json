@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:26:30Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_modern_cyprus_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Freshly regenerated island-scale pastel map of Cyprus (1960AD to 2026AD, n=433) showing Cyprus, Northern Cyprus, the UN Buffer Zone, Dhekelia, and Akrotiri Sovereign Base Areas framed in pale blue Mediterranean ocean with 433 evenly distributed settlement dots, seven crisply separated labels (Kyrenia, Morphou, Lefkosía, Ammochóstos, Lárnaka, Páfos, Lemesós), and a centred bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_cyprus_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Cypriot demographic trajectory from 1960AD to 2025AD rising smoothly from ~575k to ~1,36M inside a shaded uncertainty envelope with 250k-to-1,75M ticks, paired with five horizontal blue 2025AD unit bars for Cyprus (789k), Northern Cyprus (487,6k), Cyprus No Mans Area (50k), Dhekelia Sovereign (18,7k), and Akrotiri Sovereign (14,8k) with zero text occlusion.",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_cyprus_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Viridis 2010AD 5-arcminute census surface across Cyprus highlighting yellow urban peaks around Lefkosía, Lemesós, Lárnaka, and Páfos beside a 100-to-10k+ log colourbar, paired with five evenly proportioned teal 2025AD density bars spanning Cyprus No Mans Area (149,9), Dhekelia Sovereign (148,5), Northern Cyprus (147,5), Akrotiri Sovereign (145,7), and Cyprus (145,5).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_cyprus_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth, shelf-free log-log Zipf rank-size curve for n=433 Cypriot settlements (α=1,3, R²=0,95) descending cleanly from 330k down to ~70 with a tidy lower-left legend, paired with twelve deduplicated amber bars led by Lefkosía (330k), Lemesós (154k), Stróvolos (74,9k), Lárnaka (72k), Lakatámia (44,4k), and Ammochóstos (42,5k) down to Aglantziá (22,8k).",
+      "approved": true
+    }
+  ]
+}

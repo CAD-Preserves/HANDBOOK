@@ -1,0 +1,264 @@
+{
+  version: "2.0",
+  region: "HANDBOOK",
+  scope_invariants: {
+    included_territories: [
+      "TUR", "IRN", "EGY", "MAR", "DZA", "TUN", "LBY", "ESH", "MRT", "SDN",
+      "IRQ", "SYR", "LBN", "JOR", "ISR", "PSE", "CYP", "SAU", "YEM", "OMN",
+      "ARE", "QAT", "BHR", "KWT", "GEO", "ARM", "AZE"
+    ],
+    excluded_territories: ["AFG", "SSD"],
+    africa_local_plates_only: "histmap/1.data_raw/population_regional/_references/Africa Research Files/"
+  },
+  source_precedence: [
+    "hgis_vector",
+    "svg_vector",
+    "raster_traced"
+  ],
+  plates: [
+    // --- TIER 1: AUTHORITATIVE HGIS VECTOR DATASETS ---
+    {
+      plate_id: "tier1_ancient_near_east_hgis",
+      year: -2000,
+      era: "-3000..-600",
+      title: "Harvard WorldMap Sumer/Babylonia/Hittites, Jason Ur Neo-Assyrian Empire, OHM Ancient MENA BC & coastal-complete atlas_defacto z=1 polity fallback",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_1_ancient/ohm_ancient_mena_all_bc.geojson"
+    },
+    {
+      plate_id: "tier1_kiepert_achaemenid_satrapies",
+      year: -500,
+      era: "-600..-400",
+      title: "Tufts Kiepert Achaemenid Persian Satrapies (37 classical satrapies, topologically cleaned against Bithynia/Phrygia seam)",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_1_ancient/tufts_kiepert_achaemenid_persian_satrapies_mena.geojson"
+    },
+    {
+      plate_id: "tier1_roman_late_antique_provinces",
+      year: 200,
+      era: "0..600",
+      title: "AWMC CE 14 & CE 200, Barrington Map 100 / DARMC CE 117, DARMC Diocletian CE 303, AWMC Notitia Dignitatum CE 400 & DARMC Hierokles CE 500",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_2_classical/barrington_map100_roman_provinces_ce117.geojson"
+    },
+    {
+      plate_id: "tier1_mediaeval_euratlas_darmc_crusader",
+      year: 1100,
+      era: "700..1500",
+      title: "Euratlas Sovereign States (700-1500), DARMC Crusader States (1100-1200), OHM Mediaeval MENA Polities & provincial Caliphate/Qajar reconstructions",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_3_islamic_mediaeval/darmc_crusader_states.geojson"
+    },
+    {
+      plate_id: "tier1_imperiia_transcaucasia",
+      year: 1897,
+      era: "1810..1910",
+      title: "Harvard Imperiia Russian Imperial Transcaucasia Uezdy/Khanates (1820s), Provinces (1856) & Guberniyas (1897 Census)",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_4_early_modern_imperial/imperiia_transcaucasia_1897_guberniyas.geojson"
+    },
+    {
+      plate_id: "tier1_mandate_levant_cyprus_hgis",
+      year: 1926,
+      era: "1840..1973",
+      title: "Harvard Dataverse Palestine 1843/1896, Syria-Lebanon 1926 Sanjaks, IPS Mandate Palestine 16 Subdistricts & British Cyprus 6 Districts",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_5_colonial_mandates/ips_mandate_palestine_16_subdistricts.geojson"
+    },
+    {
+      plate_id: "tier1_modern_27_territories_lineage",
+      year: 2000,
+      era: "1920..2026",
+      title: "geoBoundaries / HDX COD-AB / GADM ADM1 & ADM2 across all 27 HANDBOOK territories (incl. MRT, ESH, SDN; excl. AFG, SSD) + Soviet Transcaucasia + Cyprus 1974 + Western Sahara Berm + post-1950 legislative lineage",
+      acquisition_tier: "hgis_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/gis/scraped_hgis/worker_6_modern_evolution/post1950_boundary_lineage.json"
+    },
+
+    // --- TIER 2: AUTHORITATIVE HISTORICAL SVG VECTORS (9 PEER-AUDITED PASS PLATES) ---
+    {
+      plate_id: "egypt_lower_nomes",
+      year: -2000,
+      era: "-3000..-100",
+      title: "Nomes of Ancient Lower Egypt (Nile Delta Nomes 1-20, Wadi Natrun, Faiyum & Herakleopolis; continuous Pharaonic to Ptolemaic Egypt)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Nomos_bajo_egipto.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/egypt_lower_nomes.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/egypt_lower_nomes.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes.geojson"
+    },
+    {
+      plate_id: "seleucid_200bc",
+      year: -200,
+      era: "-300..-100",
+      title: "Seleucid Empire Satrapies & Hellenistic Near East c. 200 BCE (30 kingdoms & satrapies: Bithynia, Paphlagonia, Pontus, Colchis, Iberia, Albania, Caspiane, Armenia, Atropatene, Pergamon, Galatia, Cappadocia, Caria, Cibira, Lycia, Rhodes, Cilicia, Syria, Coele-Syria, Judea, Mesopotamia, Susiana, Elymais, Persis, Carmania, Hyrcania, Parthia, Cyprus)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Seleucid_Empire_200-64_BC_-_es.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/seleucid_200bc.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/seleucid_200bc.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc.geojson"
+    },
+    {
+      plate_id: "byzantine_anatolia_780",
+      year: 780,
+      era: "700..900",
+      title: "Byzantine Asia Minor Themes ca. 780 AD (Thrace, Optimatoi, Opsician, Thracesian, Cibyrrhaeots, Anatolic, Bucellarian, Armeniac, Abasgia)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Asia_Minor_ca_780_AD.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/byzantine_anatolia_780.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/byzantine_anatolia_780.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780.geojson"
+    },
+    {
+      plate_id: "byzantine_themes_1025",
+      year: 1025,
+      era: "1000..1100",
+      title: "Byzantine Empire Themes 1025 AD in Anatolia, Caucasia, Syria & Cyprus (31 halo-free themes & frontier ducates)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Byzantine_Empire_Themes_1025-en.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/byzantine_themes_1025.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/byzantine_themes_1025.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_themes_1025/byzantine_themes_1025.geojson"
+    },
+    {
+      plate_id: "syria_junds_9c",
+      year: 800,
+      era: "700..1100",
+      title: "Bilad al-Sham Military Districts (Ajnad) in the 9th Century (al-Thughur wa al-Awasim, Qinnasrin, Hims, Dimashq, al-Urdunn, Filastin)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Syria_in_the_9th_century.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/syria_junds_9c.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/syria_junds_9c.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/syria_junds_9c/syria_junds_9c.geojson"
+    },
+    {
+      plate_id: "anatolian_beyliks_1300",
+      year: 1300,
+      era: "1300..1400",
+      title: "Anatolian Beyliks, Sultanate of Rum, Empire of Trebizond & Cilician Armenia ca. 1300 AD (24 polities)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Anatolian_Beyliks_in_1300-es.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/anatolian_beyliks_1300.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/anatolian_beyliks_1300.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/anatolian_beyliks_1300/anatolian_beyliks_1300.geojson"
+    },
+    {
+      plate_id: "ilkhanate_breakup_1337",
+      year: 1337,
+      era: "1300..1400",
+      title: "Ilkhanate Successor Realms in Iran and Mesopotamia (Chupanids, Jalayirids, Injuids, Muzaffarids)",
+      source_url: "https://commons.wikimedia.org/wiki/File:DesmembramientoDelIljanato1337%E2%80%931432.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ilkhanate_breakup_1337.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ilkhanate_breakup_1337.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ilkhanate_breakup_1337/ilkhanate_breakup_1337.geojson"
+    },
+    {
+      plate_id: "safavid_iran_1660",
+      year: 1660,
+      era: "1500..1790",
+      title: "Safavid Iran Administrative Divisions in 1660 (9 provinces & vassals: Kartli, NW Mamalek, Ardalan Kurdistan, Lorestan & Arabestan, Khuzestan & Kuhgiluyeh, Crown Provinces, Eastern Mamalek clipped excl. AFG, Dasht-e Kavir/Lut, Bahrain)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Safavid_Iran_in_1660.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/safavid_iran_1660.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/safavid_iran_1660.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/safavid_iran_1660/safavid_iran_1660.geojson"
+    },
+    {
+      plate_id: "ottoman_vilayets_1900",
+      year: 1900,
+      era: "1864..1918",
+      title: "Ottoman Empire Vilayets & Independent Mutasarrifates ca. 1900 (31 vilayets, mutasarrifates & vassals)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Map-of-Ottoman-Empire-in-1900-German.svg",
+      source_svg: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ottoman_vilayets_1900_de.svg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ottoman_vilayets_1900_de.png",
+      acquisition_tier: "svg_vector",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_vilayets_1900/ottoman_vilayets_1900.geojson"
+    },
+
+    // --- TIER 3: HARBINGER v3.2 RASTER TRACED (7 PEER-AUDITED PASS PLATES; HGIS & SVG CHECKED UNAVAILABLE + LOCAL AFRICA ARCHIVE) ---
+    {
+      plate_id: "egypt_upper_nomes",
+      year: -1500,
+      era: "-3000..-100",
+      title: "Nomes of Ancient Upper Egypt (21 contiguous reaches across Nomes 1-21 from First Cataract/Aswan to Faiyum & Kharga Oasis)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Upper_Egypt_Nomes.png",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/egypt_upper_nomes.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM Ancient Egypt (contains only 2 Lower Egypt nomes) and Wikimedia Commons Ancient_Egypt_map-en.svg (downloaded and verified zero red nome divider bars exist in the SVG); Upper_Egypt_Nomes.png is the sole scholarly source with printed Upper Egypt nome dividers.",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes.geojson"
+    },
+    {
+      plate_id: "mamluk_1315_provinces",
+      year: 1315,
+      era: "1300..1500",
+      title: "Mamluk Sultanate Provinces (21 Egyptian a'mal, Syrian niyabat, Transjordan Bedouin emirates, Hejaz & Nubian vassals c. 1315)",
+      source_url: "https://commons.wikimedia.org/wiki/File:%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9_%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9_%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%88%D9%83%D9%8A%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9_%D9%88_%D8%A7%D9%84%D8%AF%D9%88%D9%84_%D8%A7%D9%84%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9_%D9%84%D9%87%D8%A7_%D9%81%D9%8A_%D8%B9%D9%87%D8%AF_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1_%D9%86%D8%A7%D8%B5%D8%B1_%D8%A7%D9%84%D8%AF%D9%8A%D9%86_%D9%85%D8%AD%D9%85%D8%AF_%D8%A8%D9%86_%D9%82%D9%84%D8%A7%D9%88%D9%88%D9%86_1315_%D9%85.png",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/mamluk_1315_provinces.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM/DARMC/Euratlas (monolithic Mamluk Sultanate without internal niyabat or Egyptian a'mal) and Wikimedia Commons Category:Maps of the Mamluk Sultanate (Cairo) (no SVG depicts internal Syrian niyabat and Egyptian a'mal; only this 3893x3071 PNG does).",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces.geojson"
+    },
+    {
+      plate_id: "ottoman_eyalets_1609",
+      year: 1609,
+      era: "1520..1700",
+      title: "Ottoman Empire Eyalets in 1609 (27 eyalets & vassals across Rumelia, Anatolia, Caucasus, Levant, Mesopotamia, Cyprus, Egypt, Hejaz, Tripolitania & Tunis)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Ottoman_Empire_(1609).png",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ottoman_eyalets_1609_clean.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM Ottoman Eyalets (contains only 22 partial coastal/Balkan features omitting Anatolia, Levant, and Mesopotamia) and Wikimedia Commons Category:Maps of administrative entities of the Ottoman Empire (1609/1795 eyalet maps exist strictly as raster PNGs, no SVG).",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609.geojson"
+    },
+    {
+      plate_id: "ottoman_eyalets_1795",
+      year: 1795,
+      era: "1710..1863",
+      title: "Ottoman Empire Eyalets in 1795 (28 eyalets across Rumelia, Silistre, Anatolia, Caucasus, Levant, Mesopotamia, Cyprus, Egypt, Tripolitania, Hejaz & Archipelago)",
+      source_url: "https://commons.wikimedia.org/wiki/File:Ottoman_Empire_(1795).png",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/ottoman_eyalets_1795.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Checked OHM Ottoman Eyalets (missing Anatolian, Syrian, and Iraqi eyalets) and Wikimedia Commons Category:Maps of administrative entities of the Ottoman Empire (1795 eyalet boundaries exist only as a 2340x1975 raster PNG, no SVG).",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795.geojson"
+    },
+    {
+      plate_id: "africa_ne_1250_1517",
+      year: 1400,
+      era: "1100..1500",
+      title: "The Nile Valley during the Mamluk Period 1250-1517 AD (Mamluk Sultanate, Hijaz Suzerainty, Maris, Makuria, Alodia) — Local Africa Research Archive",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/3. East Africa/Sudan/Sudan Maps/NE Africa 1250-1517.jpg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/africa_ne_1250_1517.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for Nubia/Sudan (zero web scraping for Africa); checked OHM/DARMC (no Nubian Maris/Makuria/Alodia vector divisions exist) and local atlas scan is a 2432x4320 raster JPEG.",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517.geojson"
+    },
+    {
+      plate_id: "africa_ne_1600_funj",
+      year: 1600,
+      era: "1500..1820",
+      title: "North Eastern Africa about 1600 (Ottoman Egypt & Hijaz, Berberistan, Habesh, Funj Sultanate, Darfur, Taqali) — Local Africa Research Archive",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/2. North Africa/North Africa Maps/NE Africa 1504-1821.jpg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/africa_ne_1600_funj.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for Sudan/Nubia (zero web scraping for Africa); checked OHM Sudan 1500-1918 (lacks 1600 Funj/Darfur/Taqali/Berberistan subdivision polygons) and local atlas scan is a raster JPEG.",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj.geojson"
+    },
+    {
+      plate_id: "africa_algeria_ottoman",
+      year: 1700,
+      era: "1550..1830",
+      title: "Algeria under the Ottoman Regency (Dar al-Sultan, Beylik of the West, Beylik of Titteri, Beylik of the East) — Local Africa Research Archive",
+      source_url: "local://histmap/1.data_raw/population_regional/_references/Africa Research Files/2. North Africa/North Africa Maps/Algeria under Ottomans.jpg",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/africa_algeria_ottoman.png",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Strictly local Africa Research Files archive mandated for Maghreb historical plates (zero web scraping for Africa); checked OHM Maghreb 1500-1918 (lacks Regency of Algiers internal Beylik subdivisions) and local atlas scan is a 4320x2432 raster JPEG.",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman.geojson"
+    }
+  ]
+}

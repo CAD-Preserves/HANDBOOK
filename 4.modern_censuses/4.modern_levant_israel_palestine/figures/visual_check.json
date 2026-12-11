@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:26:30Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_modern_levant_israel_palestine_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Freshly regenerated spatial map of Syria, Lebanon, Jordan, Israel, and Palestine (1946AD to 2026AD, n=6.386) showing dense navy settlement scatter across the Levantine coast, Euphrates valley, and Jordan corridor over muted pastel state polygons, pale blue Mediterranean waters, seven unoccluded labels (Aleppo, Dayr az-Zawr, Beirut, Damascus, Irbid, Ammān, Yerushalayim), and a centred five-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_levant_israel_palestine_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Levantine demographic trajectory from 1946AD to 2025AD rising smoothly from ~6,7M to ~55M inside a light-blue uncertainty band with 10M-to-70M y-ticks and a clear upper-left legend, paired with five horizontal blue 2025AD unit bars for Syria (27,18M), Jordan (15,9M), Israel (5,56M), Lebanon (4,36M), and Palestine (1,79M) in clean European comma decimal notation.",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_levant_israel_palestine_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Viridis 2010AD 5-arcminute census raster across the Levant contrasting bright yellow coastal and Euphrates population belts against sparse pastel-filled Syrian and Jordanian desert interiors beside a 1-to-100k log colourbar, paired with five teal 2025AD density bars descending from Lebanon (436,3) and Palestine (294,8) through Israel (250,7) and Jordan (179,2) to Syria (146,1).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_levant_israel_palestine_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Smooth, shelf-free log-log Zipf rank-size curve for n=6.386 Levantine settlements (α=1,4, R²=0,98) descending continuously from 2,86M down to ~150 with a clean lower-left legend, paired with twelve deduplicated amber bars led by Aleppo (2,86M), Damascus (2,69M), Beirut (2,42M), Ammān (2,08M), Dayr az-Zawr (1,92M), and Irbid (1,91M) down to Az-Zarqā (730,6k).",
+      "approved": true
+    }
+  ]
+}

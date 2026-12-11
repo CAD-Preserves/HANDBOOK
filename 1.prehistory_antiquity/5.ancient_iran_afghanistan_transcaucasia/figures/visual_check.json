@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_ancient_iran_afghanistan_transcaucasia_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial partition for Ancient Iran, Afghanistan and Transcaucasia (3200BC to 330BC, n=2.267) renders ten pastel regions across the Iranian plateau, Bactria and Caucasia with crisp Caspian and river context, four-column bottom legend, and seven well-spaced non-occluding callouts (Tushpa, Ecbatana, Susa, Persepolis, Shahr-i Sokhta, Old Kandahar, Balkh).",
+      "approved": true
+    },
+    {
+      "file": "fig2_ancient_iran_afghanistan_transcaucasia_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (3200BC to 330BC) ascends smoothly from roughly 1,9M to 9,4M inhabitants inside a translucent uncertainty envelope on 2M to 12M ticks; right Leading Units in 330BC ranks eight crisp blue bars led by Media and Western (1,32M), Northwestern Iran (1,08M) and Aria, Arachosia (1,06M) down to Central Iranian (850k) and Colchis, Iberia (840k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_ancient_iran_afghanistan_transcaucasia_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Achaemenid & Elamite Horizons overlays a detailed viridis intensity raster across Transcaucasia, Zagros valleys, Elam and Bactria with European decimal colorbar ticks (0,005 to 0,5); right Mean Density (330BC) plots eight teal bars headed by Northwestern Iran (11,5), Colchis, Iberia (6,4) and Elam and Susiana (6,1) down to Media and Western (3,4) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_ancient_iran_afghanistan_transcaucasia_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=2.267) exhibits a smooth decreasing log-log distribution with zero flat placeholder shelves, rendered MathText Zipf fit (alpha=0,63, R^2=0,79) and human ticks (1 to 1k; 100 to 100k); right Leading Catalogued Settlements ranks twelve orange bars from Ecbatana (62,4k), Susa (61,2k) and Balkh (54,6k) down to Konar Sandal (20,4k) and Dahan-i Ghulaman (17,2k).",
+      "approved": true
+    }
+  ]
+}

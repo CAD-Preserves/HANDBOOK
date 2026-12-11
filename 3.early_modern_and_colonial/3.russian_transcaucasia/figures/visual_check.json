@@ -1,0 +1,43 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T14:05:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_russian_transcaucasia_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap (#e8f1f8 Black and Caspian Seas, Lake Sevan and Kura-Aras rivers) displaying three pastel governorate groupings (1801AD to 1917AD, n=4.886), seven cleanly separated boxed callouts (Batumi, Kutaisi, Tbilisi, Gyumri, Ganja, Shusha, Baku), and a three-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_russian_transcaucasia_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel plots aggregate Transcaucasian population expanding cleanly from ~1,78M in 1801AD to ~6,0M in 1917AD with a blue uncertainty band and unoccluded top-left legend; right bars rank 1917AD units from Tiflis, Kutaisi (2,65M) and Baku & Elisabethpol (2,34M) down to Erivan Governorate (1,01M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_russian_transcaucasia_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Imperial Benchmark (1900AD) viridis 5' raster with clean log colorbar (100 to 10k per 5' cell) highlights Rioni, Kura, and Aras lowlands alongside Lake Sevan and Lake Van; right teal bars rank 1917AD mean density from Tiflis, Kutaisi (36,7) and Baku & Elisabethpol (30,8) down to Erivan Governorate (22,3) per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_russian_transcaucasia_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left rank-size distribution (n=4.886) traces a textbook-smooth Zipf curve (α = 0,95, R² = 0,99) with zero flat horizontal shelves and clean log ticks (1 to 1k; 100 to 100k); right Top-12 orange bars rank Tbilisi (278k), Baku (248k), and Ganja (60,2k) down to Sumgayit (37k) and Armaviri marz (34,1k) with zero text occlusion.",
+      "approved": true
+    }
+  ],
+  "reverification_note": "Optically re-verified after pruning stray ADM1/post-1917 labels (n=4.875, Zipf alpha=0,93, R2=0,99; authentic Top-12 Tbilisi 278k to Shaki 38,9k)."
+}

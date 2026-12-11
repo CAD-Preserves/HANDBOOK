@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:28:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_colonial_north_africa_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap (#e8f1f8 Mediterranean and Atlantic, crisp coastlines and rivers) showing six pastel colonial territories (1830AD to 1975AD, n=11.592), seven unoccluded boxed callouts (Casablanca, Marrakech, Oran, Algiers, Constantine, Tunis, Tripoli), and a clean six-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_colonial_north_africa_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel plots six distinct territorial trajectories from 1830AD to 1975AD with a crisp two-column top-left legend (zero overlap); right bars rank terminal sub-region populations from Morocco (1956, 10,45M) and Algeria: Tell (1962, 7,25M) down to Italian Libya (1951, 1,06M) and Spanish Sahara (1975, 76k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_colonial_north_africa_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Colonial Benchmark (1900AD) viridis surface with clean log colorbar (10 to 1k per 5' cell) contrasts the dense Maghreb Tell and Atlantic plains against Saharan interiors; right teal bars rank terminal mean density from Algeria: Tell (67,5) and Morocco (25,3) down to Spanish Sahara (0,3) inhabitants per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_colonial_north_africa_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left rank-size plot (n=11.592) follows a continuously declining Zipf curve (α = 1,34, R² = 0,92) with a minor tier step near rank 3.200 and zero flat horizontal shelves; right Top-12 orange bars rank major colonial cities from Casablanca (1,51M), Algiers (1,35M), and Tripoli (551,5k) down to Meknes (248,4k) and Annaba (241,6k).",
+      "approved": true
+    }
+  ]
+}

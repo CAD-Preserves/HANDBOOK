@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_republic_of_turkey_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Republic of Turkey after 1923 (1923AD to 2026AD, n=22.177) renders Anatolian and Thracian provincial subdivisions in pastel blue covered by dense settlement scatter, #e8f1f8 Black, Aegean, Marmara, and Mediterranean seas, seven non-overlapping callouts (İstanbul, Bursa, Ankara, İzmir, Konya, Antalya, Gaziantep), and a clean bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_republic_of_turkey_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory plots a smooth regional total curve and uncertainty envelope climbing from 1923AD (~13,6M) through 1957AD and 1991AD to 2025AD (~85,7M) across 20M–100M ticks, paired with eight horizontal blue unit bars for 2025AD led by Konya (2,25M), Sivas (1,9M), Ankara (1,82M), Erzurum (1,75M), Antalya (1,62M), Sanliurfa (1,58M), Van (1,57M), and Kayseri (1,49M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_republic_of_turkey_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Subadmin Census Surface (2010AD) log-scaled viridis 5-arcminute raster highlights the Bosphorus, Aegean coast, Ankara, and Cilician plain against a 10–100k Per 5' cell colourbar, paired with 2025AD Mean Density teal bars led by Yalova (436,2), Kilis (308,5), Bartın (252,5), Düzce (225,7), Osmaniye (208,5), Zinguldak (202,9), Bayburt (192,7), and Rize (186,4).",
+      "approved": true
+    },
+    {
+      "file": "fig4_republic_of_turkey_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log Settlement Rank-Size Distribution renders Observed (n=22.177) smoothly without flat horizontal shelves hugging a red Zipf fit (α = 1,1, R² = 0,98) over 1k–10M ticks, paired with twelve crisp orange city bars led by İstanbul (15,9M), Ankara (5,8M), İzmir (4,49M), Bursa (3,1M), Antalya (2,43M), and Konya (2,23M) down to Balıkesir (1,25M).",
+      "approved": true
+    }
+  ]
+}

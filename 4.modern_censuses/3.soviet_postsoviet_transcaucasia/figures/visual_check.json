@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_soviet_postsoviet_transcaucasia_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Transcaucasia in the Soviet and Post-Soviet Eras (1917AD to 2026AD, n=6.067) shades Georgia, Armenia, and Azerbaijan in distinct pastel tones with subnational borders, 6.067 blue settlement dots, #e8f1f8 Black and Caspian seas plus Lake Sevan, seven unoccluded callouts (Batumi, Tbilisi, Gyumri, Yerevan, Ganja, Sumqayıt, Baku), and a three-item legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_soviet_postsoviet_transcaucasia_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory renders a smooth regional total curve and uncertainty envelope climbing from 1917AD (~6M) through 1953AD to a 1989AD plateau (~15,7M) and 2025AD (~16,9M) over 5M–20M ticks, paired with 2025AD horizontal blue bars for Azerbaijan (10,68M), Georgia (3,85M), and Armenia (2,39M) across clean 4M–12M ticks.",
+      "approved": true
+    },
+    {
+      "file": "fig3_soviet_postsoviet_transcaucasia_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Subadmin Census Surface (2010AD) log-scaled viridis 5-arcminute raster cleanly highlights the Absheron peninsula, Kura–Aras lowlands, Tbilisi–Kartli corridor, Ararat valley, and Colchis against a 100–10k+ colourbar, paired with 2025AD Mean Density teal bars for Azerbaijan (123,5), Armenia (80,6), and Georgia (55,5) inhabitants per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_soviet_postsoviet_transcaucasia_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Settlement Rank-Size Distribution exhibits an exceptionally smooth Observed (n=6.067) curve with zero flat horizontal shelves tracking the red Zipf fit (α = 0,96, R² = 0,99) across 1k–1M ticks, paired with twelve crisp orange city bars led by Baku (2,36M), Tbilisi (1,4M), Yerevan (1,2M), Sumqayıt (440,9k), Ganja (354,6k), and Batumi (246,3k) down to Mingacevir City (135,8k).",
+      "approved": true
+    }
+  ]
+}

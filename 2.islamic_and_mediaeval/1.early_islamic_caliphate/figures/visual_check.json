@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_early_islamic_caliphate_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial partition for Early Islamic Caliphate (632AD to 1000AD, n=56.358) renders ten pastel provinces from Al-Maghrib al-Aqsa to Tokharistan and Sistan with crisp rivers and Mediterranean-Gulf coastlines, four-column bottom legend, and seven cleanly separated callouts (Fustat, Damascus, Baghdad, Basra, Rayy, Isfahan, Nishapur) strictly inside panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig2_early_islamic_caliphate_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (632AD to 1000AD) rises smoothly from roughly 41,8M to 50,4M inhabitants within a translucent uncertainty envelope on 10M to 60M ticks; right Leading Units in 1000AD ranks eight blue bars led by Jibal, Fars (9,35M), Byzantine Anatolia (9,15M), Misr (5,75M) and Al-Iraq and Al-Jazira (5,6M) down to Al-Hijaz, Najd (3,65M) and Tokharistan, Sistan (3,15M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_early_islamic_caliphate_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Early Islamic Caliphate overlays a viridis intensity raster across the Maghreb, Misr, Bilad al-Sham, Byzantine Anatolia, Iraq, Iran and Arabia with European decimal colorbar ticks (0,005 to 0,5); right Mean Density (1000AD) plots eight teal bars headed by Byzantine Anatolia (16,1), Bilad al-Sham (14,7) and Al-Iraq and Al-Jazira (14) down to Tokharistan, Sistan (4,6) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_early_islamic_caliphate_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=56.358) follows a smooth monotonic log-log tail with zero flat horizontal shelves, rendered MathText Zipf fit (alpha=1,22, R^2=0,94) and clean human ticks (1 to 10k; 100 to 10M); right Leading Catalogued Settlements ranks twelve Islamic urban centres led by Baghdad (695k), Rayy (194k), Samarra (178k) and Fustat (174k) down to Damascus (126k) and Kairouan (124k).",
+      "approved": true
+    }
+  ]
+}

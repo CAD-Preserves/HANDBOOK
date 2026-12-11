@@ -1,0 +1,542 @@
+{
+  "Istanbul-Turkey": {
+    "canonical_city": "Istanbul",
+    "country": "Turkey",
+    "is_capital": true,
+    "inheriting_district": "İstanbul",
+    "inheriting_coords": [
+      41.01384,
+      28.94966
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 71,
+    "sample_districts": [
+      "İstanbul",
+      "Esenyurt",
+      "Kuecuekcekmece",
+      "Bagcilar",
+      "UEmraniye",
+      "Bahcelievler",
+      "UEskuedar",
+      "Esenler",
+      "Sancaktepe",
+      "Sultangazi",
+      "Kadıköy",
+      "Maltepe"
+    ]
+  },
+  "Ankara-Turkey": {
+    "canonical_city": "Ankara",
+    "country": "Turkey",
+    "is_capital": true,
+    "inheriting_district": "Ankara",
+    "inheriting_coords": [
+      39.91987,
+      32.85427
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 46,
+    "sample_districts": [
+      "Ankara",
+      "Keçiören",
+      "Mamak",
+      "Etimesgut",
+      "Altındağ",
+      "Batikent",
+      "Gölbaşı",
+      "Pursaklar",
+      "Etlik",
+      "Bağlum",
+      "Bahcelievler",
+      "Kıbrıs"
+    ]
+  },
+  "Izmir-Turkey": {
+    "canonical_city": "Izmir",
+    "country": "Turkey",
+    "is_capital": false,
+    "inheriting_district": "İzmir",
+    "inheriting_coords": [
+      38.41273,
+      27.13838
+    ],
+    "rule_applied": "largest_core_preserved",
+    "constituent_districts_count": 43,
+    "sample_districts": [
+      "İzmir",
+      "Buca",
+      "Karabaglar",
+      "Bornova",
+      "Karsiyaka",
+      "Konak",
+      "Bayraklı",
+      "Cigli",
+      "Gaziemir",
+      "Menderes",
+      "Balçova",
+      "Narlıdere"
+    ]
+  },
+  "Tehran-Iran": {
+    "canonical_city": "Tehran",
+    "country": "Iran",
+    "is_capital": true,
+    "inheriting_district": "Tehrān",
+    "inheriting_coords": [
+      35.69439,
+      51.42151
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 42,
+    "sample_districts": [
+      "Tehrān",
+      "Ray",
+      "Andīsheh",
+      "Tajrish",
+      "Bāqershahr",
+      "Chāhārdāngeh",
+      "Vaḥīdīeh",
+      "Shahrak-e Qods",
+      "Shahrak-e 'Ala'in",
+      "Morteza Gerd",
+      "Ahmad Abad Mostufi",
+      "Eslamabad"
+    ]
+  },
+  "Kabul-Afghanistan": {
+    "canonical_city": "Kabul",
+    "country": "Afghanistan",
+    "is_capital": true,
+    "inheriting_district": "Kābul",
+    "inheriting_coords": [
+      34.52813,
+      69.17233
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 4,
+    "sample_districts": [
+      "Kābul",
+      "بنی حصار",
+      "Bagrami",
+      "Pul-e Sangi"
+    ]
+  },
+  "Baku-Azerbaijan": {
+    "canonical_city": "Baku",
+    "country": "Azerbaijan",
+    "is_capital": true,
+    "inheriting_district": "Baku",
+    "inheriting_coords": [
+      40.36666,
+      49.83518
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 33,
+    "sample_districts": [
+      "Baku",
+      "Bakı",
+      "Xırdalan",
+      "Qaraçuxur",
+      "Biləcəri",
+      "Bakikhanov",
+      "Məmməd Əmin Rəsulzadə",
+      "Rəsulzadə",
+      "Masazır",
+      "Bayıl",
+      "Binəqədi",
+      "Zabrat"
+    ]
+  },
+  "Yerevan-Armenia": {
+    "canonical_city": "Yerevan",
+    "country": "Armenia",
+    "is_capital": true,
+    "inheriting_district": "Yerevan",
+    "inheriting_coords": [
+      40.17765,
+      44.5126
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 34,
+    "sample_districts": [
+      "Yerevan",
+      "Kanakerr-Zeytun",
+      "Ayntap",
+      "Zovuni",
+      "Parakar",
+      "Jrvezh",
+      "Kasakh",
+      "Proshyan",
+      "Kanakeravan",
+      "Mushavan",
+      "Balahovit",
+      "Merdzavan"
+    ]
+  },
+  "Tbilisi-Georgia": {
+    "canonical_city": "Tbilisi",
+    "country": "Georgia",
+    "is_capital": true,
+    "inheriting_district": "Tbilisi",
+    "inheriting_coords": [
+      41.69143,
+      44.83412
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 24,
+    "sample_districts": [
+      "Tbilisi",
+      "Dighomi",
+      "Avchala",
+      "Tsqnet'i",
+      "Ponichala",
+      "Gldani",
+      "Didi Lilo",
+      "Varketilis Meurneoba",
+      "Vark'etili",
+      "Okrokana",
+      "Shindisi",
+      "T'abakhmela"
+    ]
+  },
+  "Damascus-Syria": {
+    "canonical_city": "Damascus",
+    "country": "Syria",
+    "is_capital": true,
+    "inheriting_district": "Dimashq",
+    "inheriting_coords": [
+      33.5102,
+      36.29128
+    ],
+    "rule_applied": "capital_overrides_largest_pop",
+    "constituent_districts_count": 40,
+    "sample_districts": [
+      "Damascus",
+      "Al-Yarmūk",
+      "Qabr as Sitt",
+      "Jaramānā",
+      "Dārayyā",
+      "Ḥarastā al-Baṣal",
+      "Asbaynah as Sughra",
+      "Babīlā",
+      "At-Tall",
+      "Arbīn",
+      "Muadamiyat al-Sham",
+      "Sahnaya"
+    ]
+  },
+  "Aleppo-Syria": {
+    "canonical_city": "Aleppo",
+    "country": "Syria",
+    "is_capital": false,
+    "inheriting_district": "Ḥalab",
+    "inheriting_coords": [
+      36.20124,
+      37.16117
+    ],
+    "rule_applied": "largest_population_district",
+    "constituent_districts_count": 23,
+    "sample_districts": [
+      "Aleppo",
+      "Huraytan",
+      "Halab al Jadidah",
+      "Hanano",
+      "Fardos",
+      "Hamdaniyeh",
+      "Al Jamiliyah",
+      "Sulayman al Halabi",
+      "Kafr Hamra",
+      "An Nayrab",
+      "Al Wadihi",
+      "Magharat al Artiq"
+    ]
+  },
+  "Beirut-Lebanon": {
+    "canonical_city": "Beirut",
+    "country": "Lebanon",
+    "is_capital": true,
+    "inheriting_district": "Bayrūt",
+    "inheriting_coords": [
+      33.89332,
+      35.50157
+    ],
+    "rule_applied": "largest_population_district",
+    "constituent_districts_count": 8,
+    "sample_districts": [
+      "Beirut",
+      "Ra's Bayrut",
+      "Bourj Hammoud",
+      "Baabda",
+      "Sinn el Fil",
+      "Haret Hraik",
+      "Biaqout",
+      "Jdaidet el Matn"
+    ]
+  },
+  "Amman-Jordan": {
+    "canonical_city": "Amman",
+    "country": "Jordan",
+    "is_capital": true,
+    "inheriting_district": "Ammān",
+    "inheriting_coords": [
+      31.95522,
+      35.94503
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 27,
+    "sample_districts": [
+      "Ammān",
+      "Ar-Ruṣayfah",
+      "Hayy Khilda",
+      "Wādī as-Sīr",
+      "Khuraybat as Suq",
+      "Al-Jubayhah",
+      "Saḥāb",
+      "Ṣuwayliḥ",
+      "Umm Quṣayr - Al-Muqābalīn",
+      "Marj al-Ḥamām",
+      "Askān Abū Nuṣaīr",
+      "Hayy al Quwaysimah"
+    ]
+  },
+  "Baghdad-Iraq": {
+    "canonical_city": "Baghdad",
+    "country": "Iraq",
+    "is_capital": true,
+    "inheriting_district": "Baghdād",
+    "inheriting_coords": [
+      33.34058,
+      44.40088
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 64,
+    "sample_districts": [
+      "Baghdād",
+      "Sadr City",
+      "Abu Ghurayb",
+      "Al-Waḥdah",
+      "Ghazaliya",
+      "Al-Saydiya",
+      "Saba Abkar",
+      "Nazal Salman Afandi",
+      "Al Mustansiriyah",
+      "Al Bayya",
+      "Hayy al Jihad",
+      "Aūr"
+    ]
+  },
+  "Cairo-Egypt": {
+    "canonical_city": "Cairo",
+    "country": "Egypt",
+    "is_capital": true,
+    "inheriting_district": "Cairo",
+    "inheriting_coords": [
+      30.04444,
+      31.23583
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 101,
+    "sample_districts": [
+      "Cairo",
+      "Al-Qāhirah",
+      "Giza",
+      "Al-Jīzah",
+      "Shubrā al-Khaymah",
+      "Boulaq Ad Dakrour",
+      "El-Marg",
+      "El Warraq",
+      "Madinat an Nasr",
+      "Nasr City",
+      "Al Ahram",
+      "Imbabah"
+    ]
+  },
+  "Alexandria-Egypt": {
+    "canonical_city": "Alexandria",
+    "country": "Egypt",
+    "is_capital": false,
+    "inheriting_district": "Alexandria",
+    "inheriting_coords": [
+      31.1975,
+      29.8925
+    ],
+    "rule_applied": "largest_core_preserved",
+    "constituent_districts_count": 28,
+    "sample_districts": [
+      "Alexandria",
+      "Al-Iskandariyah",
+      "Sîdî Bishr qiblî",
+      "Al-Mitrâs",
+      "Al-Dikhîla",
+      "Hagar al-Nawâtiyya",
+      "Al-Mahrûsa",
+      "Al-Bâb al-gadîd sharqî",
+      "Al-Mafrûza gharb",
+      "Khurshid al-bahriyya",
+      "Al-Mandara bahrî",
+      "Fliming"
+    ]
+  },
+  "Giza-Egypt": {
+    "canonical_city": "Giza",
+    "country": "Egypt",
+    "is_capital": false,
+    "inheriting_district": "Giza",
+    "inheriting_coords": [
+      29.987,
+      31.2118
+    ],
+    "rule_applied": "largest_core_preserved",
+    "constituent_districts_count": 56,
+    "sample_districts": [
+      "Cairo",
+      "Al-Qāhirah",
+      "Giza",
+      "Al-Jīzah",
+      "Boulaq Ad Dakrour",
+      "El Warraq",
+      "Madinat an Nasr",
+      "Al Ahram",
+      "Imbabah",
+      "Dar El Salam",
+      "Al Basatin",
+      "El Talbia"
+    ]
+  },
+  "Casablanca-Morocco": {
+    "canonical_city": "Casablanca",
+    "country": "Morocco",
+    "is_capital": false,
+    "inheriting_district": "Casablanca",
+    "inheriting_coords": [
+      33.58831,
+      -7.61138
+    ],
+    "rule_applied": "largest_core_preserved",
+    "constituent_districts_count": 15,
+    "sample_districts": [
+      "Casablanca",
+      "Sidi Moumen",
+      "Hay Hassani",
+      "Aïn Chock",
+      "Bouskoura",
+      "Roches Noires",
+      "Lahraouyine",
+      "Aïn Harrouda",
+      "Tit Mellil",
+      "Médiouna",
+      "Le Polo",
+      "Oulad Lahsene"
+    ]
+  },
+  "Rabat-Morocco": {
+    "canonical_city": "Rabat",
+    "country": "Morocco",
+    "is_capital": true,
+    "inheriting_district": "Rabat",
+    "inheriting_coords": [
+      34.01325,
+      -6.83255
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 3,
+    "sample_districts": [
+      "Rabat",
+      "Salé",
+      "Sale Al Jadida"
+    ]
+  },
+  "Algiers-Algeria": {
+    "canonical_city": "Algiers",
+    "country": "Algeria",
+    "is_capital": true,
+    "inheriting_district": "Algiers",
+    "inheriting_coords": [
+      36.77639,
+      3.05861
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 36,
+    "sample_districts": [
+      "Algiers",
+      "El Djazaïr",
+      "Bab Ezzouar",
+      "Bordj El Kiffan",
+      "Djasr Kasentina",
+      "Baraki",
+      "Sidi M'Hamed",
+      "Bab El Oued",
+      "Bourouba",
+      "Bouzereah",
+      "Chéraga",
+      "Birkhadem"
+    ]
+  },
+  "Tunis-Tunisia": {
+    "canonical_city": "Tunis",
+    "country": "Tunisia",
+    "is_capital": true,
+    "inheriting_district": "Tūnis",
+    "inheriting_coords": [
+      36.81897,
+      10.16579
+    ],
+    "rule_applied": "capital_core_preserved",
+    "constituent_districts_count": 20,
+    "sample_districts": [
+      "Tūnis",
+      "Sukrah",
+      "Sīdī Ḥusayn",
+      "Rawād",
+      "Aryānah",
+      "Bin 'Arūs",
+      "Dawwār Hayshar",
+      "At-Taḍāmun",
+      "Al-Munayhilah",
+      "Rādis",
+      "Bārdaw",
+      "Manūbah"
+    ]
+  },
+  "Tripoli-Libya": {
+    "canonical_city": "Tripoli",
+    "country": "Libya",
+    "is_capital": true,
+    "inheriting_district": "Ṭarābulus",
+    "inheriting_coords": [
+      32.88743,
+      13.18733
+    ],
+    "rule_applied": "capital_overrides_largest_pop",
+    "constituent_districts_count": 7,
+    "sample_districts": [
+      "Tripoli",
+      "Ain zara",
+      "Al hinshir",
+      "Qabilat Dajibitah",
+      "Qurji",
+      "Shatal al Ghabat",
+      "Qarqarish"
+    ]
+  },
+  "Riyadh-Saudi Arabia": {
+    "canonical_city": "Riyadh",
+    "country": "Saudi Arabia",
+    "is_capital": true,
+    "inheriting_district": "Ar-Riyāḍ",
+    "inheriting_coords": [
+      24.68773,
+      46.72185
+    ],
+    "rule_applied": "largest_population_district",
+    "constituent_districts_count": 6,
+    "sample_districts": [
+      "Riyadh",
+      "Ad Dir'iyah",
+      "Irqah",
+      "Fihan",
+      "Qasr an Nasriyah",
+      "Laban"
+    ]
+  }
+}

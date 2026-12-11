@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_modern_iran_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Iran after 1925 (1925AD to 2026AD, n=26.392) shows Iranian provincial boundaries in pastel blue overlaid with dense settlement clusters across Zagros, Alborz, Azerbaijan, and Khorasan contrasting sparse central deserts, #e8f1f8 Caspian Sea and Persian Gulf, seven clear callouts (Tabrīz, Tehrān, Mashhad, Qom, Eṣfahān, Ahvāz, Shīrāz), and a crisp bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_iran_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Aggregate Population Trajectory renders a smooth blue regional total curve and pale blue uncertainty band climbing from 1925AD (~13M) through 1958AD and 1992AD to 2025AD (~90M) with 20M–120M ticks, paired with eight 2025AD blue bars for Kerman (5,88M), Sistan and Baluchestan (5,7M), Razavi Khorasan (5,25M), Yazd (4,99M), Fars (4,87M), Esfahan (4,66M), Semnan (4,27M), and South Khorasan (4,02M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_iran_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Subadmin Census Surface (2010AD) 5-arcminute log-scaled viridis raster illuminates northern Caspian, Tehran–Alborz, Zagros, and Khorasan belts around empty Kavir and Lut basins with a 1–10k+ colourbar, paired with 2025AD Mean Density teal bars led by Alborz (208,9), Qom (130,9), Kohgiluyeh (119,6), Gilan (119,4), Tehran (118,5), Qazvin (113,8), Chahar Mahall (112,5), and Ilam (102,3).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_iran_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Settlement Rank-Size Distribution plots Observed (n=26.392) smoothly without horizontal shelves against a red Zipf regression (α = 0,77, R² = 0,91) across 1k–10M ticks, paired with twelve unoccluded orange settlement bars led by Tehrān (9,86M), Mashhad (3,4M), Eṣfahān (2,22M), Karaj (1,81M), Shīrāz (1,78M), and Tabrīz (1,77M) down to Zāhedān (666,7k).",
+      "approved": true
+    }
+  ]
+}

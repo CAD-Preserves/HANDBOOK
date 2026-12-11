@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_prehistoric_neolithic_mena_iran_afghanistan_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial map for Prehistoric and Neolithic MENA, Iran and Afghanistan (10000BC to 3200BC, n=7.966) renders muted pastel macro-catchments with crisp hydrology, ten-entry four-column bottom legend, and seven unobstructed white-boxed callouts (Tell Sheikh Hassan, Tell Brak, Tirmil Tepe Hoyugu, Tel Shiqmona, Uruk, Susa, Hierakonpolis) cleanly within panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig2_prehistoric_neolithic_mena_iran_afghanistan_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (10000BC to 3200BC) climbs smoothly from roughly 1,1M to 10,6M inhabitants inside a translucent uncertainty envelope on 2M to 14M ticks; right Leading Units in 3200BC ranks eight clean blue bars from Nile Valley, Delta (1,7M) and Tigris-Euphrates (1,59M) down to Iranian Plateau (530k) and Transcaucasia (424k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_prehistoric_neolithic_mena_iran_afghanistan_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Late Neolithic & Chalcolithic overlays a smooth viridis intensity raster across equal-area catchments with European decimal colorbar ticks (0,005 to 0,5); right Mean Density (3200BC) displays eight teal bars in inhabitants per km^2 led by Cyprus Catchments (9,1), Levantine Corridor (4,7) and Tigris-Euphrates (2,2) down to Hindu Kush (1,2).",
+      "approved": true
+    },
+    {
+      "file": "fig4_prehistoric_neolithic_mena_iran_afghanistan_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=7.966) follows a smooth monotonic decay with zero flat placeholder shelves, rendered MathText Zipf fit (alpha=0,61, R^2=0,51) and human log ticks (1 to 10k; 100 to 100k); right Leading Catalogued Settlements ranks twelve orange bars from Uruk (22,4k), Tell Brak (13,4k) and Susa (8,2k) down to Tell al-Hawa (4,2k).",
+      "approved": true
+    }
+  ]
+}

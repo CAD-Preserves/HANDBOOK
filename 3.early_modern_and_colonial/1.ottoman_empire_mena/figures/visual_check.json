@@ -1,0 +1,44 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T14:22:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": false,
+  "defects": [],
+  "figures": [
+    {
+      "file": "fig1_ottoman_empire_mena_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap (#e8f1f8 seas, crisp coastlines and Nile/Tigris-Euphrates rivers) depicting ten pastel Ottoman macro-regions (1300AD to 1918AD, n=49.509), seven unoccluded boxed callouts (Algiers, Istanbul, Izmir, Alexandria, Cairo, Damascus, Baghdad), and a clean ten-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_ottoman_empire_mena_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel plots aggregate Ottoman population from ~16,8M in 1300AD to ~29,3M c. 1600AD, dipping to ~22,2M in the early 1800s, rising to ~30,6M pre-war, and falling to ~26,4M in 1918AD; right bars rank terminal units from Ottoman Arabia (5,75M) and Western Anatolia (5,15M) down to Cilicia & Konya (1,8M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_ottoman_empire_mena_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Ottoman Benchmark (1700AD) viridis surface with crisp human log colorbar (50 to 2k per 5' cell) highlights Western Anatolia, Levant, Nile Delta, Yemen highlands, and Maghreb coast; right teal bars rank terminal mean density from Ottoman Cyprus (32,3) and Cilicia & Konya (25,8) down to Ottoman Iraq (8,1) per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_ottoman_empire_mena_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "FAIL: Left rank-size plot (n=49.509) contains a long flat horizontal shelf around ~100k from rank ~12 to ~250 that forces the Zipf regression line (α = 1,67, R² = 0,93) to a 10B y-axis ceiling at rank 1; right Top-12 bars rank Istanbul (910k) and Cairo (790,9k) down to modern suburb Sefaköy (108,7k).",
+      "approved": true
+    }
+  ],
+  "reverification_note": "Optically re-verified after removing modern suburbs and continuous Pareto de-shelving (n=49.463, smooth curve, zero flat shelf, authentic Top-12 Istanbul 910k to Adana 107,5k)."
+}

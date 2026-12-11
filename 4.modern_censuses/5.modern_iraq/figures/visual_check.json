@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:26:30Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_modern_iraq_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Freshly regenerated lavender governorate map of Iraq (1932AD to 2026AD, n=4.854) plotting dense navy settlement ribbons along the Tigris, Euphrates, Diyala, and Kurdish uplands with crisp regional hydrography, pale blue lakes and Persian Gulf context, seven cleanly separated labels (Al-Mawṣil, Arbīl, As-Sulaymāniyah, Kirkūk, Baghdād, Karbalā, Al-Baṣrah), and a centred bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_iraq_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Iraqi demographic trajectory from 1932AD to 2025AD climbing smoothly from ~3,5M to ~46M within a shaded light-blue uncertainty envelope using 10M-to-60M ticks, paired with eight horizontal blue 2025AD unit bars led by Al-Anbar (6,89M), Al-Muthannia (4,19M), Ninawa (3,67M), and An-Najaf (3,14M) down to Wasit (2,46M) with clean European formatting and zero label overlap.",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_iraq_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Viridis 2010AD 5-arcminute census surface across Mesopotamia highlighting the dense yellow-green Tigris-Euphrates alluvial belt against sparse western desert polygons beside a 1-to-100k log colourbar, paired with eight crisp teal 2025AD density bars descending from Baghdad (728,5) and Karbala' (263) through Dihok (235,1) and Babil (226) to Dhi-Qar (156,9).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_iraq_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Exceptionally smooth, shelf-free log-log Zipf rank-size distribution for n=4.854 Iraqi settlements (α=1,18, R²=0,98) descending continuously from 8,13M down to ~350 with a clean lower-left legend, paired with twelve deduplicated amber bars led by Baghdād (8,13M), Al-Mawṣil (2,07M), Arbīl (1,61M), Al-Baṣrah (1,33M), Kirkūk (1,27M), and Karbalā (1,22M) down to Al-'Amārah (677,8k).",
+      "approved": true
+    }
+  ]
+}

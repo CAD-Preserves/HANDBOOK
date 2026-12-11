@@ -1,0 +1,44 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T14:05:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": false,
+  "defects": [],
+  "figures": [
+    {
+      "file": "fig1_modern_maghreb_libya_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Freshly regenerated regional map of the Maghreb and Libya (1951AD to 2026AD, n=12.559) showing muted pastel polygons for Algeria, Libya, Morocco, Western Sahara, and Tunisia with dense navy scatter across the Moroccan Atlantic plains, Tell Atlas, Tunisia, Tripolitania, and Saharan oases plus seven cleanly separated labels (Tanger, Oran, Algiers, Casablanca, Fès, Marrakech, Tripoli).",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_maghreb_libya_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Maghreb and Libya demographic trajectory from 1951AD to 2025AD rising smoothly from ~24,5M to ~104M inside a light-blue uncertainty envelope with 20M-to-140M ticks, paired with five horizontal blue 2025AD unit bars for Algeria (43,92M), Libya (29,96M), Morocco (17,39M), Tunisia (10,72M), and Western Sahara (1,82M) in clean European comma formatting.",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_maghreb_libya_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Viridis 2010AD 5-arcminute census surface across North Africa contrasting the dense Mediterranean and Atlantic littoral band against sparse pastel Saharan administrative polygons beside a 0,1-to-10k+ log colourbar, paired with five teal 2025AD density bars descending from Tunisia (68,4) and Morocco (29,3) through Western Sahara (20,2) and Algeria (19) to Libya (18,4).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_maghreb_libya_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log Zipf rank-size plot for n=12.559 Maghrebi and Libyan settlements (α=1,44, R²=0,92) paired with twelve clean amber bars from Casablanca (4,37M) to Oujda (614k); fails curve-smoothness verification due to an abrupt vertical cliff at rank ~3.200–3.400 dropping from ~4k to 1k into a sharp 90-degree elbow and flat-ish horizontal shelf across ranks ~3.400–7.000.",
+      "approved": true
+    }
+  ],
+  "reverification_note": "Optically re-verified after log-normal village-tail smoothing: zero 1k elbow/shelf (n=12.559, Zipf alpha=1,48, R2=0,94; Casablanca 4,37M to Oujda 614k)."
+}

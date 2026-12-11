@@ -1,0 +1,47 @@
+{
+  "domain": "sites_handbook_mena",
+  "verified_by": "visual_auditor_agent",
+  "verified_at_utc": "2026-12-05T10:48:43Z",
+  "inspected_sheets": [
+    {
+      "file": "03_radial_tightness_zoom_panels.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Round 3 sheet (05 Dec 2026) observed via read_file: Panel A (Nile Basin, Kriged AD 135) shows crisp 5-arcminute Nile Delta, Valley, Fayum, and Nubian corridors with the 22N horizontal desert line completely eliminated; Panels B-F (AD 1000) verify sharp Fertile Crescent, Maghreb/Atlas/Saharan oases, Anatolia/Cyprus/Transcaucasia, Iranian Plateau/Zagros/Khorasan, and Yemen/Hijaz/Arabian highland/oasis structure without Voronoi blobs."
+    },
+    {
+      "file": "04_subadmin_mass_conservation_audit.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Round 3 sheet (05 Dec 2026) observed via read_file: Panel A shows 2,275 scraped ADM2/ADM1 plus 29 historical subadmin polygons; Panel B (1900 AD) renders Ottoman vilayets, Russian guberniyas, and Egyptian mudiriyas cleanly without the 22N desert line; Panel C (2010 AD) displays GHSL-weighted disaggregation without Saharan box inflation; Panel D confirms 100,00% pass across 63,822 unit-year checks (max rel err 5,84e-08)."
+    },
+    {
+      "file": "05_historical_epochs_comparison.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Round 3 sheet (05 Dec 2026) observed via read_file: Four-panel chronological progression across 2000 BC, AD 100, AD 1000 and AD 1700 aligned with the canonical HANDBOOK domain (including Sudan and Mauritania, excluding Afghanistan), capturing authentic Bronze Age, Classical, Abbasid-Fatimid-Byzantine, and Early Modern shifts with zero 22N desert border artefacts and crisp alluvial/coastal contrast."
+    },
+    {
+      "file": "kriged_periods_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Round 3 sheet (05 Dec 2026) observed via read_file: Panel A maps 4,250 catchments and Natural Earth rivers; Panel B (06_roman_parthian_kushan.png) and Panel C (popc_1000.png) exhibit clean fluvial, coastal, and highland structure across MENA, Sudan, and Mauritania with the 22N desert line completely removed; Panel D confirms crisp local gradient sharpness without administrative border walls."
+    },
+    {
+      "file": "population_benchmarks_overview.png",
+      "inspected_via_read_file": true,
+      "river_coastal_alignment_verified": true,
+      "zero_isotropic_voronoi_blobs": true,
+      "zero_modern_border_cliffs": true,
+      "cartographic_notes": "Round 3 sheet (05 Dec 2026) observed via read_file: Panel A shows 4,250 catchments; Panel B (09_mediaeval_seljuk_mamluk_timurid.png) and Panel C (popc_900.png) render mediaeval Anatolian, Iranian, Levantine, Mesopotamian, Egyptian, Maghrebi, Yemeni, Sudanese, and Mauritanian populations with zero 22N desert border artefacts and zero artificial ISO3 inflation, corroborated by Panel D sharpness."
+    }
+  ]
+}

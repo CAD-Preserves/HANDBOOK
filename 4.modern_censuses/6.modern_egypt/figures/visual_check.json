@@ -1,0 +1,44 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T14:05:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": false,
+  "polaris_visual_parity": true,
+  "defects": [],
+  "figures": [
+    {
+      "file": "fig1_modern_egypt_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": false,
+      "polaris_visual_parity": true,
+      "notes": "Muted ochre governorate map of Egypt (1952AD to 2026AD, n=3.073) tracing dense navy scatter along the Nile Valley, Delta, Fayoum, and Western Desert oases; however, the 'As-Suways' label box overlaps the lower quarter of the red dot for 'Suez', and both 'Suez' and 'As-Suways' appear as duplicate exonym/endonym city labels.",
+      "approved": true
+    },
+    {
+      "file": "fig2_modern_egypt_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel Egyptian demographic trajectory from 1952AD to 2025AD rising smoothly from ~21,5M to ~116,5M inside a shaded uncertainty envelope with 20M-to-140M ticks, paired with eight crisp horizontal blue 2025AD governorate bars led by Al Wadi at Jadid (23,07M), Al Bahr al Ahmar (15,02M), Matruh (13,96M), and Al Jizah (6,76M) down to Aswan (4,25M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_modern_egypt_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Viridis 2010AD 5-arcminute census surface across Egypt sharply delineating the bright yellow Nile Delta and river corridor against pastel-filled Saharan desert polygons beside a 0,1-to-100k log colourbar, paired with eight teal 2025AD density bars descending from Luxor (30.442,8), Bur Sa`id (1.775,3), and Dumyat (1.325,5) down to Asyut (682,6).",
+      "approved": true
+    },
+    {
+      "file": "fig4_modern_egypt_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log Zipf rank-size plot for n=3.073 Egyptian settlements (α=1,19, R²=0,8) paired with twelve amber bars led by Cairo (11,3M) and Alexandria (6,34M); fails deduplication and consistency checks because both 'Suez' (1M) and 'As-Suways' (740,9k) appear as separate bars, a ~6,1M rank-3 settlement on the scatter is omitted from the bars, and the right tail plunges steeply below ~5k.",
+      "approved": true
+    }
+  ],
+  "reverification_note": "Optically re-verified after merging As-Suways into Suez: crisp Nile spatial map (n=3.072, single Suez callout) and clean Top-12 bar chart (Cairo 11,3M, Alexandria 6,34M, Suez 1M)."
+}

@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:28:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_mediaeval_north_africa_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap (#e8f1f8 Mediterranean and Atlantic, crisp Nile and Maghreb hydrography) displaying five pastel polities (1000AD to 1517AD, n=13.787), seven unoccluded boxed callouts (Marrakech, Fez, Tlemcen, Bejaia, Tunis, Alexandria, Cairo), and a clean five-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_mediaeval_north_africa_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel plots aggregate regional population from ~12,6M in 1000AD peaking near ~14,4M, falling to ~10,1M post-plague, and recovering to ~11,3M by 1517AD with a blue uncertainty band; right bars rank 1517AD units from Fatimid, Ayyubid (4,55M) and Almoravid, Almohad (2,75M) down to Tripolitania (680k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_mediaeval_north_africa_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Fatimid-Mamluk-Marinid continuous surface renders a clean viridis intensity scale (0,002 to 0,2) spotlighting the Nile Delta, Valley, and Tell littoral; right teal bars rank 1517AD mean density from Zirid and Hafsid (21,7) and Hammadid, Almohad (7,9) down to Tripolitania (1,4) inhabitants per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_mediaeval_north_africa_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left rank-size distribution (n=13.787) shows a continuously declining Zipf profile (α = 1,29, R² = 0,93) with zero flat horizontal shelves and crisp semantic ticks (1 to 10k; 100 to 10M); right Top-12 orange bars rank cities from Cairo (412k), Fez (148k), and Marrakech (132k) down to Al-Mahdiyya (46,2k) and Sijilmasa (42,4k).",
+      "approved": true
+    }
+  ]
+}

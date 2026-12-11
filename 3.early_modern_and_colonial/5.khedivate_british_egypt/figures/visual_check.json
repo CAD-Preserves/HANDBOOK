@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_khedivate_british_egypt_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Khedivate and British-Occupied Egypt (1799AD to 1952AD, n=3.000) renders five pastel regions (Suez Canal & Sinai, Upper Egypt, Cairo & Alexandria, Middle Egypt and Fayum, Lower Egypt) with dense Nile Valley scatter, seven legible callouts (Alexandria, Port Said, Tanta, Mansoura, Cairo, Suez, Asyut), #e8f1f8 seas, and a clean bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_khedivate_british_egypt_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-panel demographic trajectory displays a smooth regional total curve and pale blue uncertainty envelope rising from 1799AD (~4,3M) through 1850AD and 1901AD to 1952AD (~21,5M), paired with 1952AD bars for Lower Egypt (8,35M), Cairo & Alexandria (4,85M), Middle Egypt and Fayum (3,95M), Upper Egypt (3,82M), and Suez Canal & Sinai (530k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_khedivate_british_egypt_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Continuous Khedival Census Surface (1900AD) 5-arcminute log-scaled viridis raster sharply traces the Nile Delta and river corridor against a Per 5' cell colourbar (10 to 10k+), paired with 1952AD Mean Density teal bars led by Lower Egypt (299,3), Cairo & Alexandria (110), Middle Egypt and Fayum (94,7), Upper Egypt (18), and Suez Canal & Sinai (0,8).",
+      "approved": true
+    },
+    {
+      "file": "fig4_khedivate_british_egypt_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Log-log rank-size plot renders Observed (n=3.000) descending smoothly without flat horizontal shelves against a red Zipf fit (α = 0,99, R² = 0,8) with semantic 1k–1M ticks, paired with twelve non-overlapping city bars led by Cairo (2,45M), Alexandria (1,08M), Port Said (202k), Tanta (156k), and El-Mahalla el-Kubra (136,5k) down to Ismailia (82,5k).",
+      "approved": true
+    }
+  ]
+}

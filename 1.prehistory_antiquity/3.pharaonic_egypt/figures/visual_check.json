@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_pharaonic_egypt_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial partition for Pharaonic Egypt to the Persian Conquest (3200BC to 525BC, n=1.434) renders six pastel units (Western Desert Oases, Upper Egypt, Middle Egypt, Sinai and Eastern Desert, Memphis and Fayum Core, Lower Egypt) with crisp Nile river and Delta context, three-column bottom legend, and seven cleanly separated callouts (Sais, Pi-Ramesses, Memphis, Herakleopolis Magna, Amarna, Asyut, Thebes).",
+      "approved": true
+    },
+    {
+      "file": "fig2_pharaonic_egypt_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (3200BC to 525BC) rises steadily from roughly 1,04M to 4,1M inhabitants inside a translucent uncertainty envelope across 1M to 5M ticks; right Leading Units in 525BC ranks six crisp blue bars led by Lower Egypt (1,75M), Upper Egypt (840k) and Middle Egypt (760k) down to Western Desert Oases (90k) and Sinai and Eastern (65k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_pharaonic_egypt_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Pharaonic Nile Basin maps concentrated viridis settlement intensity along the Nile Delta, Fayum oasis and Nile alluvial corridor with European decimal colorbar ticks (0,01, 0,1, 1); right Mean Density (525BC) plots six teal bars headed by Lower Egypt (28,5), Memphis and Fayum Core (8,6) and Middle Egypt (8,6) down to Western Desert Oases (0,3) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_pharaonic_egypt_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=1.434) traces a smooth monotonic rank-size curve with zero flat horizontal shelves, rendered MathText Zipf fit (alpha=0,61, R^2=0,78) and human log ticks (1 to 1k; 100 to 100k); right Leading Catalogued Settlements ranks twelve Pharaonic centres from Memphis (88,5k), Pi-Ramesses (79k) and Thebes (77,5k) down to Mendes (24,2k) and Asyut (23,6k).",
+      "approved": true
+    }
+  ]
+}

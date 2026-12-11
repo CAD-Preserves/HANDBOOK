@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_ancient_anatolia_levant_arabia_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial partition for Ancient Anatolia, the Levant and Arabia (3200BC to 539BC, n=6.025) displays ten pastel subregions with crisp Mediterranean, Red Sea and river hydrology, four-column bottom legend, and seven unobstructed white-boxed callouts (Lampsakos with leader line, Kalchedon, Hattusa, Chios, Sardis, Tyre, Marib) strictly inside panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig2_ancient_anatolia_levant_arabia_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (3200BC to 539BC) climbs smoothly from roughly 2M to 8,2M inhabitants within a translucent uncertainty band across 2M to 10M ticks; right Leading Units in 539BC ranks eight clean blue bars from Western Anatolia (1,45M), Central Anatolia (1,28M) and South Arabian Kingdoms (1,25M) down to North and Central (580k) and Southern Levant (560k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_ancient_anatolia_levant_arabia_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Late Bronze & Iron Age overlays a crisp viridis intensity raster emphasizing Anatolia, Levantine coasts and South Arabian highlands with European decimal colorbar ticks (0,01, 0,1, 1); right Mean Density (539BC) ranks eight teal bars led by Cyprus (19,4), Southern Anatolia (10,6) and Northern Levant (6,8) down to South Arabian Kingdoms (1,7) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_ancient_anatolia_levant_arabia_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=6.025) follows a smooth monotonic curve with zero flat horizontal shelves, rendered MathText Zipf fit (alpha=0,71, R^2=0,59) and human log ticks (1 to 1k; 100 to 100k); right Leading Catalogued Settlements ranks twelve orange bars from Chios (64,1k), Kalchedon (59,7k) and Lampsakos (55,1k) down to Miletus (34,5k) and Marib (34,2k).",
+      "approved": true
+    }
+  ]
+}

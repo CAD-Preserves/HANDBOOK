@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:28:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_safavid_afsharid_qajar_iran_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Full-bleed light vector basemap (#e8f1f8 Caspian and Persian Gulf, crisp rivers and border context) rendering five pastel Iranian macro-regions (1501AD to 1925AD, n=21.733), seven cleanly separated boxed callouts (Tabriz, Rasht, Qazvin, Tehran, Mashhad, Isfahan, Shiraz), and a five-entry bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_safavid_afsharid_qajar_iran_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left panel traces aggregate Iranian population from ~6,3M in 1501AD rising to ~8,1M, dipping to ~6,5M in the late 18th century, and climbing to ~12,7M by 1925AD with blue uncertainty shading; right bars rank 1925AD units from Azerbaijan & Caspian (3,85M) and Central Plateau (3,05M) down to Khorasan & Sistan (1,75M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_safavid_afsharid_qajar_iran_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Safavid-Qajar Benchmark (1700AD) viridis raster with clean log colorbar (50 to 2k per 5' cell) highlights Azerbaijan, Caspian lowlands, Zagros valleys, and Khorasan oases; right teal bars rank 1925AD mean density from Western Zagros (13,7) and Azerbaijan & Caspian (11,1) down to Khorasan & Sistan (2) per km².",
+      "approved": true
+    },
+    {
+      "file": "fig4_safavid_afsharid_qajar_iran_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left rank-size distribution (n=21.733) traces a smooth, continuously declining Zipf curve (α = 0,76, R² = 0,94) with zero horizontal shelves and clean semantic ticks (1 to 10k; 100 to 100k); right Top-12 orange bars rank historic cities from Isfahan (335k), Tehran (252k), and Tabriz (212k) down to Kerman (52,4k) and Yazd (51,8k).",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_handbook_areal_coverage_hero.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Two-by-two equal-area hero partition across MENA, Iran, Afghanistan and Caucasia displays Prehistoric Macro-Catchments (10000BC to 3200BC), Classical Imperial Basins (539BC to 632AD), Ottoman MENA, Anatolia and Levant (1300AD to 1918AD), and Post-Independence Maghreb Admin-1 Units (1951AD to 2026AD) on a crisp #e8f1f8 ocean basemap with pastel polygons, river networks, and zero clipping.",
+      "approved": true
+    },
+    {
+      "file": "fig2_handbook_long_run_trajectories.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Holocene and Pre-Industrial Trajectory plots the 27-territory HANDBOOK domain on log ticks (1M, 10M) from 10000BC to 1900AD with a legible red dashed Black Death and Timurid shock marker; right Modern Macro-Regional Growth (1950AD to 2025AD) tracks six clean trajectories (Turkey, Iran, Levant and Iraq, Egypt, Maghreb and Libya, Arabian Peninsula) under an unobstructed two-column legend.",
+      "approved": true
+    },
+    {
+      "file": "fig3_handbook_kriging_diagnostics.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Semivariogram Calibration (nu=3/2) plots empirical bins against a smooth red Matern curve (tau_1=1,52, R^2=0,999) with British English Normalised semivariance and European decimal ticks (0 to 1); right Domestic Archaeological Site Mass by Horizon ranks ten teal bars from Epipalaeolithic and Early Neolithic (1,5k) peaking at Roman, Parthian and Kushan (12k) down to Ottoman, Safavid and Qajar Era (1,9k).",
+      "approved": true
+    },
+    {
+      "file": "fig4_handbook_urban_hierarchy.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Contemporary MENA Rank-Size Curve (n=88.339) renders a smooth monotonic Zipf distribution (alpha=1,25, R^2=0,98) on human log ticks (1 to 100k; 100 to 1B) with zero horizontal shelves; right Leading Metropolitan Centres (2020AD to 2025AD) ranks fourteen crisp blue bars from Istanbul (15,9M), Cairo (11,3M), Tehran (9,86M) and Baghdad (8,13M) down to Algiers (3,42M).",
+      "approved": true
+    }
+  ]
+}

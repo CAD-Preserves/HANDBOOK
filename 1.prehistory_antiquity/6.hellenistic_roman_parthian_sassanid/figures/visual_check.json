@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_hellenistic_roman_parthian_sassanid_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Equal-area spatial partition for Hellenistic, Roman and Parthian-Sassanid Eras (539BC to 632AD, n=15.855) maps ten pastel imperial basins from Mauretania and Numidia to Kushan Afghanistan with crisp Mediterranean coastlines and rivers, four-column bottom legend, and seven unobstructed white-boxed callouts (Carthage, Nicomedia, Ephesus, Antioch, Alexandria, Ctesiphon, Bactra).",
+      "approved": true
+    },
+    {
+      "file": "fig2_hellenistic_roman_parthian_sassanid_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Aggregate Population Trajectory (539BC to 632AD) climbs from roughly 26,7M to a peak near 53M around 242AD before contracting to 42M by 632AD inside a translucent uncertainty envelope on 10M to 70M ticks; right Leading Units in 632AD ranks eight blue bars led by Parthian & Sassanid Iran (7,6M), Roman Anatolia & Cyprus (7,4M) and Sassanid Mesopotamia (5,2M) down to Kushan Afghanistan (2,55M).",
+      "approved": true
+    },
+    {
+      "file": "fig3_hellenistic_roman_parthian_sassanid_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Continuous Surface: Roman, Parthian & Kushan Peak renders a crisp viridis intensity surface across North African littoral, Nile Valley, Levant, Anatolia, Mesopotamia and Bactria with European decimal colorbar ticks (0,01, 0,1, 1); right Mean Density (632AD) ranks eight teal bars led by Carthage and Africa (20,9) and Seleucid & Roman Levant (20,9) down to Parthian & Sassanid Iran (5,1) inhabitants per km^2.",
+      "approved": true
+    },
+    {
+      "file": "fig4_hellenistic_roman_parthian_sassanid_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=15.855) traces a smooth monotonic log-log curve with zero flat horizontal shelves, rendered MathText Zipf fit (alpha=0,75, R^2=0,75) and human ticks (1 to 10k; 100 to 1M); right Leading Catalogued Settlements ranks twelve classical metropolises from Alexandria (465k), Ctesiphon (415k), Antioch (348k) and Carthage (312k) down to Bactra (85,5k) and Nicomedia (82,5k).",
+      "approved": true
+    }
+  ]
+}

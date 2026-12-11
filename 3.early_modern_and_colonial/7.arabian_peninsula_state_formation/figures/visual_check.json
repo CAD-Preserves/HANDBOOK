@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_arabian_peninsula_state_formation_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Spatial map of Arabian Peninsula State Formation to 1971 (1900AD to 1971AD, n=5.235) depicts six pastel macro-units (Najd & Al-Hasa, Hejaz and Asir, Yemen & Aden, Muscat & Oman, Bahrain, Qatar & UAE, Kuwait) with clustered settlement points along Yemen, Hejaz, Najd, and Oman, seven clear callouts (Kuwait City, Medina, Riyadh, Jeddah, Taif, Sanaa, Aden), and a clean bottom legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_arabian_peninsula_state_formation_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Aggregate Population Trajectory traces a smooth blue regional total curve with pale blue uncertainty band rising from 1900AD (~5,5M) through 1932AD and 1950AD to 1971AD (~14,6M), paired with 1971AD unit bars for Yemen & Aden (6,35M), Najd & Al-Hasa (3,15M), Hejaz and Asir (2,95M), Kuwait (790k), Muscat & Oman (745k), and Bahrain, Qatar & UAE (625k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_arabian_peninsula_state_formation_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Mid-Century Benchmark (1950AD) log-scaled viridis surface contrasts densely settled Yemen highlands, Asir, Hejaz, and northern Oman against the sparse Rub' al Khali over a 0,01–10k colourbar, paired with 1971AD Mean Density teal bars led by Kuwait (45,2), Yemen & Aden (14), Bahrain, Qatar & UAE (7,5), Hejaz and Asir (4,7), Najd & Al-Hasa (2,4), and Muscat & Oman (2,4).",
+      "approved": true
+    },
+    {
+      "file": "fig4_arabian_peninsula_state_formation_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Rank-size scatter displays Observed (n=5.235) descending smoothly without flat horizontal shelves alongside a red Zipf regression (α = 1,35, R² = 0,93) with 100–10M ticks, paired with twelve unclipped orange settlement bars led by Riyadh (420k), Jeddah (380k), Mecca (310k), Aden (235k), Kuwait City (225k), and Medina (160k) down to Dubai (85k).",
+      "approved": true
+    }
+  ]
+}

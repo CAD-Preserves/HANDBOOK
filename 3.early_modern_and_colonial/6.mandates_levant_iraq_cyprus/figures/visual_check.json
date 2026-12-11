@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T13:27:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig1_mandates_levant_iraq_cyprus_spatial.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Vector spatial map of British and French Mandates in the Levant, Iraq and Cyprus (1918AD to 1960AD, n=10.343) shades six pastel mandate territories with dense settlement scatter across the Levant coast, Cyprus, and Mesopotamia, seven unoccluded callouts (Aleppo, Beirut, Damascus, Haifa, Amman, Jerusalem, Baghdad), #e8f1f8 seas, and a clean six-item legend.",
+      "approved": true
+    },
+    {
+      "file": "fig2_mandates_levant_iraq_cyprus_trajectory.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Territorial Trajectories panel tracks six separate mandate series across 1918AD–1960AD with an unoccluded two-column top-left legend, paired with Terminal Sub-Region Population bars for Mandate Iraq (1932: 3,45M), Mandate Syria (1946: 3,05M), Mandate Palestine (1948: 1,95M), Mandate Lebanon (1946: 1,18M), Crown Colony Cyprus (1960: 574k), and Transjordan (1946: 430k).",
+      "approved": true
+    },
+    {
+      "file": "fig3_mandates_levant_iraq_cyprus_density.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Continuous Mandate Benchmark (1930AD) 5-arcminute viridis surface clearly resolves coastal Levant, Cypriot, and Tigris–Euphrates population belts against a 0,01–1k+ colourbar, paired with Terminal Mean Density teal bars led by Mandate Lebanon (113,7), Mandate Palestine (68), Crown Colony Cyprus (61,8), Mandate Syria (15,9), Mandate Iraq (7,8), and Transjordan (4,4).",
+      "approved": true
+    },
+    {
+      "file": "fig4_mandates_levant_iraq_cyprus_settlements.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Settlement Rank-Size Distribution renders Observed (n=10.343) smoothly without horizontal shelves against a red Zipf line (α = 1,17, R² = 0,97) across 100–10M ticks, paired with twelve clean horizontal orange bars led by Baghdad (793,2k), Damascus (530k), Beirut (450k), Aleppo (425,5k), Amman (218k), and Jerusalem (205,1k) down to Kirkuk (120,4k).",
+      "approved": true
+    }
+  ]
+}

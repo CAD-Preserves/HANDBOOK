@@ -1,0 +1,261 @@
+{
+  "approved_at": "2026-12-07T06:43:56.607Z",
+  "auditor_conv_id": "833deada-566c-4117-a503-faa09d52fd88",
+  "auditor_role": "viscount_adm123_auditor",
+  "layers_verified": [
+    {
+      "adm_level": 1,
+      "layer_id": "HANDBOOK_ADM1_ANTIQUITY_BYZANTINE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_-3100.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_-500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_-500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_100.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_100.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_500.png"
+      ],
+      "recorded_at": "2026-12-07T06:30:43.873Z",
+      "source": "AWMC / DARMC / Pleiades / OHM / Kiepert / Seleucid & Egyptian Nomes (-3150..600)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "HANDBOOK_ADM1_ISLAMIC_MAMLUK_ILKHANATE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1300.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1500.png"
+      ],
+      "recorded_at": "2026-12-07T06:30:43.959Z",
+      "source": "Byzantine Themes (780/1025) / Syria Junds (9c) / Euratlas / DARMC Crusader / Anatolian Beyliks (1300) / Ilkhanate (1337) / Mamluk (1315) / Africa Nubia",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "HANDBOOK_ADM1_OTTOMAN_SAFAVID_QAJAR_MAGHREB",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1700.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1800.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1820.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1820.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1850.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1850.png"
+      ],
+      "recorded_at": "2026-12-07T06:30:44.043Z",
+      "source": "Ottoman Eyalets (1609/1795) / Safavid Iran (1660) / Qajar Velayats / Ottoman Algeria & Funj Archive (Africa Research Files) / Egypt Mudiriyas",
+      "tier": "raster_traced"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "HANDBOOK_ADM1_LATE_OTTOMAN_IMPERIAL_MANDATE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1930.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1940.png"
+      ],
+      "recorded_at": "2026-12-07T06:30:44.141Z",
+      "source": "Ottoman Vilayets 1900 (Karpat/McCarthy) / Imperiia 1897 / French & British Mandates / Early Republic Turkey, Iraq & Pahlavi Iran",
+      "tier": "svg_vector"
+    },
+    {
+      "adm_level": 1,
+      "layer_id": "HANDBOOK_ADM1_POSTWAR_MODERN",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_2026.png"
+      ],
+      "recorded_at": "2026-12-07T06:30:44.238Z",
+      "source": "geoBoundaries ADM1 / UN OCHA COD-AB / GADM 4.1 / National Censuses (CAPMAS, TUIK, SCI, HCP, ONS, PCBS, DOS)",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "HANDBOOK_ADM2_ANCIENT_BYZANTINE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_-500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_100.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_300.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_500.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_600.png"
+      ],
+      "recorded_at": "2026-12-07T06:31:03.976Z",
+      "source": "Egyptian Nomes / DARMC Diocletian CE 303 & AWMC Notitia Dignitatum CE 400 / Hierokles Synecdemus ADM2",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "HANDBOOK_ADM2_IMPERIIA_OTTOMAN_MANDATE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1820.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1820.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1850.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1930.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1930.png"
+      ],
+      "recorded_at": "2026-12-07T06:31:04.054Z",
+      "source": "Ottoman Levant Sanjaks (1843/1896) / Imperiia Transcaucasia Uyezds (1820s-1897) / Mandate Syria-Lebanon & IPS Palestine Subdistricts / Husainid Tunisia Caidats",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 2,
+      "layer_id": "HANDBOOK_ADM2_POSTWAR_MODERN",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_2026.png"
+      ],
+      "recorded_at": "2026-12-07T06:31:04.131Z",
+      "source": "geoBoundaries ADM2 / UN OCHA COD-AB / GADM 4.1 / TUIK, SCI, CAPMAS, ONS, HCP & Populstat ADM2 Censuses",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "HANDBOOK_ADM3_OTTOMAN_MANDATE",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_1870.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_1900.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_1930.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_1930.png"
+      ],
+      "recorded_at": "2026-12-07T06:31:04.210Z",
+      "source": "Harvard Dataverse Ottoman Levant Kazas (1896) / IPS Mandate Palestine 1945 Village Statistics",
+      "tier": "hgis_vector"
+    },
+    {
+      "adm_level": 3,
+      "layer_id": "HANDBOOK_ADM3_POSTWAR_MODERN",
+      "pngs": [
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_1950.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_1980.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_2000.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_2024.png",
+        "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_2026.png"
+      ],
+      "recorded_at": "2026-12-07T06:31:04.295Z",
+      "source": "CAPMAS Egypt 1996 Shiyakhas (Zenodo 13789329) / HCP Morocco Communes / Syria 2004 Nahiyas / ONS Algeria / TUIK / Wikidata P1082",
+      "tier": "hgis_vector"
+    }
+  ],
+  "protocol_version": "9.0_adm123_swarm",
+  "region": "HANDBOOK",
+  "round": 2,
+  "status": "APPROVED",
+  "summary_notes": [
+    {
+      "note": "Round 2 audit PASS across all 10 ADM1/2/3 layers: Algeria 58 wilayas enumerated 2023-2026 (HB_DZA58_00 Adrar=256760.0), Abu Hamad outlier cleared (null), Egypt desert ADM2 gaps sealed across 1952-2026, HB_DZA_A3_0091 Ammari resolved, Tehran ADM2 split intact, mass conservation and gatekeepers passed."
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "visual_audits": [
+    {
+      "audited_at": "2026-12-07T05:00:44.775Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM1_ANTIQUITY_BYZANTINE",
+      "notes": "PASS: Genuine Kiepert Achaemenid satrapies, Egyptian nomes, OHM/DARMC Roman provinces, and Notitia Dignitatum (-3100..500); crisp alignment, zero modern GADM/geoBoundaries or banned sources.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_-500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:00:57.698Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM1_ISLAMIC_MAMLUK_ILKHANATE",
+      "notes": "PASS: Authentic Byzantine Themes, Bilad al-Sham Ajnad, Euratlas/DARMC, Anatolian Beyliks, Ilkhanate, Mamluk Niyabat, and Africa Research Files Nubia (1000..1500); crisp alignment, zero modern grids or banned sources.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1000.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:01:09.331Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM1_OTTOMAN_SAFAVID_QAJAR_MAGHREB",
+      "notes": "PASS: Genuine Ottoman Eyalets (1609/1795), Safavid Iran (1660), Qajar Velayats, Egypt Mudiriyas, and local Africa Research Files Ottoman Algeria & Funj plates verified via blind-blend overlays; crisp borders, zero anachronistic grids.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1700.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:01:20.470Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM1_LATE_OTTOMAN_IMPERIAL_MANDATE",
+      "notes": "PASS: Ottoman Vilayets 1900 (verified with blind-blend), Imperiia 1897, French/British Mandates, Early Republic Turkey, Kingdom of Iraq Liwas, and Pahlavi Iran Ten Ostans (1900..1940); crisp alignment and zero banned sources.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/HANDBOOK_adm1_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:01:44.312Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM2_ANCIENT_BYZANTINE",
+      "notes": "PASS: Authentic Egyptian Nomes (-500/100) and DARMC Diocletian 303 / AWMC Notitia Dignitatum 400 / Hierokles Synecdemus ADM2 divisions (300..600); clean vector/raster alignment with zero modern grids.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_500.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:01:56.015Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM2_IMPERIIA_OTTOMAN_MANDATE",
+      "notes": "PASS: Genuine Imperiia Transcaucasia uyezds/khanates (1820s-1897), Ottoman Levant sanjaks (1843/1896), IPS Mandate Palestine & Syria-Lebanon subdistricts, and Husainid Tunisia caidats; crisp alignment and zero banned sources.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/HANDBOOK_adm2_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T05:02:20.228Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM3_OTTOMAN_MANDATE",
+      "notes": "PASS: Authentic Harvard Dataverse Ottoman Levant kazas (1896) and IPS Mandate Palestine 1945 Village Statistics + French Mandate Syria/Lebanon kazas (1870..1930); crisp polygon alignment and zero anachronisms.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/HANDBOOK_adm3_1900.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T06:33:13.936Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM1_POSTWAR_MODERN",
+      "notes": "PASS Round 2: Verified qa_adm1_2024.png (enum=449/456, pop=602,110,618), qa_adm1_2026.png (enum=445/456, pop=602,783,211), and HANDBOOK_adm1_{1980,2000,2024}.png; all 58 HB_DZA58_* Algerian wilayas are enumerated cleanly with Adrar=256760.0 and zero MRT collision.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm1/qa_adm1_2026.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T06:33:28.960Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM2_POSTWAR_MODERN",
+      "notes": "PASS Round 2: Verified qa_adm2_{1980,2000,2024,2026}.png and HANDBOOK_adm2_{1980,2000,2024}.png; HB_SDN_A2_0001 Abu Hamad outlier cleared (null), Egypt Eastern/Western Desert gaps sealed with Frontier Governorates & Khareg al-Zimam remainders, and Tehran ADM2 split intact.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm2/qa_adm2_2026.png",
+      "status": "PASS"
+    },
+    {
+      "audited_at": "2026-12-07T06:33:43.290Z",
+      "auditor_id": "833deada-566c-4117-a503-faa09d52fd88",
+      "layer_id": "HANDBOOK_ADM3_POSTWAR_MODERN",
+      "notes": "PASS Round 2: Verified qa_adm3_{1980,2000,2024,2026}.png and HANDBOOK_adm3_{1980,2000,2024}.png; former mojibake polygon resolved to HB_DZA_A3_0091 Ammari (7841.0, ONS 2008), zero '?' or U+FFFD placeholders in ADM3 2024/2026 metadata.",
+      "png": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/qa_visuals/adm3/qa_adm3_2026.png",
+      "status": "PASS"
+    }
+  ],
+  "worker_conv_id": "31ae9fb9-e9ee-4876-b033-3e4d5d2e48ca"
+}

@@ -1,0 +1,34 @@
+{
+  "approved": true,
+  "status": "PASS",
+  "verified_at": "2026-11-23T22:24:00Z",
+  "inspected_via_read_file": true,
+  "zero_occlusion_and_in_panel_bounds": true,
+  "polaris_visual_parity": true,
+  "figures": [
+    {
+      "file": "fig_01_map.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Ancient and Mediaeval Sudan and Nubia (2500BC-1821) projected vector map delineates eight historical Nubian, Darfur, Kordofan, Beja, Funj and Shilluk polities along the Nile hydrography with zero modern borders, an unobstructed three-column eight-entry bottom legend, and seven legible white-boxed callouts (Kerma, Napata, Old Dongola, Meroe, Soba, Arbaji, Sennar) cleanly separated within panel bounds.",
+      "approved": true
+    },
+    {
+      "file": "fig_02_trends.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Three-panel Nubian trajectory sheet shows A. Regional & Urban Population (1700BC-1821) on 10k to 10M log ticks, B. Attested Settlement Count climbing from 11 to roughly 86 on 0 to 100 ticks with clean headroom, and C. Leading Urban Centres tracking Soba (peaking near 32k), Meroe (30k), Sennar (29k), Old Dongola (24k) and Napata (16k) across 0 to 40k ticks with unobstructed top-left legends.",
+      "approved": true
+    },
+    {
+      "file": "fig_03_rank_size.png",
+      "status": "PASS",
+      "zero_occlusion_and_in_panel_bounds": true,
+      "polaris_visual_parity": true,
+      "notes": "Left Settlement Rank-Size Distribution (n=131) aligns observed settlements with an OLS fit (q=0,74, R^2=0,98) and Zipf reference (q=1) on plain human log ticks (1 to 100; 100 to 10k); right Sub-Regional Density in 1820 displays eight horizontal bars with European decimal labels from Funj Sultanate of Sennar (3,42) and Island of Meroe, Alodia (2,4) down to Lower Nubia and Nobatia (0,07) on 0 to 4 ticks.",
+      "approved": true
+    }
+  ]
+}

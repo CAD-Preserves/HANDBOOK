@@ -1,0 +1,1049 @@
+{
+  "aligned_plates": [
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.8822,
+      "land_water_iou": 0.9528,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/byzantine_anatolia_780/overlay_byzantine_anatolia_780.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "byzantine_anatolia_780",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/byzantine_anatolia_780/report_byzantine_anatolia_780.json",
+      "rms_px": 1.02,
+      "verified_at": "2026-12-03T09:44:20.801Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\byzantine_anatolia_780\\report_byzantine_anatolia_780.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9616,
+      "land_water_iou": 0.9794,
+      "max_jacobian_anisotropy": 1,
+      "overlay_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/syria_junds_9c/overlay_syria_junds_9c.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "syria_junds_9c",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/syria_junds_9c/report_syria_junds_9c.json",
+      "rms_px": 0.73,
+      "verified_at": "2026-12-03T09:44:20.921Z",
+      "water_params_path": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\syria_junds_9c\\report_syria_junds_9c.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9381,
+      "land_water_iou": 0.9439,
+      "max_jacobian_anisotropy": 1.1881,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_vilayets_1900\\overlay_ottoman_vilayets_1900.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "ottoman_vilayets_1900",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_vilayets_1900\\report_ottoman_vilayets_1900.json",
+      "rms_px": 1.256,
+      "verified_at": "2026-12-03T09:54:27.582Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_vilayets_1900\\report_ottoman_vilayets_1900.json.water_params.json",
+      "worst_tile_median_px": 2.236,
+      "worst_tile_recall_3px": 0.7323
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9523,
+      "land_water_iou": 0.9617,
+      "max_jacobian_anisotropy": 0.9524,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\safavid_iran_1660\\overlay_safavid_iran_1660.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "safavid_iran_1660",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\safavid_iran_1660\\report_safavid_iran_1660.json",
+      "rms_px": 0.336,
+      "verified_at": "2026-12-03T09:54:27.659Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\safavid_iran_1660\\report_safavid_iran_1660.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9318
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9935,
+      "land_water_iou": 0.9121,
+      "max_jacobian_anisotropy": 0.9711,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\egypt_lower_nomes\\overlay_egypt_lower_nomes.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "egypt_lower_nomes",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\egypt_lower_nomes\\report_egypt_lower_nomes.json",
+      "rms_px": 0.766,
+      "verified_at": "2026-12-03T09:54:27.738Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\egypt_lower_nomes\\report_egypt_lower_nomes.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9645,
+      "land_water_iou": 0.986,
+      "max_jacobian_anisotropy": 0.9601,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\mamluk_1315_provinces\\overlay_mamluk_1315_provinces.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "mamluk_1315_provinces",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\mamluk_1315_provinces\\report_mamluk_1315_provinces.json",
+      "rms_px": 0.333,
+      "verified_at": "2026-12-03T09:54:27.904Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\mamluk_1315_provinces\\report_mamluk_1315_provinces.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 0.9926
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9728,
+      "land_water_iou": 0.9574,
+      "max_jacobian_anisotropy": 1.0783,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1250_1517\\overlay_africa_ne_1250_1517.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "africa_ne_1250_1517",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1250_1517\\report_africa_ne_1250_1517.json",
+      "rms_px": 1.772,
+      "verified_at": "2026-12-03T09:54:27.984Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1250_1517\\report_africa_ne_1250_1517.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8962,
+      "land_water_iou": 0.9434,
+      "max_jacobian_anisotropy": 1.1739,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\byzantine_themes_1025\\overlay_byzantine_themes_1025.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "byzantine_themes_1025",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\byzantine_themes_1025\\report_byzantine_themes_1025.json",
+      "rms_px": 0.239,
+      "verified_at": "2026-12-03T10:01:07.578Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\byzantine_themes_1025\\report_byzantine_themes_1025.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.911
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9179,
+      "land_water_iou": 0.9407,
+      "max_jacobian_anisotropy": 1.4495,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_eyalets_1795\\overlay_ottoman_eyalets_1795.png",
+      "partition_count": 4,
+      "partition_mode": "auto_continuous_2x2",
+      "plate_id": "ottoman_eyalets_1795",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_eyalets_1795\\report_ottoman_eyalets_1795.json",
+      "rms_px": 1.482,
+      "verified_at": "2026-12-03T10:03:22.185Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_eyalets_1795\\report_ottoman_eyalets_1795.json.water_params.json",
+      "worst_tile_median_px": 3,
+      "worst_tile_recall_3px": 0.5245
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9707,
+      "land_water_iou": 0.9547,
+      "max_jacobian_anisotropy": 1.1191,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1600_funj\\overlay_africa_ne_1600_funj.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "africa_ne_1600_funj",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1600_funj\\report_africa_ne_1600_funj.json",
+      "rms_px": 1.805,
+      "verified_at": "2026-12-03T10:03:22.476Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_ne_1600_funj\\report_africa_ne_1600_funj.json.water_params.json",
+      "worst_tile_median_px": 1,
+      "worst_tile_recall_3px": 0.9779
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.9046,
+      "land_water_iou": 0.9474,
+      "max_jacobian_anisotropy": 1.1426,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\anatolian_beyliks_1300\\overlay_anatolian_beyliks_1300.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "anatolian_beyliks_1300",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\anatolian_beyliks_1300\\report_anatolian_beyliks_1300.json",
+      "rms_px": 0.109,
+      "verified_at": "2026-12-03T10:07:32.570Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\anatolian_beyliks_1300\\report_anatolian_beyliks_1300.json.water_params.json",
+      "worst_tile_median_px": 1.414,
+      "worst_tile_recall_3px": 0.9782
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9855,
+      "land_water_iou": 0.9446,
+      "max_jacobian_anisotropy": 1.0132,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_algeria_ottoman\\overlay_africa_algeria_ottoman.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "africa_algeria_ottoman",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_algeria_ottoman\\report_africa_algeria_ottoman.json",
+      "rms_px": 1.327,
+      "verified_at": "2026-12-03T10:12:35.770Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\africa_algeria_ottoman\\report_africa_algeria_ottoman.json.water_params.json",
+      "worst_tile_median_px": 0,
+      "worst_tile_recall_3px": 1
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9367,
+      "land_water_iou": 0.9651,
+      "max_jacobian_anisotropy": 1.4402,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\seleucid_200bc\\overlay_seleucid_200bc.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "seleucid_200bc",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\seleucid_200bc\\report_seleucid_200bc.json",
+      "rms_px": 0.52,
+      "verified_at": "2026-12-03T10:12:35.864Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\seleucid_200bc\\report_seleucid_200bc.json.water_params.json",
+      "worst_tile_median_px": 2,
+      "worst_tile_recall_3px": 0.6329
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.8944,
+      "land_water_iou": 0.9466,
+      "max_jacobian_anisotropy": 1.3345,
+      "overlay_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ilkhanate_breakup_1337\\overlay_ilkhanate_breakup_1337.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "ilkhanate_breakup_1337",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ilkhanate_breakup_1337\\report_ilkhanate_breakup_1337.json",
+      "rms_px": 0.392,
+      "verified_at": "2026-12-03T10:12:35.954Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ilkhanate_breakup_1337\\report_ilkhanate_breakup_1337.json.water_params.json",
+      "worst_tile_median_px": 1.707,
+      "worst_tile_recall_3px": 0.5703
+    },
+    {
+      "coast_chamfer_median_px": 0,
+      "edge_f1_3px": 0.9934,
+      "land_water_iou": 0.8682,
+      "max_jacobian_anisotropy": 1.2008,
+      "overlay_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/egypt_upper_nomes/overlay_egypt_upper_nomes.png",
+      "partition_count": 0,
+      "partition_mode": "single",
+      "plate_id": "egypt_upper_nomes",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/egypt_upper_nomes/report_egypt_upper_nomes.json",
+      "rms_px": 0,
+      "verified_at": "2026-12-03T11:36:02.472Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\egypt_upper_nomes\\report_egypt_upper_nomes.json.water_params.json",
+      "worst_tile_median_px": 1.207,
+      "worst_tile_recall_3px": 0.9286
+    },
+    {
+      "coast_chamfer_median_px": 1,
+      "edge_f1_3px": 0.8879,
+      "land_water_iou": 0.9444,
+      "max_jacobian_anisotropy": 1.7763,
+      "overlay_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/ottoman_eyalets_1609/overlay_ottoman_eyalets_1609.png",
+      "partition_count": 4,
+      "partition_mode": "auto_continuous_2x2",
+      "plate_id": "ottoman_eyalets_1609",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/georef/ottoman_eyalets_1609/report_ottoman_eyalets_1609.json",
+      "rms_px": 1.157,
+      "verified_at": "2026-12-03T11:38:25.003Z",
+      "water_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\georef\\ottoman_eyalets_1609\\report_ottoman_eyalets_1609.json.water_params.json",
+      "worst_tile_median_px": 1.707,
+      "worst_tile_recall_3px": 0.7298
+    }
+  ],
+  "approved_at": "2026-12-03T13:51:03.187Z",
+  "auditor_conv_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+  "auditor_role": "viscount_subadmin_auditor",
+  "inspected_blind_overlays": [
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_zoom_crops.png",
+      "notes": "Inspected blind_blend, 4x zoom_crops, and 3-panel georef overlay for Tier-2 SVG ottoman_vilayets_1900 (31 units): all Anatolian, Levantine, Iraqi, Hejaz, Kuwait, Lahsa, Cyprus, Aegean Archipelago, Egypt, Tripolitania, and Tunis boundaries align cleanly with zero simplification (simplify_tol_deg=0), zero city-label holes, crisp Lake Van and Aegean island geometry, and proper NE-10m Gulf of Sirte clipping.",
+      "plate_id": "ottoman_vilayets_1900"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_zoom_crops.png",
+      "notes": "Inspected blind_blend, 4x zoom_crops, and georef overlay for Tier-2 SVG syria_junds_9c (6 Bilad al-Sham junds): all dashed SVG boundaries for Al-Thughur wa al-Awasim, Qinnasrin, Hims, Dimashq, al-Urdunn, and Filastin track dead-centre at hr_scale=12 (simplify_tol_deg=0, Med=0.00px) with zero city-circle holes and crisp Levantine coastline match.",
+      "plate_id": "syria_junds_9c"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_zoom_crops.png",
+      "notes": "Round 2 verified clean: all three grey-background modern-border units (Sarbadar, Kartids, Shabankara) dropped; four drawn historical polities (Chupanid, Jalayirid, Injuid, Muzaffarid) trace exact curved SVG outlines with restored Muzaffarid eastern lobe 55, closed Chupanid northern hole 243, and restored Jalayirid southern Iraq slivers 84/85; simplify_tol_deg=0.0 and zero inland exclaves.",
+      "plate_id": "ilkhanate_breakup_1337"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_zoom_crops.png",
+      "notes": "Round 3 PASS verified: bogus 83px Ardabil city-dot unit 176 dropped and cleanly absorbed into Crown Provinces (confirmed in Zoom 4); Qeshm Island (segment 157) added to Eastern Mamalek alongside Bahrain (158); all 9 drawn Safavid SVG polygons (Kartli, NW Mamalek, Kurdistan, Lorestan-Arabestan, Khuzestan-Kuhgiluyeh, Crown Provinces, Eastern Mamalek+Qeshm, Dasht-e Kavir-Lut, Bahrain) align at sub-pixel precision across Zooms 1-4 with simplify_tol_deg=0.0 and zero exclaves.",
+      "plate_id": "safavid_iran_1660"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_zoom_crops.png",
+      "notes": "Round 2 PASS verified: clean Tier-2 SVG extraction (24 units, simplify_tol_deg=0.0, min_verts_per_deg=70.154, zero inland exclaves) heals all white SVG stroke seams across Zooms 1-4 (Osman, Ankara, Rum, Germiyan, Sahib Ata, Eshref, Karaman, Candar, Chobanids, Pervane); full Cyprus Karpass Peninsula restored; Byzantine/Menteshe Aegean & Marmara islands mapped cleanly; Cilician Armenia (228) vs Ilkhanate (227) exact SVG vector match; bottom-right L-artefact unassigned.",
+      "plate_id": "anatolian_beyliks_1300"
+    },
+    {
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_blind_blend.png",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_zoom_crops.png",
+      "notes": "Round 2 PASS verified: stripped Ducate halo paths and town dots, leaving 31 cleanly tiled Byzantine themes (simplify_tol_deg=0.0, min_verts_per_deg=80.503, zero exclaves, zero duplicate segment IDs); Iberia, Derzene, Vasprakania, Taron, Keltzene, Mesopotamia, Melitene, Lykandos, Pareuphratidai, Kilikia, Doliche, Antiocheia (incl. Tripoli) align at sub-pixel precision across Zooms 1-4; Samos, Aigaion Pelagos, Paphlagonia, Seleukeia, Opsikion (Kyzikos), and Macedonia all properly separated.",
+      "plate_id": "byzantine_themes_1025"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes_zoom_crops.png",
+      "notes": "Tier 2 SVG extraction of all 20 Lower Egypt Delta nomes plus Wadi Natrun, Faiyum/Lahun/Meidum (Nomes 21-22 including interior desert enclave seg 5), and Herakleopolis (Nome 20) aligns tightly to Mediterranean and Nile Delta coastline with clean distributary-channel and red-bar splits, zero text or red-dot holes, zero duplicate segment IDs, and hr_scale=16.",
+      "plate_id": "egypt_lower_nomes"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_zoom_crops.png",
+      "notes": "Round 2 fixes every merge-map issue: all 28 Ottoman Eyalets cleanly aligned to Black Sea/Mediterranean/Red Sea/Persian Gulf coasts, Adana trimmed to [114,117,119] with 116 in Anadolu and 120 in Karaman, Rum coastal slivers 88/91/96 moved out of Trabzon, Lake Van (235) restored to open water in Zoom 3, zero duplicate segment IDs, hr_scale=4.",
+      "plate_id": "ottoman_eyalets_1795"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_zoom_crops.png",
+      "notes": "Round 2 from strictly local Africa Research Files archive resolves all dotted-closure defects: coastal crossover onto Beylik of the East eliminated in Zoom 3, mid-eastern Titteri-East curved arc cleanly followed in Zoom 2, eastern Algeria-Tunisia dash-dot bulge traced to bottom margin, Dar al-Sultan contiguous north of Medea, tight Maghreb coastline georef, zero duplicates, hr_scale=10.",
+      "plate_id": "africa_algeria_ottoman"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517_zoom_crops.png",
+      "notes": "Museum-grade Tier 3 trace from local Africa Research Files archive: pixel-tight Alexandria/Suez/Aqaba/Jidda/Sawakin coastline alignment, clean Step 2D stripe fusion across Hijaz (seg 16) and the S-curved Nile Valley of Makuria (seg 25) plus Mamluk Egypt/Sinai/Levant (5), Maris (21-24), and Alodia (27), zero text holes or halos, zero duplicate IDs, hr_scale=6.",
+      "plate_id": "africa_ne_1250_1517"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_zoom_crops.png",
+      "notes": "Round 2 verified clean from strictly local Africa Research Files archive: dropping Ethiopian Empire (seg 27) completely eliminated the bottom-margin ribbon leak; confirmed zero duplicate segment IDs (Egypt=[4,5,6,7,15,18,19,20,22], Berberistan=[21]); razor-sharp Step 2D stripe fusion across Berberistan, Habesh, Darfur, Taqali plus Funj and Ottoman Egypt/Hijaz, tight Red Sea/Nile georef, hr_scale=5.",
+      "plate_id": "africa_ne_1600_funj"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_zoom_crops.png",
+      "notes": "Round 2 resolves every omission cleanly across 21 Mamluk niyabat and vassal emirates: Sharifate of Mecca now solid to Red Sea Jeddah coast, Hauran/Transjordan completely tiled by Al Mira/Al Mahdi/Banu Uqba/Damascus in Zooms 1-2, Nile Delta Cairo triangle (seg 398) filled in Zoom 3, Beja Suakin slivers included, pixel-tight georef, zero duplicates, hr_scale=5.",
+      "plate_id": "mamluk_1315_provinces"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_zoom_crops.png",
+      "notes": "Round 2 is museum-grade: Red Sea/Gulf of Suez GCPs lock coastline pixel-tight (edge_f1=0.9934), all 21 continuous Upper Egypt units from First Cataract/Aswan/Kom Ombo through Edfu (cleanly split from Nome 1), Thebes, Hermopolis/Amarna (Nome 15 restored), Asyut, Cynopolis, Oxyrhynchus, Faiyum, and Kharga Oasis trace every red divider bar cleanly with zero valley gaps, zero Delta overlap, zero duplicates, hr_scale=13.",
+      "plate_id": "egypt_upper_nomes"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_zoom_crops.png",
+      "notes": "Museum-grade Tier 2 SVG extraction of all 9 Byzantine themes ca. 780 AD (Thrace, Optimatoi cleanly split at Bosporus, Bucellarian, Armeniac, Opsician, Thracesian, Anatolic, Cibyrrhaeots, Abasgia) with sub-pixel fidelity along every dashed provincial boundary across Zooms 1-4, pixel-tight Aegean/Black Sea/Mediterranean georef, zero text/city holes, zero duplicates (segs 1-54 partitioned cleanly), hr_scale=7.",
+      "plate_id": "byzantine_anatolia_780"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_zoom_crops.png",
+      "notes": "Round 3 achieves 1:1 fidelity to every drawn black provincial border across 27 Ottoman eyalets and vassals (rms_px=1.16, land_water_iou=0.9444): Aleppo cleanly split from Raqqa/Diyarbekir and Damascus/Tripoli in Zooms 1-4, Rumelia (East Thrace/Istanbul) and Archipelago islands restored in Zoom 3, Trabzon/Adana/Caucasus/Basra/Lahsa/Hejaz clean, Tunis/Tripolitania locked cleanly to NE Mediterranean coastline, zero duplicates, hr_scale=3.",
+      "plate_id": "ottoman_eyalets_1609"
+    },
+    {
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_blind_blend.png",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_zoom_crops.png",
+      "notes": "Round 2 Tier 2 SVG extraction is museum-grade across all 30 Hellenistic kingdoms and satrapies: Bithynia and Paphlagonia extracted in Zoom 4, Colchis/Iberia/Albania/Caspiane/Armenia Minor/Caria/Cibira/Lycia/Rhodes/Hyrcania/Parthia cleanly split, Saca/Dahi cleanly excluded along dotted Nisa border, Cappadocia spike (39) absorbed, full Persis/Carmania Persian Gulf frontage traced, Lakes Van/Sevan/Urmia/Dead Sea open water, zero duplicates, hr_scale=5.",
+      "plate_id": "seleucid_200bc"
+    }
+  ],
+  "inspected_overlay_pngs": [
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_blind_blend.png",
+      "notes": "Audited Tier-2 SVG seleucid_200bc R2 (30 Hellenistic units): Bithynia/Paphlagonia/Colchis/Iberia/Albania/Caspiane/Persis/Carmania clean, Saca/Dahi excluded along dotted Nisa border, simplify_tol_deg=0."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_blind_blend.png",
+      "notes": "Audited Tier-3 egypt_upper_nomes R2 (21 units, edge_f1=0.9934): Red Sea/Gulf of Suez GCPs pixel-tight, continuous Upper Egypt Nomes 1-21 + Kharga Oasis across all red divider bars with zero valley gaps."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_blind_blend.png",
+      "notes": "Audited Tier-2 SVG byzantine_anatolia_780 (9 themes, hr_scale=7): exact Bosporus split and sub-pixel fidelity along all dashed theme boundaries with zero text or city-dot holes."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_themes_1025/byzantine_themes_1025_blind_blend.png",
+      "notes": "Audited Tier-2 SVG byzantine_themes_1025 R2 (31 halo-free themes, hr_scale=8): Ducate halos stripped cleanly, Anatolia/Armenia/Syria/Cyprus/Aegean themes tiled with zero duplicates."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_blind_blend.png",
+      "notes": "Audited Tier-3 mamluk_1315_provinces R2 (21 niyabat & vassals, hr_scale=5): full Jeddah/Mecca coast, Hauran/Transjordan emirates, Cairo Delta triangle, and curved Egyptian a'mal cleanly traced."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_blind_blend.png",
+      "notes": "Audited Tier-3 ottoman_eyalets_1609 R3 (27 eyalets & vassals, rms_px=1.16, iou=0.9444): Aleppo/Raqqa-Diyarbekir/Damascus-Tripoli, Trabzon, Adana, Rumelia, Tunis/Tripolitania cleanly traced 1:1."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_blind_blend.png",
+      "notes": "Audited Tier-3 ottoman_eyalets_1795 R2 (28 eyalets, hr_scale=4): all Anatolian/Levantine/Iraqi/Egyptian/Hejaz/Tripolitania eyalets clean, Lake Van restored to open water, zero duplicate IDs."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_vilayets_1900/ottoman_vilayets_1900_blind_blend.png",
+      "notes": "Audited Tier-2 SVG ottoman_vilayets_1900 (31 vilayets & vassals, hr_scale=4): clean Anatolian/Levantine/Iraqi/Hejaz/Cyprus/Egypt/Tripolitania/Tunis vectors with proper NE-10m Gulf of Sirte clipping."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_blind_blend.png",
+      "notes": "Audited strictly local Africa archive africa_ne_1600_funj R2 (6 units, hr_scale=5): clean Step 2D stripe fusion across Berberistan/Habesh/Darfur/Taqali plus Funj and Ottoman Egypt/Hijaz, zero NICETHI leak."
+    },
+    {
+      "file": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_blind_blend.png",
+      "notes": "Audited strictly local Africa archive africa_algeria_ottoman R2 (4 units, hr_scale=10): Dar al-Sultan and West/Titteri/East Beyliks cleanly closed along dotted borders with full Tunisia dash-dot bulge."
+    }
+  ],
+  "inspected_visual_pngs": [
+    {
+      "file": "qa_handbook_-3000.png",
+      "notes": "Inspected -3000 1x1 unenumerated panel (31 units, pop=0): continuous Pharaonic Lower & Upper Egypt nomes + Kura-Araxes, Proto-Elamite, Magan; zero blank right panel and zero interior Bronze Age skipped centuries (-2900..-1100 all populated)."
+    },
+    {
+      "file": "qa_handbook_-200.png",
+      "notes": "Inspected -200 1x1 panel (88 units): Tier-2 SVG Seleucid satrapies & Hellenistic Near East + Ptolemaic Egypt nomes + Kush clipped cleanly to SDN excl. SSD; zero anachronistic Caesariensis, zero AFG leak, zero duplicate Kush."
+    },
+    {
+      "file": "qa_handbook_700.png",
+      "notes": "Inspected 700 1x1 panel (53 units): Tier-2 SVG Byzantine themes (780) + Bilad al-Sham junds + Caliphate provinces (Al-Sawad, Jibal, Kerman, Ifriqiya, Upper Egypt) + local Africa Nubia (Maris/Makuria/Alodia) + Ghana in MRT; zero Euratlas bottom cut."
+    },
+    {
+      "file": "qa_handbook_1300.png",
+      "notes": "Inspected 1300 1x1 panel (110 units): Tier-2 SVG Anatolian Beyliks (24 units) + Harbinger Mamluk niyabat (21 Egyptian a'mal, Syrian niyabat & Transjordan emirates) + Ilkhanate breakup + local Africa Nubia + Marinid & Mali; zero duplicate units."
+    },
+    {
+      "file": "qa_handbook_1600.png",
+      "notes": "Inspected 1600 dual-panel (72 units, enum=22, pop=15,799,330): full multi-eyalet Ottoman 1609 tahrir census across 22 eyalets (solitary Anadolu bug obliterated) + Safavid Iran excl. AFG + local Africa Ottoman Algeria & Funj/Darfur/Taqali; clean Log10 density."
+    },
+    {
+      "file": "qa_handbook_1800.png",
+      "notes": "Inspected 1800 dual-panel (92 units, enum=27, pop=14,628,719): 27 Ottoman 1795 eyalets + Upper Egypt (Sa'id) cleanly preserved alongside Lower Egypt/Cairo/Alexandria/Faiyum + Qajar 12 eyalat + local Africa Sudan/Algeria; zero ethnographic_sphere."
+    },
+    {
+      "file": "qa_handbook_1900.png",
+      "notes": "Inspected 1900 dual-panel (107 units, enum=62, pop=55,363,689): all 31 Tier-2 SVG Ottoman vilayets + Qajar Iran Schindler/Issawi censuses + Imperiia 1897 Transcaucasia + Egypt mudiriyas + French Algeria/Tunisia/Morocco + British Cyprus + Anglo-Egyptian Sudan excl. SSD + MRT/ESH."
+    },
+    {
+      "file": "qa_handbook_1930.png",
+      "notes": "Inspected 1930 dual-panel (190 units, enum=128, pop=60,756,304): subdivided Republican Turkey (63 provinces), Iraq (14 liwas), Iran (10 Ostans), Arabia (4 regions), Yemen (3 divisions), IPS Mandate Palestine (16 subdistricts), Mandate Syria/Lebanon, Sudan 6 Northern Provinces, Mauritania 4 AOF cercles."
+    },
+    {
+      "file": "qa_handbook_1974.png",
+      "notes": "Inspected 1974 dual-panel (334 units, enum=275, pop=200,447,734): verified Cyprus 1974 de facto partition, post-1950 legislative Algeria/Sudan/Mauritania/Iran/Turkey ADM1 evolution, clean Log10 density gradient, zero AFG/SSD leaks."
+    },
+    {
+      "file": "qa_handbook_2026.png",
+      "notes": "Inspected 2026 dual-panel (628 units, enum=609, pop=606,131,108): complete 27-territory coverage owning MRT, ESH (Berm split), SDN (18 northern states excl. SSD), and IRN excl. AFG with ADM2 completeness-gated upgrades and clean SARAY/NICETHI seams."
+    }
+  ],
+  "plate_audits": [
+    {
+      "audited_at": "2026-12-03T10:07:49.741Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected blind_blend, 4x zoom_crops, and 3-panel georef overlay for Tier-2 SVG ottoman_vilayets_1900 (31 units): all Anatolian, Levantine, Iraqi, Hejaz, Kuwait, Lahsa, Cyprus, Aegean Archipelago, Egypt, Tripolitania, and Tunis boundaries align cleanly with zero simplification (simplify_tol_deg=0), zero city-label holes, crisp Lake Van and Aegean island geometry, and proper NE-10m Gulf of Sirte clipping.",
+      "plate_id": "ottoman_vilayets_1900",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:11:43.621Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_blind_blend.png",
+      "iterations": 1,
+      "notes": "Inspected blind_blend, 4x zoom_crops, and georef overlay for Tier-2 SVG syria_junds_9c (6 Bilad al-Sham junds): all dashed SVG boundaries for Al-Thughur wa al-Awasim, Qinnasrin, Hims, Dimashq, al-Urdunn, and Filastin track dead-centre at hr_scale=12 (simplify_tol_deg=0, Med=0.00px) with zero city-circle holes and crisp Levantine coastline match.",
+      "plate_id": "syria_junds_9c",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:43:48.618Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 verified clean: all three grey-background modern-border units (Sarbadar, Kartids, Shabankara) dropped; four drawn historical polities (Chupanid, Jalayirid, Injuid, Muzaffarid) trace exact curved SVG outlines with restored Muzaffarid eastern lobe 55, closed Chupanid northern hole 243, and restored Jalayirid southern Iraq slivers 84/85; simplify_tol_deg=0.0 and zero inland exclaves.",
+      "plate_id": "ilkhanate_breakup_1337",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:49:12.731Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 3 PASS verified: bogus 83px Ardabil city-dot unit 176 dropped and cleanly absorbed into Crown Provinces (confirmed in Zoom 4); Qeshm Island (segment 157) added to Eastern Mamalek alongside Bahrain (158); all 9 drawn Safavid SVG polygons (Kartli, NW Mamalek, Kurdistan, Lorestan-Arabestan, Khuzestan-Kuhgiluyeh, Crown Provinces, Eastern Mamalek+Qeshm, Dasht-e Kavir-Lut, Bahrain) align at sub-pixel precision across Zooms 1-4 with simplify_tol_deg=0.0 and zero exclaves.",
+      "plate_id": "safavid_iran_1660",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T10:56:28.405Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 PASS verified: clean Tier-2 SVG extraction (24 units, simplify_tol_deg=0.0, min_verts_per_deg=70.154, zero inland exclaves) heals all white SVG stroke seams across Zooms 1-4 (Osman, Ankara, Rum, Germiyan, Sahib Ata, Eshref, Karaman, Candar, Chobanids, Pervane); full Cyprus Karpass Peninsula restored; Byzantine/Menteshe Aegean & Marmara islands mapped cleanly; Cilician Armenia (228) vs Ilkhanate (227) exact SVG vector match; bottom-right L-artefact unassigned.",
+      "plate_id": "anatolian_beyliks_1300",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:01:29.199Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 PASS verified: stripped Ducate halo paths and town dots, leaving 31 cleanly tiled Byzantine themes (simplify_tol_deg=0.0, min_verts_per_deg=80.503, zero exclaves, zero duplicate segment IDs); Iberia, Derzene, Vasprakania, Taron, Keltzene, Mesopotamia, Melitene, Lykandos, Pareuphratidai, Kilikia, Doliche, Antiocheia (incl. Tripoli) align at sub-pixel precision across Zooms 1-4; Samos, Aigaion Pelagos, Paphlagonia, Seleukeia, Opsikion (Kyzikos), and Macedonia all properly separated.",
+      "plate_id": "byzantine_themes_1025",
+      "status": "PASS",
+      "zoom_crops": "f:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:09:03.580Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes_blind_blend.png",
+      "iterations": 1,
+      "notes": "Tier 2 SVG extraction of all 20 Lower Egypt Delta nomes plus Wadi Natrun, Faiyum/Lahun/Meidum (Nomes 21-22 including interior desert enclave seg 5), and Herakleopolis (Nome 20) aligns tightly to Mediterranean and Nile Delta coastline with clean distributary-channel and red-bar splits, zero text or red-dot holes, zero duplicate segment IDs, and hr_scale=16.",
+      "plate_id": "egypt_lower_nomes",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:18:18.856Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 fixes every merge-map issue: all 28 Ottoman Eyalets cleanly aligned to Black Sea/Mediterranean/Red Sea/Persian Gulf coasts, Adana trimmed to [114,117,119] with 116 in Anadolu and 120 in Karaman, Rum coastal slivers 88/91/96 moved out of Trabzon, Lake Van (235) restored to open water in Zoom 3, zero duplicate segment IDs, hr_scale=4.",
+      "plate_id": "ottoman_eyalets_1795",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:18:32.118Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 from strictly local Africa Research Files archive resolves all dotted-closure defects: coastal crossover onto Beylik of the East eliminated in Zoom 3, mid-eastern Titteri-East curved arc cleanly followed in Zoom 2, eastern Algeria-Tunisia dash-dot bulge traced to bottom margin, Dar al-Sultan contiguous north of Medea, tight Maghreb coastline georef, zero duplicates, hr_scale=10.",
+      "plate_id": "africa_algeria_ottoman",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:24:49.045Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517_blind_blend.png",
+      "iterations": 1,
+      "notes": "Museum-grade Tier 3 trace from local Africa Research Files archive: pixel-tight Alexandria/Suez/Aqaba/Jidda/Sawakin coastline alignment, clean Step 2D stripe fusion across Hijaz (seg 16) and the S-curved Nile Valley of Makuria (seg 25) plus Mamluk Egypt/Sinai/Levant (5), Maris (21-24), and Alodia (27), zero text holes or halos, zero duplicate IDs, hr_scale=6.",
+      "plate_id": "africa_ne_1250_1517",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:28:27.550Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 verified clean from strictly local Africa Research Files archive: dropping Ethiopian Empire (seg 27) completely eliminated the bottom-margin ribbon leak; confirmed zero duplicate segment IDs (Egypt=[4,5,6,7,15,18,19,20,22], Berberistan=[21]); razor-sharp Step 2D stripe fusion across Berberistan, Habesh, Darfur, Taqali plus Funj and Ottoman Egypt/Hijaz, tight Red Sea/Nile georef, hr_scale=5.",
+      "plate_id": "africa_ne_1600_funj",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:44:54.179Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 resolves every omission cleanly across 21 Mamluk niyabat and vassal emirates: Sharifate of Mecca now solid to Red Sea Jeddah coast, Hauran/Transjordan completely tiled by Al Mira/Al Mahdi/Banu Uqba/Damascus in Zooms 1-2, Nile Delta Cairo triangle (seg 398) filled in Zoom 3, Beja Suakin slivers included, pixel-tight georef, zero duplicates, hr_scale=5.",
+      "plate_id": "mamluk_1315_provinces",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T11:49:53.044Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 is museum-grade: Red Sea/Gulf of Suez GCPs lock coastline pixel-tight (edge_f1=0.9934), all 21 continuous Upper Egypt units from First Cataract/Aswan/Kom Ombo through Edfu (cleanly split from Nome 1), Thebes, Hermopolis/Amarna (Nome 15 restored), Asyut, Cynopolis, Oxyrhynchus, Faiyum, and Kharga Oasis trace every red divider bar cleanly with zero valley gaps, zero Delta overlap, zero duplicates, hr_scale=13.",
+      "plate_id": "egypt_upper_nomes",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:00:36.423Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_blind_blend.png",
+      "iterations": 1,
+      "notes": "Museum-grade Tier 2 SVG extraction of all 9 Byzantine themes ca. 780 AD (Thrace, Optimatoi cleanly split at Bosporus, Bucellarian, Armeniac, Opsician, Thracesian, Anatolic, Cibyrrhaeots, Abasgia) with sub-pixel fidelity along every dashed provincial boundary across Zooms 1-4, pixel-tight Aegean/Black Sea/Mediterranean georef, zero text/city holes, zero duplicates (segs 1-54 partitioned cleanly), hr_scale=7.",
+      "plate_id": "byzantine_anatolia_780",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:01:47.459Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 3 achieves 1:1 fidelity to every drawn black provincial border across 27 Ottoman eyalets and vassals (rms_px=1.16, land_water_iou=0.9444): Aleppo cleanly split from Raqqa/Diyarbekir and Damascus/Tripoli in Zooms 1-4, Rumelia (East Thrace/Istanbul) and Archipelago islands restored in Zoom 3, Trabzon/Adana/Caucasus/Basra/Lahsa/Hejaz clean, Tunis/Tripolitania locked cleanly to NE Mediterranean coastline, zero duplicates, hr_scale=3.",
+      "plate_id": "ottoman_eyalets_1609",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_zoom_crops.png"
+    },
+    {
+      "audited_at": "2026-12-03T12:13:14.504Z",
+      "auditor_id": "4dfa774a-dedd-4b46-b579-7820bd74e74a",
+      "blind_overlay": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_blind_blend.png",
+      "iterations": 1,
+      "notes": "Round 2 Tier 2 SVG extraction is museum-grade across all 30 Hellenistic kingdoms and satrapies: Bithynia and Paphlagonia extracted in Zoom 4, Colchis/Iberia/Albania/Caspiane/Armenia Minor/Caria/Cibira/Lycia/Rhodes/Hyrcania/Parthia cleanly split, Saca/Dahi cleanly excluded along dotted Nisa border, Cappadocia spike (39) absorbed, full Persis/Carmania Persian Gulf frontage traced, Lakes Van/Sevan/Urmia/Dead Sea open water, zero duplicates, hr_scale=5.",
+      "plate_id": "seleucid_200bc",
+      "status": "PASS",
+      "zoom_crops": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_zoom_crops.png"
+    }
+  ],
+  "plate_manifest": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/plate_manifest.json5",
+  "region": "HANDBOOK",
+  "round": 1,
+  "schema_version": "8.0_harbinger_vlm",
+  "status": "APPROVED",
+  "traced_overlays": [
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2212,
+        1176
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.986,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_vilayets_1900/ottoman_vilayets_1900_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:05:45.671Z",
+      "year": 1900,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_vilayets_1900\\ottoman_vilayets_1900_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 12,
+      "native_hr_resolution": [
+        1968,
+        2220
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 41.688,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_blind_blend.png",
+      "report_path": "histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:08:06.124Z",
+      "year": 800,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\syria_junds_9c\\syria_junds_9c_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2080,
+        1565
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 7.083,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ilkhanate_breakup_1337/ilkhanate_breakup_1337_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:38:15.823Z",
+      "year": 1337,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ilkhanate_breakup_1337\\ilkhanate_breakup_1337_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2185,
+        1785
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 10.039,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/safavid_iran_1660/safavid_iran_1660_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:47:37.050Z",
+      "year": 1660,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\safavid_iran_1660\\safavid_iran_1660_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 7,
+      "native_hr_resolution": [
+        2317,
+        1505
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 16.597,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/anatolian_beyliks_1300/anatolian_beyliks_1300_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:54:30.611Z",
+      "year": 1300,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\anatolian_beyliks_1300\\anatolian_beyliks_1300_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 8,
+      "native_hr_resolution": [
+        2248,
+        2328
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.968,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_themes_1025/byzantine_themes_1025_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T10:59:01.074Z",
+      "year": 1025,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_themes_1025\\byzantine_themes_1025_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_lower_nomes\\egypt_lower_nomes_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 16,
+      "native_hr_resolution": [
+        1968,
+        1824
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 81.76,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_lower_nomes\\egypt_lower_nomes_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_lower_nomes/egypt_lower_nomes_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:04:00.743Z",
+      "year": -2000,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_lower_nomes\\egypt_lower_nomes_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1795\\ottoman_eyalets_1795_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 4,
+      "native_hr_resolution": [
+        2372,
+        1516
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 4.179,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1795\\ottoman_eyalets_1795_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1795/ottoman_eyalets_1795_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1795\\iter_5_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:16:20.282Z",
+      "year": 1795,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1795\\ottoman_eyalets_1795_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_algeria_ottoman\\africa_algeria_ottoman_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 10,
+      "native_hr_resolution": [
+        2270,
+        1360
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 22.05,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_algeria_ottoman\\africa_algeria_ottoman_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_algeria_ottoman\\iter_4_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:16:20.401Z",
+      "year": 1700,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_algeria_ottoman\\africa_algeria_ottoman_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1600_funj\\africa_ne_1600_funj_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        1475,
+        1725
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 5.449,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1600_funj\\africa_ne_1600_funj_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1600_funj/africa_ne_1600_funj_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1600_funj\\iter_6_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:21:20.334Z",
+      "year": 1600,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1600_funj\\africa_ne_1600_funj_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1250_1517\\africa_ne_1250_1517_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 6,
+      "native_hr_resolution": [
+        1452,
+        2112
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 10.262,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1250_1517\\africa_ne_1250_1517_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_ne_1250_1517/africa_ne_1250_1517_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1250_1517\\iter_7_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:23:15.136Z",
+      "year": 1400,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\africa_ne_1250_1517\\africa_ne_1250_1517_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\mamluk_1315_provinces\\mamluk_1315_provinces_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2090,
+        1880
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 9.695,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\mamluk_1315_provinces\\mamluk_1315_provinces_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/mamluk_1315_provinces/mamluk_1315_provinces_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\mamluk_1315_provinces\\iter_6_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:43:12.119Z",
+      "year": 1315,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\mamluk_1315_provinces\\mamluk_1315_provinces_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_upper_nomes\\egypt_upper_nomes_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 13,
+      "native_hr_resolution": [
+        1755,
+        2275
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 16.237,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_upper_nomes\\egypt_upper_nomes_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_upper_nomes/egypt_upper_nomes_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_upper_nomes\\iter_5_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:48:36.591Z",
+      "year": -1500,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\egypt_upper_nomes\\egypt_upper_nomes_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_anatolia_780\\byzantine_anatolia_780_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 7,
+      "native_hr_resolution": [
+        2317,
+        1253
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 14.898,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_anatolia_780\\byzantine_anatolia_780_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/byzantine_anatolia_780/byzantine_anatolia_780_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T11:58:35.949Z",
+      "year": 780,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\byzantine_anatolia_780\\byzantine_anatolia_780_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "raster_traced",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1609\\ottoman_eyalets_1609_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 3,
+      "native_hr_resolution": [
+        1530,
+        1143
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 2.59,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1609\\ottoman_eyalets_1609_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/ottoman_eyalets_1609/ottoman_eyalets_1609_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1609\\iter_8_params.json",
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T12:01:08.477Z",
+      "year": 1609,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\ottoman_eyalets_1609\\ottoman_eyalets_1609_zoom_crops.png"
+    },
+    {
+      "acquisition_tier": "svg_vector",
+      "blind_overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\seleucid_200bc\\seleucid_200bc_blind_blend.png",
+      "domain_iou": 1,
+      "engine": "harbinger_segmentation_cv",
+      "hr_scale": 5,
+      "native_hr_resolution": [
+        2220,
+        1600
+      ],
+      "native_resolution_normalised": true,
+      "native_src_px_per_grid_px": 6.457,
+      "overlay_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\seleucid_200bc\\seleucid_200bc_blind_blend.png",
+      "report_path": "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/seleucid_200bc/seleucid_200bc_trace_qa.json",
+      "simplify_tol_deg": 0,
+      "survey_max_wobble_px": 0,
+      "survey_straight_only": false,
+      "trace_edge_f1_3px": null,
+      "trace_edge_median_px": 0,
+      "trace_edge_p80_px": 0,
+      "trace_params_path": null,
+      "trace_precision_3px": 0,
+      "trace_recall_3px": 0,
+      "verified_at": "2026-12-03T12:32:24.886Z",
+      "year": -200,
+      "zoom_crops_png": "F:\\Active Projects\\Project 1509 - SVEA\\histmap\\1.data_raw\\population_regional\\HANDBOOK\\_shared\\subadmin_hgis\\parsed\\seleucid_200bc\\seleucid_200bc_zoom_crops.png"
+    }
+  ],
+  "verified_by_separate_auditor": true,
+  "worker_conv_id": "96076783-71ac-45c6-b5aa-4f2d5c7e85dd",
+  "worker_role": "viscount_subadmin_worker"
+}

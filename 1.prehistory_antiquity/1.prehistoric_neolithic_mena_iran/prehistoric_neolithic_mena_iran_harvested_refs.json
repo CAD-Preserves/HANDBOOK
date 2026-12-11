@@ -1,0 +1,558 @@
+[
+  {
+    "doi": "10.1371/journal.pone.0068061",
+    "title": "Beyond the Levant: First Evidence of a Pre-Pottery Neolithic Incursion into the Nefud Desert, Saudi Arabia",
+    "authors": [
+      "Rémy Crassard",
+      "Michael D. Petraglia",
+      "Adrian G. Parker",
+      "Ash Parton",
+      "Richard G. Roberts",
+      "Zenobia L. Jacobs"
+    ],
+    "year": 2013,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0068061",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0068061&type=printable"
+    ],
+    "bib_key": "Crassard2013Beyond",
+    "pdf_file": "Crassard2013Beyond.pdf",
+    "sha256": "74ab5bafea6c99f33aa25eaff327185285ef6743fdf5f13286e38b0deca6274b"
+  },
+  {
+    "doi": "10.1038/s41598-021-90795-2",
+    "title": "Multi-isotope evidence of population aggregation in the Natufian and scant migration during the early Neolithic of the Southern Levant",
+    "authors": [
+      "Jonathan Santana",
+      "Andrew R. Millard",
+      "Juan José Ibáñez-Estévez",
+      "Fanny Bocquentin",
+      "G M Nowell",
+      "Joanne L. Peterkin"
+    ],
+    "year": 2021,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-021-90795-2",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-021-90795-2.pdf",
+      "https://durham-repository.worktribe.com/file/1241702/1/Published%20Journal%20Article%20%28Advance%20online%20version%29"
+    ],
+    "bib_key": "Santana2021Multi",
+    "pdf_file": "Santana2021Multi.pdf",
+    "sha256": "32dbc004a1b70f6a73a0899bfac5d85e1a53ea8da82bc5a8529cf4d69d957606"
+  },
+  {
+    "doi": "10.5356/orient.47.3",
+    "title": "A Household Perspective towards the Pre-Pottery Neolithic to Late Neolithic Cultural Transformation in the Southern Levant",
+    "authors": [
+      "Seiji Kadowaki"
+    ],
+    "year": 2012,
+    "venue": "Orient",
+    "url": "https://doi.org/10.5356/orient.47.3",
+    "pdf_urls": [
+      "https://www.jstage.jst.go.jp/article/orient/47/0/47_3/_pdf"
+    ],
+    "bib_key": "Kadowaki2012Household",
+    "pdf_file": "Kadowaki2012Household.pdf",
+    "sha256": "4cb5bec52dbb6781a7186f6296cde12d59ecd223168f554b27c7fd4fd41b28ad"
+  },
+  {
+    "doi": "10.1080/00758914.2017.1287813",
+    "title": "Estimating population size, density and dynamics of Pre-Pottery Neolithic villages in the central and southern Levant: an analysis of Beidha, southern Jordan",
+    "authors": [
+      "Shannon Birch-Chapman",
+      "Emma Louise Jenkins",
+      "Fiona Coward",
+      "Mark Maltby"
+    ],
+    "year": 2017,
+    "venue": "Levant",
+    "url": "https://doi.org/10.1080/00758914.2017.1287813",
+    "pdf_urls": [
+      "https://www.tandfonline.com/doi/pdf/10.1080/00758914.2017.1287813?needAccess=true",
+      "http://eprints.bournemouth.ac.uk/26614/7/Birch%20et%20al%202017-published.pdf"
+    ],
+    "bib_key": "BirchChapman2017Estimating",
+    "pdf_file": "BirchChapman2017Estimating.pdf",
+    "sha256": "3d0f210531acf7d51661d8fc4596e6847ab497221c9c3904c411ef7d29539ebe"
+  },
+  {
+    "doi": "10.1371/journal.pone.0156964",
+    "title": "Human Hunting and Nascent Animal Management at Middle Pre-Pottery Neolithic Yiftah'el, Israel",
+    "authors": [
+      "Lidar Sapir‐Hen",
+      "Tamar Dayan",
+      "Hamoudi Khalaily",
+      "Natalie D. Munro"
+    ],
+    "year": 2016,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0156964",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0156964&type=printable"
+    ],
+    "bib_key": "SapirHen2016Human",
+    "pdf_file": "SapirHen2016Human.pdf",
+    "sha256": "465206f874dcecd8126faf346c9129384e3b4f65a1a6a4feed05ec881ee1366f"
+  },
+  {
+    "doi": "10.1371/journal.pone.0089242",
+    "title": "The Plastered Skulls from the Pre-Pottery Neolithic B Site of Yiftahel (Israel) – A Computed Tomography-Based Analysis",
+    "authors": [
+      "Viviane Slon",
+      "Rachel Sarig",
+      "Israël Hershkovitz",
+      "Hamoudi Khalaily",
+      "Ianir Milevski"
+    ],
+    "year": 2014,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0089242",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0089242&type=printable"
+    ],
+    "bib_key": "Slon2014Plastered",
+    "pdf_file": "Slon2014Plastered.pdf",
+    "sha256": "b186f1deb3340ebbd885128aa1209d48b249155b6758753d1c0f95a4cb22ecee"
+  },
+  {
+    "doi": "10.1371/journal.pone.0146647",
+    "title": "Nahal Ein Gev II, a Late Natufian Community at the Sea of Galilee",
+    "authors": [
+      "Leore Grosman",
+      "Natalie D. Munro",
+      "Itay Abadi",
+      "Elisabetta Boaretto",
+      "Dana Shaham",
+      "Anna Belfer‐Cohen"
+    ],
+    "year": 2016,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0146647",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0146647&type=printable"
+    ],
+    "bib_key": "Grosman2016Nahal",
+    "pdf_file": "Grosman2016Nahal.pdf",
+    "sha256": "b0373b6c51f35f09bedca2b10b3a54fca3d0f8b48427fb9373d153fec2be01a1"
+  },
+  {
+    "doi": "10.1371/journal.pone.0042109",
+    "title": "Squaring the Circle. Social and Environmental Implications of Pre-Pottery Neolithic Building Technology at Tell Qarassa (South Syria)",
+    "authors": [
+      "Andrea L. Balbo",
+      "Eneko Iriarte",
+      "Amaia Arranz‐Otaegui",
+      "Lydia Zapata",
+      "Carla Lancelotti",
+      "Marco Madella"
+    ],
+    "year": 2012,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0042109",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0042109&type=printable",
+      "https://repositori.upf.edu/bitstreams/7b8b80be-8bf0-4dbf-8c3b-58cfd7adde01/download"
+    ],
+    "bib_key": "Balbo2012Squaring",
+    "pdf_file": "Balbo2012Squaring.pdf",
+    "sha256": "85695175113c33a37f4037e82432a09081103e9516e91a6411d4f8e1ce880a67"
+  },
+  {
+    "doi": "10.1371/journal.pone.0042442",
+    "title": "Form and Function of Early Neolithic Bifacial Stone Tools Reflects Changes in Land Use Practices during the Neolithization Process in the Levant",
+    "authors": [
+      "Richard W. Yerkes",
+      "Hamudi Khalaily",
+      "Ran Barkai"
+    ],
+    "year": 2012,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0042442",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0042442&type=printable"
+    ],
+    "bib_key": "Yerkes2012Form",
+    "pdf_file": "Yerkes2012Form.pdf",
+    "sha256": "ab33fc42cef1830c30dd22683b7e139b5465d6860ceef7cb9119ab6af510edbc"
+  },
+  {
+    "doi": "10.1371/journal.pone.0292954",
+    "title": "Nascent craft specialization in the Pre-Pottery Neolithic A? Bead making at Shubayqa 6 (northeast Jordan)",
+    "authors": [
+      "Mette Elisabeth Bangsborg Thuesen",
+      "Hala Alarashi",
+      "Anthony Ruter",
+      "Tobias Richter"
+    ],
+    "year": 2023,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0292954",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0292954&type=printable",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10707568/pdf/pone.0292954.pdf",
+      "https://refubium.fu-berlin.de/bitstream/fub188/41903/1/journal.pone.0292954.pdf"
+    ],
+    "bib_key": "Thuesen2023Nascent",
+    "pdf_file": "Thuesen2023Nascent.pdf",
+    "sha256": "9a4d9ebacef9b1848aa9580aac6df2da881054928d57233eca4069cd13d3cf42"
+  },
+  {
+    "doi": "10.4312/dp.36.7",
+    "title": "Early Neolithic pottery dispersals and demic diffusion in southeastern Europe",
+    "authors": [
+      "Mihael Budja"
+    ],
+    "year": 2009,
+    "venue": "Documenta Praehistorica",
+    "url": "https://doi.org/10.4312/dp.36.7",
+    "pdf_urls": [
+      "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/36.7/1770"
+    ],
+    "bib_key": "Budja2009Early",
+    "pdf_file": "Budja2009Early.pdf",
+    "sha256": "c46f305f172e689108c1b1ab2afff8f7963a582e4119c7b000f3fee11f89a7a6"
+  },
+  {
+    "doi": "10.1371/journal.pone.0221171",
+    "title": "Burying power: New insights into incipient leadership in the Late Pre-Pottery Neolithic from an outstanding burial at Baʻja, southern Jordan",
+    "authors": [
+      "Marion Benz",
+      "Julia Gresky",
+      "Denis Štefanisko",
+      "Hala Alarashi",
+      "Corina Knipper",
+      "Christoph Purschwitz"
+    ],
+    "year": 2019,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0221171",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0221171&type=printable"
+    ],
+    "bib_key": "Benz2019Burying",
+    "pdf_file": "Benz2019Burying.pdf",
+    "sha256": "0079c2556263dbde65f3f8a057d2769a2f8302073f2b8e86fb47e1b80ee4f43b"
+  },
+  {
+    "doi": "10.1111/aae.70021",
+    "title": "New Results From the Pre‐Pottery Neolithic Site of Al Uyaynah, Tabuk, in Northwestern Saudi Arabia",
+    "authors": [
+      "Khalid Alasmari",
+      "Stephanie F. Piper",
+      "Kirsten Grothe",
+      "W. Derek Hamilton",
+      "Delphine Joly",
+      "Penny Bickle"
+    ],
+    "year": 2026,
+    "venue": "Arabian archaeology and epigraphy",
+    "url": "https://doi.org/10.1111/aae.70021",
+    "pdf_urls": [
+      "https://eprints.whiterose.ac.uk/id/eprint/239474/1/Arab_Archaeol_Epigr_-_2026_-_Alasmari_-_New_Results_From_the_Pre_Pottery_Neolithic_Site_of_Al_Uyaynah_Tabuk_in.pdf"
+    ],
+    "bib_key": "Alasmari2026Results",
+    "pdf_file": "Alasmari2026Results.pdf",
+    "sha256": "7e5197d4a19fb609baee3cf942f2cdd3be16f56b36d01f3af7317025c13cca0b"
+  },
+  {
+    "doi": "10.1038/s41598-018-27647-z",
+    "title": "The Emergence of Animal Management in the Southern Levant",
+    "authors": [
+      "Natalie D. Munro",
+      "Guy Bar‐Oz",
+      "Jacqueline S. Meier",
+      "Lidar Sapir‐Hen",
+      "Mary C. Stiner",
+      "Reuven Yeshurun"
+    ],
+    "year": 2018,
+    "venue": "Scientific Reports",
+    "url": "https://doi.org/10.1038/s41598-018-27647-z",
+    "pdf_urls": [
+      "https://www.nature.com/articles/s41598-018-27647-z.pdf"
+    ],
+    "bib_key": "Munro2018Emergence",
+    "pdf_file": "Munro2018Emergence.pdf",
+    "sha256": "f2deefd8c1821fa0b95dc99daf1fc4018ca211f68d8f5ee8d5015904737b1258"
+  },
+  {
+    "doi": "10.1016/j.quascirev.2017.09.011",
+    "title": "Human responses and non-responses to climatic variations during the last Glacial-Interglacial transition in the eastern Mediterranean",
+    "authors": [
+      "Neil Roberts",
+      "Jessie Woodbridge",
+      "Andrew Bevan",
+      "Alessio Palmisano",
+      "Stephen J. Shennan",
+      "Eleni Asouti"
+    ],
+    "year": 2017,
+    "venue": "Quaternary Science Reviews",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10027678/",
+    "pdf_urls": [
+      "https://discovery.ucl.ac.uk/10027678/1/Roberts%20et%20al_QSR_2017_pre-publ%20ms.pdf",
+      "https://iris.unito.it/bitstream/2318/1858916/1/Roberts_etal2018.pdf",
+      "https://pearl.plymouth.ac.uk/context/more-fose-research/article/1006/viewcontent/Roberts_20et_20al_QSR_2017_pre_publ_20ms.pdf"
+    ],
+    "bib_key": "Roberts2017Human",
+    "pdf_file": "Roberts2017Human.pdf",
+    "sha256": "291fe9528c64cc9a183684da97b16d66b7cce0aa5c6b55157e43127e55c7868d"
+  },
+  {
+    "doi": "10.1371/journal.pone.0243619",
+    "title": "A Neolithic mega-tsunami event in the eastern Mediterranean: Prehistoric settlement vulnerability along the Carmel coast, Israel",
+    "authors": [
+      "Gilad Shtienberg",
+      "Assaf Yasur‐Landau",
+      "Richard D. Norris",
+      "Michael Lazar",
+      "Tammy M. Rittenour",
+      "Anthony T. Tamberino"
+    ],
+    "year": 2020,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0243619",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0243619&type=printable",
+      "https://escholarship.org/content/qt59s391z5/qt59s391z5.pdf"
+    ],
+    "bib_key": "Shtienberg2020Neolithic",
+    "pdf_file": "Shtienberg2020Neolithic.pdf",
+    "sha256": "605febb8bc2b652b482a3547412e91d37ece17a65f8c6a48b9aeda07091176fb"
+  },
+  {
+    "doi": "10.1371/journal.pone.0134810",
+    "title": "Synchronous Environmental and Cultural Change in the Emergence of Agricultural Economies 10,000 Years Ago in the Levant",
+    "authors": [
+      "Ferrán Borrell",
+      "Aripekka Junno",
+      "Juan Antonio Barceló"
+    ],
+    "year": 2015,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0134810",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0134810&type=printable"
+    ],
+    "bib_key": "Borrell2015Synchronou",
+    "pdf_file": "Borrell2015Synchronou.pdf",
+    "sha256": "da8281de93f10358816aa6a26dcb4af1f4082813b93d7c4f139a47790572efb4"
+  },
+  {
+    "doi": "10.1371/journal.pone.0031447",
+    "title": "Twenty Thousand-Year-Old Huts at a Hunter-Gatherer Settlement in Eastern Jordan",
+    "authors": [
+      "Lisa Maher",
+      "Tobias Richter",
+      "Danielle A. Macdonald",
+      "Matthew D. Jones",
+      "Louise A. Martin",
+      "Jay T. Stock"
+    ],
+    "year": 2012,
+    "venue": "PLoS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0031447",
+    "pdf_urls": [
+      "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0031447&type=printable"
+    ],
+    "bib_key": "Maher2012Twenty",
+    "pdf_file": "Maher2012Twenty.pdf",
+    "sha256": "fc2e771537aa977b87a20a5956aabeaf464152b8a0fd1aff6094f5e7b8947d52"
+  },
+  {
+    "doi": "10.5287/ora-kqzw2vpvd",
+    "title": "The neolithic of the Levant",
+    "authors": [
+      "Andrew M. T. Moore",
+      "Moore, A. M. T."
+    ],
+    "year": 1978,
+    "venue": "Oxford University Research Archive (ORA) (University of Oxford)",
+    "url": "https://ora.ox.ac.uk/objects/uuid:1a6ef56a-e605-431b-bc06-2082b0345bc2/files/m8730b5d9c21f88f7d6de145156d76e43",
+    "pdf_urls": [
+      "https://ora.ox.ac.uk/objects/uuid:1a6ef56a-e605-431b-bc06-2082b0345bc2/files/m8730b5d9c21f88f7d6de145156d76e43"
+    ],
+    "bib_key": "Moore1978Neolithic"
+  },
+  {
+    "doi": "10.1073/pnas.1017642108",
+    "title": "Architecture, sedentism, and social complexity at Pre-Pottery Neolithic A WF16, Southern Jordan",
+    "authors": [
+      "Bill Finlayson",
+      "Steven Mithen",
+      "Mohammad Najjar",
+      "Sam Smith",
+      "Darko Maričević",
+      "Nick Pankhurst"
+    ],
+    "year": 2011,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/3100919",
+    "pdf_urls": [],
+    "bib_key": "Finlayson2011Architectu"
+  },
+  {
+    "doi": "10.4312/dp.47.4",
+    "title": "Beyond the Jordan: Multiformities of the Pre-Pottery Neolithic",
+    "authors": [
+      "Bill Finlayson",
+      "Cheryl A. Makarewicz"
+    ],
+    "year": 2020,
+    "venue": "Documenta Praehistorica",
+    "url": "https://doi.org/10.4312/dp.47.4",
+    "pdf_urls": [
+      "https://revije.ff.uni-lj.si/DocumentaPraehistorica/article/download/47.4/9164"
+    ],
+    "bib_key": "Finlayson2020Beyond"
+  },
+  {
+    "doi": "10.25669/s8zq-tpew",
+    "title": "An analysis of ground stone artifacts from Ghwair I, a Pre-Pottery Neolithic B site in southern Jordan",
+    "authors": [
+      "Claudia C Woodman"
+    ],
+    "year": 2005,
+    "venue": "Digital Scholarship - UNLV (University of Nevada Reno)",
+    "url": "https://digitalscholarship.unlv.edu/rtds/1812",
+    "pdf_urls": [
+      "https://digitalscholarship.unlv.edu/cgi/viewcontent.cgi?article=2811&context=rtds"
+    ],
+    "bib_key": "Woodman2005Ground"
+  },
+  {
+    "doi": "10.15173/nexus.v15i1.176",
+    "title": "Natufian Settlement and Mobility: A Lithic Perspective from Saaïdé II, Lebanon",
+    "authors": [
+      "Ildiko Horvath"
+    ],
+    "year": 2001,
+    "venue": "NEXUS The Canadian Student Journal of Anthropology",
+    "url": "https://doi.org/10.15173/nexus.v15i1.176",
+    "pdf_urls": [
+      "https://journals.mcmaster.ca/nexus/article/download/176/143"
+    ],
+    "bib_key": "Horvath2001Natufian"
+  },
+  {
+    "doi": "10.4000/paleorient.316",
+    "title": "Hunting in the skies: Dating, paleoenvironment and archaeology at the late Pre-Pottery Neolithic B site of Naḥal Roded 110, Eilat Mountains, Israel",
+    "authors": [
+      "Michal Birkenfeld",
+      "Uzi Avner",
+      "Daniella E. Bar‐Yosef Mayer",
+      "Linda Scott Cummings",
+      "Filipe Natálio",
+      "Frank Harald Neumann"
+    ],
+    "year": 2020,
+    "venue": "Paléorient",
+    "url": "https://doi.org/10.4000/paleorient.316",
+    "pdf_urls": [
+      "https://hal.science/hal-04960799/document"
+    ],
+    "bib_key": "Birkenfeld2020Hunting"
+  },
+  {
+    "doi": "10.1177/0959683619826642",
+    "title": "Holocene landscape dynamics and long-term population trends in the Levant",
+    "authors": [
+      "Alessio Palmisano",
+      "Jessie Woodbridge",
+      "Neil Roberts",
+      "Andrew Bevan",
+      "Ralph Fyfe",
+      "Stephen J. Shennan"
+    ],
+    "year": 2019,
+    "venue": "The Holocene",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10068433/",
+    "pdf_urls": [
+      "https://discovery.ucl.ac.uk/10068433/1/Bevan_Holocene%20landscape%20dynamics%20and%20long-term%20population%20trends%20in%20the%20Levant_AAM.pdf",
+      "https://iris.unito.it/bitstream/2318/1858934/1/Holocene_landscape_dynamics_and_long_ter.pdf",
+      "https://pearl.plymouth.ac.uk/cgi/viewcontent.cgi?article=1012&context=more-fose-research"
+    ],
+    "bib_key": "Palmisano2019Holocene"
+  },
+  {
+    "doi": "10.26520/peijes.2023.8.5.11-36",
+    "title": "SEDENTARISM, AGGREGATION, AND AGRICULTURE IN ANATOLIA, ÇATALHÖYÜK",
+    "authors": [
+      "Jacques Coulardeau"
+    ],
+    "year": 2023,
+    "venue": "Pro Edu International Journal of Educational Sciences",
+    "url": "http://doi.org/10.26520/peijes.2023.8.5.11-36",
+    "pdf_urls": [
+      "http://dx.doi.org/10.26520/peijes.2023.8.5.11-36"
+    ],
+    "bib_key": "Coulardeau2023Sedentaris"
+  },
+  {
+    "doi": "10.1017/s0066154617000072",
+    "title": "Agricultural innovation and resilience in a long-lived early farming community: the 1,500-year sequence at Neolithic to early Chalcolithic Çatalhöyük, central Anatolia",
+    "authors": [
+      "Amy Bogaard",
+      "Dragana Filipović",
+      "Andrew Fairbairn",
+      "Laura Green",
+      "Elizabeth Stroud",
+      "Dorian Q. Fuller"
+    ],
+    "year": 2017,
+    "venue": "Anatolian Studies",
+    "url": "https://ora.ox.ac.uk/objects/uuid:8e6c661a-a31d-4da5-908e-370264a8c4c5",
+    "pdf_urls": [
+      "https://ora.ox.ac.uk/objects/uuid:8e6c661a-a31d-4da5-908e-370264a8c4c5/files/mea0b0f33521ff44ac161bc2629dc3c00",
+      "https://discovery.ucl.ac.uk/1575538/1/Fuller_agricultural_innovation_MS%20finweb.pdf"
+    ],
+    "bib_key": "Bogaard2017Agricultur"
+  },
+  {
+    "doi": "10.1080/1751696x.2024.2373876",
+    "title": "Representations of calendars and time at Göbekli Tepe and Karahan Tepe support an astronomical interpretation of their symbolism",
+    "authors": [
+      "Martin B. Sweatman"
+    ],
+    "year": 2024,
+    "venue": "Time and Mind",
+    "url": "https://doi.org/10.1080/1751696x.2024.2373876",
+    "pdf_urls": [],
+    "bib_key": "Sweatman2024Representa"
+  },
+  {
+    "doi": "10.1016/j.jaa.2013.09.007",
+    "title": "Domestication and inequality? Households, corporate groups and food processing tools at Neolithic Çatalhöyük",
+    "authors": [
+      "Katherine Wright"
+    ],
+    "year": 2013,
+    "venue": "Journal of Anthropological Archaeology",
+    "url": "https://doi.org/10.1016/j.jaa.2013.09.007",
+    "pdf_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S027841651300055X/pdf"
+    ],
+    "bib_key": "Wright2013Domesticat"
+  },
+  {
+    "doi": "10.1007/s11104-024-06548-3",
+    "title": "Exploring pre-neolithic environmental dynamics: paleoecology around the Göbekli Tepe based on a multiproxy approach in southeastern Türkiye",
+    "authors": [
+      "Demet Biltekin",
+      "Abdülkadir Güzel",
+      "Mehmet ÖZCANLI",
+      "Dila Doğa Gökgöz",
+      "Mehmet Akbiyik"
+    ],
+    "year": 2024,
+    "venue": "Plant and Soil",
+    "url": "http://dx.doi.org/10.1007/s11104-024-06548-3",
+    "pdf_urls": [
+      "https://link.springer.com/content/pdf/10.1007/s11104-024-06548-3.pdf"
+    ],
+    "bib_key": "Biltekin2024Exploring"
+  }
+]
