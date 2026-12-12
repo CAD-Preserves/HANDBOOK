@@ -1,191 +1,191 @@
 {
-  "active_domestic_catchments": 1942,
-  "adm2_coverage_ratio": 0.5685,
+  "active_domestic_catchments": 1948,
+  "adm2_coverage_ratio": 0.5703,
   "domestic_catchments": 3416,
-  "domestic_site_count_unique_sum": 83857.23000000039,
-  "generated_at_gmt0": "2026-12-07T23:39:43.404Z",
+  "domestic_site_count_unique_sum": 83877.9140000004,
+  "generated_at_gmt0": "2026-12-12T06:55:28.106Z",
   "kriged_raster_stats": {
     "01_epipalaeolithic_early_neolithic": {
-      "active_cells": 53590,
+      "active_cells": 54179,
       "filename": "01_epipalaeolithic_early_neolithic.png",
-      "max_value": 0.214884,
-      "mean_value": 0.0265,
-      "p50_value": 0.026034,
-      "p90_value": 0.042295,
-      "p99_value": 0.055455,
-      "valid_mask_cells": 204167
+      "max_value": 0.21473,
+      "mean_value": 0.026258,
+      "p50_value": 0.02576,
+      "p90_value": 0.042017,
+      "p99_value": 0.055168,
+      "valid_mask_cells": 204015
     },
     "02_late_neolithic_chalcolithic": {
-      "active_cells": 56972,
+      "active_cells": 57339,
       "filename": "02_late_neolithic_chalcolithic.png",
-      "max_value": 27.445402,
-      "mean_value": 0.098221,
-      "p50_value": 0.061035,
-      "p90_value": 0.145983,
-      "p99_value": 0.881437,
-      "valid_mask_cells": 204167
+      "max_value": 27.376743,
+      "mean_value": 0.097594,
+      "p50_value": 0.060719,
+      "p90_value": 0.145071,
+      "p99_value": 0.86747,
+      "valid_mask_cells": 204015
     },
     "03_early_middle_bronze_age": {
-      "active_cells": 67069,
+      "active_cells": 67322,
       "filename": "03_early_middle_bronze_age.png",
-      "max_value": 21.070616,
-      "mean_value": 0.106889,
-      "p50_value": 0.035001,
-      "p90_value": 0.185712,
-      "p99_value": 1.163966,
-      "valid_mask_cells": 204167
+      "max_value": 21.11272,
+      "mean_value": 0.106485,
+      "p50_value": 0.034895,
+      "p90_value": 0.185105,
+      "p99_value": 1.154509,
+      "valid_mask_cells": 204015
     },
     "04_late_bronze_iron_age": {
-      "active_cells": 73267,
+      "active_cells": 73526,
       "filename": "04_late_bronze_iron_age.png",
-      "max_value": 21.182331,
-      "mean_value": 0.12823,
-      "p50_value": 0.039443,
-      "p90_value": 0.247219,
-      "p99_value": 1.40032,
-      "valid_mask_cells": 204167
+      "max_value": 19.784119,
+      "mean_value": 0.12779,
+      "p50_value": 0.039283,
+      "p90_value": 0.24602,
+      "p99_value": 1.401056,
+      "valid_mask_cells": 204015
     },
     "05_achaemenid_hellenistic": {
-      "active_cells": 75271,
+      "active_cells": 75545,
       "filename": "05_achaemenid_hellenistic.png",
-      "max_value": 17.0273,
-      "mean_value": 0.093205,
-      "p50_value": 0.027276,
-      "p90_value": 0.187447,
-      "p99_value": 0.902264,
-      "valid_mask_cells": 204167
+      "max_value": 15.809751,
+      "mean_value": 0.092957,
+      "p50_value": 0.027292,
+      "p90_value": 0.187981,
+      "p99_value": 0.897309,
+      "valid_mask_cells": 204015
     },
     "06_roman_parthian_kushan": {
-      "active_cells": 76487,
+      "active_cells": 76769,
       "filename": "06_roman_parthian_kushan.png",
-      "max_value": 35.277233,
-      "mean_value": 0.156726,
-      "p50_value": 0.045624,
-      "p90_value": 0.320439,
-      "p99_value": 1.550462,
-      "valid_mask_cells": 204167
+      "max_value": 35.355049,
+      "mean_value": 0.156292,
+      "p50_value": 0.045732,
+      "p90_value": 0.321418,
+      "p99_value": 1.548407,
+      "valid_mask_cells": 204015
     },
     "07_late_antiquity_sassanid_byzantine": {
-      "active_cells": 77470,
+      "active_cells": 77726,
       "filename": "07_late_antiquity_sassanid_byzantine.png",
-      "max_value": 21.545429,
-      "mean_value": 0.108841,
-      "p50_value": 0.034453,
-      "p90_value": 0.226293,
-      "p99_value": 1.109186,
-      "valid_mask_cells": 204167
+      "max_value": 21.763882,
+      "mean_value": 0.108611,
+      "p50_value": 0.034444,
+      "p90_value": 0.226929,
+      "p99_value": 1.106921,
+      "valid_mask_cells": 204015
     },
     "08_early_islamic_caliphate": {
-      "active_cells": 78049,
+      "active_cells": 78291,
       "filename": "08_early_islamic_caliphate.png",
-      "max_value": 16.076473,
-      "mean_value": 0.058651,
-      "p50_value": 0.018119,
-      "p90_value": 0.117575,
-      "p99_value": 0.569979,
-      "valid_mask_cells": 204167
+      "max_value": 16.260988,
+      "mean_value": 0.058513,
+      "p50_value": 0.018077,
+      "p90_value": 0.11765,
+      "p99_value": 0.567892,
+      "valid_mask_cells": 204015
     },
     "09_mediaeval_seljuk_mamluk_timurid": {
-      "active_cells": 79000,
+      "active_cells": 79167,
       "filename": "09_mediaeval_seljuk_mamluk_timurid.png",
-      "max_value": 8.53759,
-      "mean_value": 0.030102,
-      "p50_value": 0.009835,
-      "p90_value": 0.061012,
-      "p99_value": 0.273024,
-      "valid_mask_cells": 204167
+      "max_value": 8.622493,
+      "mean_value": 0.030042,
+      "p50_value": 0.009779,
+      "p90_value": 0.060982,
+      "p99_value": 0.275889,
+      "valid_mask_cells": 204015
     },
     "10_early_modern_ottoman_safavid_qajar": {
-      "active_cells": 76860,
+      "active_cells": 77023,
       "filename": "10_early_modern_ottoman_safavid_qajar.png",
-      "max_value": 6.159199,
-      "mean_value": 0.025115,
-      "p50_value": 0.00856,
-      "p90_value": 0.055446,
-      "p99_value": 0.219057,
-      "valid_mask_cells": 204167
+      "max_value": 6.91074,
+      "mean_value": 0.028314,
+      "p50_value": 0.009642,
+      "p90_value": 0.062775,
+      "p99_value": 0.245908,
+      "valid_mask_cells": 204015
     }
   },
   "median_voronoi_radius_km": 32.65,
   "p90_voronoi_radius_km": 38.86,
-  "raw_tau1_dimensionless": 1.5124,
+  "raw_tau1_dimensionless": 1.511,
   "residual_kriging_wls_betas": {
     "01_epipalaeolithic_early_neolithic": {
-      "beta_0_hab": 0.2238,
+      "beta_0_hab": 0.2197,
       "beta_1_nat": 0.01,
-      "beta_2_eco": 0.0337,
-      "beta_3_fluvial": 0.1027,
-      "beta_4_coastal": 0.103
+      "beta_2_eco": 0.0318,
+      "beta_3_fluvial": 0.1018,
+      "beta_4_coastal": 0.1011
     },
     "02_late_neolithic_chalcolithic": {
-      "beta_0_hab": 0.0673,
+      "beta_0_hab": 0.0665,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0752,
-      "beta_4_coastal": 0.091
+      "beta_3_fluvial": 0.075,
+      "beta_4_coastal": 0.0883
     },
     "03_early_middle_bronze_age": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0428,
-      "beta_4_coastal": 0.0834
+      "beta_3_fluvial": 0.0415,
+      "beta_4_coastal": 0.0788
     },
     "04_late_bronze_iron_age": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0286,
-      "beta_4_coastal": 0.0761
+      "beta_3_fluvial": 0.0274,
+      "beta_4_coastal": 0.0707
     },
     "05_achaemenid_hellenistic": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.011,
-      "beta_4_coastal": 0.0631
+      "beta_3_fluvial": 0.0109,
+      "beta_4_coastal": 0.0569
     },
     "06_roman_parthian_kushan": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0173,
-      "beta_4_coastal": 0.0722
+      "beta_3_fluvial": 0.0165,
+      "beta_4_coastal": 0.0663
     },
     "07_late_antiquity_sassanid_byzantine": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
-      "beta_3_fluvial": 0.0113,
-      "beta_4_coastal": 0.0628
+      "beta_3_fluvial": 0.0107,
+      "beta_4_coastal": 0.0574
     },
     "08_early_islamic_caliphate": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0442
+      "beta_4_coastal": 0.0374
     },
     "09_mediaeval_seljuk_mamluk_timurid": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0318
+      "beta_4_coastal": 0.0249
     },
     "10_early_modern_ottoman_safavid_qajar": {
       "beta_0_hab": 0.01,
       "beta_1_nat": 0.01,
       "beta_2_eco": 0.01,
       "beta_3_fluvial": 0.01,
-      "beta_4_coastal": 0.0223
+      "beta_4_coastal": 0.0166
     }
   },
   "tau1_dimensionless": 1.35,
   "tau2_dimensionless": 2.9025,
   "urban_mask_applied": true,
   "urban_mask_buffer_radius": 1,
-  "valid_cells": 204167,
+  "valid_cells": 204015,
   "variogram_models": {
     "01_epipalaeolithic_early_neolithic": {
       "c0_nugget": 0.000007,
@@ -219,11 +219,11 @@
       "raw_nugget_to_sill_ratio": 0,
       "raw_tau1_dimensionless": 1.4834,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.2238,
+        "beta_0_hab": 0.2197,
         "beta_1_nat": 0.01,
-        "beta_2_eco": 0.0337,
-        "beta_3_fluvial": 0.1027,
-        "beta_4_coastal": 0.103
+        "beta_2_eco": 0.0318,
+        "beta_3_fluvial": 0.1018,
+        "beta_4_coastal": 0.1011
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -233,17 +233,17 @@
       "c0_nugget": 0.000018,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.56,
+      "effective_short_range_km": 49.53,
       "empirical_gammas": [
         0.000014,
         0.000014,
-        0.000056,
-        0.00015,
-        0.000213,
-        0.000213,
-        0.000264,
-        0.000287,
-        0.000315
+        0.000058,
+        0.000151,
+        0.000216,
+        0.000215,
+        0.000266,
+        0.000288,
+        0.000316
       ],
       "empirical_u_lags": [
         0.4166,
@@ -259,13 +259,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5179,
+      "raw_tau1_dimensionless": 1.5171,
       "residual_kriging_wls_betas": {
-        "beta_0_hab": 0.0673,
+        "beta_0_hab": 0.0665,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0752,
-        "beta_4_coastal": 0.091
+        "beta_3_fluvial": 0.075,
+        "beta_4_coastal": 0.0883
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -275,14 +275,14 @@
       "c0_nugget": 0.000026,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 48.98,
+      "effective_short_range_km": 48.97,
       "empirical_gammas": [
         0.000025,
         0.000025,
         0.000082,
         0.000198,
-        0.000262,
-        0.00028,
+        0.000263,
+        0.000281,
         0.000336,
         0.000376,
         0.000417
@@ -301,33 +301,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5003,
+      "raw_tau1_dimensionless": 1.4998,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0428,
-        "beta_4_coastal": 0.0834
+        "beta_3_fluvial": 0.0415,
+        "beta_4_coastal": 0.0788
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "04_late_bronze_iron_age": {
-      "c0_nugget": 0.000034,
+      "c0_nugget": 0.000035,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 50.55,
+      "effective_short_range_km": 50.36,
       "empirical_gammas": [
         0.000065,
         0.000065,
-        0.000102,
-        0.000212,
-        0.000268,
-        0.000315,
-        0.000386,
-        0.000449,
-        0.00051
+        0.000103,
+        0.000215,
+        0.000271,
+        0.000317,
+        0.000388,
+        0.000451,
+        0.000512
       ],
       "empirical_u_lags": [
         0.4166,
@@ -343,13 +343,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5481,
+      "raw_tau1_dimensionless": 1.5426,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0286,
-        "beta_4_coastal": 0.0761
+        "beta_3_fluvial": 0.0274,
+        "beta_4_coastal": 0.0707
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -359,17 +359,17 @@
       "c0_nugget": 0.000025,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.76,
+      "effective_short_range_km": 49.66,
       "empirical_gammas": [
         0.000022,
         0.000022,
-        0.000065,
-        0.000155,
-        0.000201,
+        0.000066,
+        0.000156,
+        0.000203,
         0.000223,
-        0.000271,
-        0.00031,
-        0.000347
+        0.000272,
+        0.000311,
+        0.000348
       ],
       "empirical_u_lags": [
         0.4166,
@@ -385,13 +385,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.524,
+      "raw_tau1_dimensionless": 1.521,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.011,
-        "beta_4_coastal": 0.0631
+        "beta_3_fluvial": 0.0109,
+        "beta_4_coastal": 0.0569
       },
       "residual_r2": 0.9992,
       "tau1_dimensionless": 1.35,
@@ -401,16 +401,16 @@
       "c0_nugget": 0.000044,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.34,
+      "effective_short_range_km": 49.3,
       "empirical_gammas": [
         0.000031,
         0.000031,
-        0.000098,
+        0.000099,
         0.000209,
         0.000266,
         0.000293,
         0.000358,
-        0.000426,
+        0.000427,
         0.000494
       ],
       "empirical_u_lags": [
@@ -427,13 +427,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5111,
+      "raw_tau1_dimensionless": 1.5101,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0173,
-        "beta_4_coastal": 0.0722
+        "beta_3_fluvial": 0.0165,
+        "beta_4_coastal": 0.0663
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -443,13 +443,13 @@
       "c0_nugget": 0.000029,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 50.11,
+      "effective_short_range_km": 50.08,
       "empirical_gammas": [
         0.000005,
         0.000005,
         0.000068,
         0.000139,
-        0.000184,
+        0.000183,
         0.000202,
         0.000247,
         0.000291,
@@ -469,13 +469,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5348,
+      "raw_tau1_dimensionless": 1.5339,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
-        "beta_3_fluvial": 0.0113,
-        "beta_4_coastal": 0.0628
+        "beta_3_fluvial": 0.0107,
+        "beta_4_coastal": 0.0574
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -485,14 +485,14 @@
       "c0_nugget": 0.000014,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.96,
+      "effective_short_range_km": 49.94,
       "empirical_gammas": [
         0.00002,
         0.00002,
-        0.000042,
+        0.000043,
         0.000093,
         0.000126,
-        0.000136,
+        0.000137,
         0.000167,
         0.000189,
         0.000217
@@ -511,13 +511,13 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5301,
+      "raw_tau1_dimensionless": 1.5297,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0442
+        "beta_4_coastal": 0.0374
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
@@ -527,7 +527,7 @@
       "c0_nugget": 0.000008,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.13,
+      "effective_short_range_km": 49.11,
       "empirical_gammas": [
         0.000011,
         0.000011,
@@ -553,33 +553,33 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.5047,
+      "raw_tau1_dimensionless": 1.5042,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0318
+        "beta_4_coastal": 0.0249
       },
       "residual_r2": 0.9993,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     },
     "10_early_modern_ottoman_safavid_qajar": {
-      "c0_nugget": 0.000007,
+      "c0_nugget": 0.000008,
       "c1_weight": 0.8,
       "c2_weight": 0.2,
-      "effective_short_range_km": 49.37,
+      "effective_short_range_km": 49.26,
       "empirical_gammas": [
         0.000002,
         0.000002,
-        0.000017,
-        0.000051,
-        0.000068,
-        0.000071,
-        0.000088,
-        0.000096,
-        0.000109
+        0.000018,
+        0.000052,
+        0.00007,
+        0.000072,
+        0.00009,
+        0.000099,
+        0.000113
       ],
       "empirical_u_lags": [
         0.4166,
@@ -595,15 +595,15 @@
       "eta_nugget_ratio": 0.0417,
       "nugget_to_sill_ratio": 0.04,
       "raw_nugget_to_sill_ratio": 0,
-      "raw_tau1_dimensionless": 1.512,
+      "raw_tau1_dimensionless": 1.5088,
       "residual_kriging_wls_betas": {
         "beta_0_hab": 0.01,
         "beta_1_nat": 0.01,
         "beta_2_eco": 0.01,
         "beta_3_fluvial": 0.01,
-        "beta_4_coastal": 0.0223
+        "beta_4_coastal": 0.0166
       },
-      "residual_r2": 0.9993,
+      "residual_r2": 0.9994,
       "tau1_dimensionless": 1.35,
       "tau2_dimensionless": 2.9025
     }
