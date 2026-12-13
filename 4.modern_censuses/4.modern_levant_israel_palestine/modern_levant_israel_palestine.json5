@@ -17,14 +17,14 @@
       ],
       "pixel_count": 708,
       "population": {
-        "1946": 222106,
-        "1960": 335809,
-        "1975": 522934,
-        "1990": 904989,
-        "2005": 1408078,
-        "2015": 1620979,
-        "2025": 1883600
-      }
+        "1960": 399714,
+        "1970": 546176,
+        "1981": 812517,
+        "2004": 1529402,
+        "2011": 1803000,
+        "2021": 1790000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_07_ma_an": {
       "name": "Ma`an (Jordan)",
@@ -35,14 +35,13 @@
       ],
       "pixel_count": 440,
       "population": {
-        "1946": 7781,
-        "1960": 15567,
-        "1975": 32723,
-        "1990": 57345,
-        "2005": 93815,
-        "2015": 120714,
-        "2025": 151175
-      }
+        "1961": 46900,
+        "1994": 79670,
+        "2004": 94253,
+        "2015": 144082,
+        "2021": 183500
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "syria_11_dayr_az_zawr": {
       "name": "Dayr Az Zawr (Syria)",
@@ -53,14 +52,14 @@
       ],
       "pixel_count": 377,
       "population": {
-        "1946": 167623,
-        "1960": 253434,
-        "1975": 394656,
-        "1990": 678289,
-        "2005": 1042297,
-        "2015": 1234525,
-        "2025": 1605513
-      }
+        "1960": 221290,
+        "1970": 292780,
+        "1981": 409130,
+        "2004": 1004747,
+        "2011": 1239000,
+        "2021": 1267000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_06_mafraq": {
       "name": "Mafraq (Jordan)",
@@ -71,14 +70,12 @@
       ],
       "pixel_count": 369,
       "population": {
-        "1946": 18845,
-        "1960": 37700,
-        "1975": 79250,
-        "1990": 221246,
-        "2005": 396924,
-        "2015": 602624,
-        "2025": 832895
-      }
+        "1994": 178914,
+        "2004": 244188,
+        "2015": 549948,
+        "2021": 637000
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "syria_04_hasaka__al_haksa": {
       "name": "Hasaka (Al Haksa) (Syria)",
@@ -89,14 +86,14 @@
       ],
       "pixel_count": 318,
       "population": {
-        "1946": 151711,
-        "1960": 229376,
-        "1975": 357192,
-        "1990": 584858,
-        "2005": 865414,
-        "2015": 956626,
-        "2025": 1096207
-      }
+        "1960": 351661,
+        "1970": 468506,
+        "1981": 669887,
+        "2004": 1275118,
+        "2011": 1512000,
+        "2021": 1865000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "syria_06_aleppo": {
       "name": "Aleppo (Syria)",
@@ -107,14 +104,14 @@
       ],
       "pixel_count": 276,
       "population": {
-        "1946": 638688,
-        "1960": 965650,
-        "1975": 1503747,
-        "1990": 2595144,
-        "2005": 4724942,
-        "2015": 5330257,
-        "2025": 5932619
-      }
+        "1960": 956561,
+        "1970": 1316872,
+        "1981": 1878701,
+        "2004": 4045166,
+        "2011": 4868000,
+        "2021": 4118000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "syria_05_ar_raqqah": {
       "name": "Ar Raqqah (Syria)",
@@ -125,14 +122,14 @@
       ],
       "pixel_count": 261,
       "population": {
-        "1946": 111049,
-        "1960": 167898,
-        "1975": 261458,
-        "1990": 463610,
-        "2005": 739532,
-        "2015": 808423,
-        "2025": 870730
-      }
+        "1960": 177964,
+        "1970": 243736,
+        "1981": 348383,
+        "2004": 793514,
+        "2011": 944000,
+        "2021": 940000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "syria_03_rif_dimashq": {
       "name": "Rif Dimashq (Syria)",
@@ -143,14 +140,14 @@
       ],
       "pixel_count": 254,
       "population": {
-        "1946": 548072,
-        "1960": 828645,
-        "1975": 1290397,
-        "1990": 2228911,
-        "2005": 3131950,
-        "2015": 3647871,
-        "2025": 4693135
-      }
+        "1960": 346977,
+        "1970": 621266,
+        "1981": 917364,
+        "2004": 2273074,
+        "2011": 2836000,
+        "2021": 3372000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "israel_00_hadarom": {
       "name": "HaDarom (Israel)",
@@ -161,14 +158,15 @@
       ],
       "pixel_count": 197,
       "population": {
-        "1946": 171007,
-        "1960": 263630,
-        "1975": 419183,
-        "1990": 575715,
-        "2005": 797799,
-        "2015": 965371,
-        "2025": 1158037
-      }
+        "1948": 6712,
+        "1972": 354179,
+        "1983": 478700,
+        "1995": 770200,
+        "2008": 1067380,
+        "2013": 1168600,
+        "2021": 1386000
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "syria_13_hamah": {
       "name": "Hamah (Syria)",
@@ -179,14 +177,14 @@
       ],
       "pixel_count": 144,
       "population": {
-        "1946": 289772,
-        "1960": 438115,
-        "1975": 682248,
-        "1990": 1005396,
-        "2005": 1488746,
-        "2015": 1639692,
-        "2025": 1834683
-      }
+        "1960": 325076,
+        "1970": 514748,
+        "1981": 736412,
+        "2004": 1384953,
+        "2011": 1628000,
+        "2021": 2147000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_08_amman": {
       "name": "Amman (Jordan)",
@@ -197,14 +195,13 @@
       ],
       "pixel_count": 108,
       "population": {
-        "1946": 71261,
-        "1960": 142559,
-        "1975": 299674,
-        "1990": 402899,
-        "2005": 683675,
-        "2015": 987783,
-        "2025": 1331102
-      }
+        "1961": 433600,
+        "1994": 1576238,
+        "2004": 1942066,
+        "2015": 4007526,
+        "2021": 4642000
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "syria_09_as_suwayda": {
       "name": "As Suwayda' (Syria)",
@@ -215,14 +212,14 @@
       ],
       "pixel_count": 93,
       "population": {
-        "1946": 75374,
-        "1960": 113960,
-        "1975": 177463,
-        "1990": 295601,
-        "2005": 400571,
-        "2015": 453418,
-        "2025": 591196
-      }
+        "1960": 99512,
+        "1970": 139650,
+        "1981": 199114,
+        "2004": 313231,
+        "2011": 370000,
+        "2021": 540000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_04_aqaba": {
       "name": "Aqaba (Jordan)",
@@ -233,14 +230,12 @@
       ],
       "pixel_count": 84,
       "population": {
-        "1946": 6310,
-        "1960": 12623,
-        "1975": 26535,
-        "1990": 42685,
-        "2005": 77872,
-        "2015": 108108,
-        "2025": 143578
-      }
+        "1994": 79839,
+        "2004": 102097,
+        "2015": 188160,
+        "2021": 217900
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "syria_07_idlib": {
       "name": "Idlib (Syria)",
@@ -251,14 +246,14 @@
       ],
       "pixel_count": 80,
       "population": {
-        "1946": 243429,
-        "1960": 368048,
-        "1975": 573137,
-        "1990": 932125,
-        "2005": 1267669,
-        "2015": 1411316,
-        "2025": 1811925
-      }
+        "1960": 331745,
+        "1970": 383695,
+        "1981": 579581,
+        "2004": 1258427,
+        "2011": 1501000,
+        "2021": 1172000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "palestine_00_west_bank": {
       "name": "West Bank (Palestine)",
@@ -269,14 +264,12 @@
       ],
       "pixel_count": 80,
       "population": {
-        "1946": 636451,
-        "1960": 706900,
-        "1975": 791058,
-        "1990": 1301197,
-        "2005": 2157085,
-        "2015": 2715671,
-        "2025": 3401681
-      }
+        "1997": 1873476,
+        "2007": 2350583,
+        "2017": 2881957,
+        "2023": 3256906
+      },
+      "source": "Palestinian Central Bureau of Statistics (PCBS). *Population, Housing and Establishment Censuses (1997, 2007, 2017) and Governorate Projections (2023)*. Ramallah: PCBS, 2023."
     },
     "israel_01_hazafon": {
       "name": "HaZafon (Israel)",
@@ -287,14 +280,15 @@
       ],
       "pixel_count": 65,
       "population": {
-        "1946": 389243,
-        "1960": 600071,
-        "1975": 954139,
-        "1990": 1218384,
-        "2005": 1352710,
-        "2015": 1585255,
-        "2025": 1835031
-      }
+        "1948": 60737,
+        "1972": 473267,
+        "1983": 656000,
+        "1995": 946800,
+        "2008": 1242100,
+        "2013": 1341500,
+        "2021": 1513600
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "jordan_09_zarqa": {
       "name": "Zarqa (Jordan)",
@@ -305,14 +299,12 @@
       ],
       "pixel_count": 59,
       "population": {
-        "1946": 136776,
-        "1960": 273624,
-        "1975": 575187,
-        "1990": 1038163,
-        "2005": 1635925,
-        "2015": 2671479,
-        "2025": 3711731
-      }
+        "1994": 639469,
+        "2004": 764650,
+        "2015": 1364878,
+        "2021": 1581000
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "lebanon_02_beqaa": {
       "name": "Beqaa (Lebanon)",
@@ -323,14 +315,11 @@
       ],
       "pixel_count": 54,
       "population": {
-        "1946": 105390,
-        "1960": 108472,
-        "1975": 111874,
-        "1990": 372003,
-        "2005": 558089,
-        "2015": 659210,
-        "2025": 748123
-      }
+        "1961": 321000,
+        "1964": 347000,
+        "1970": 203500
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     },
     "syria_10_dar_a": {
       "name": "Dar`a (Syria)",
@@ -341,14 +330,14 @@
       ],
       "pixel_count": 52,
       "population": {
-        "1946": 140692,
-        "1960": 212716,
-        "1975": 331250,
-        "1990": 573510,
-        "2005": 842689,
-        "2015": 1012757,
-        "2025": 1349735
-      }
+        "1960": 167049,
+        "1970": 232481,
+        "1981": 362969,
+        "2004": 843478,
+        "2011": 1027000,
+        "2021": 966000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_02_karak": {
       "name": "Karak (Jordan)",
@@ -359,14 +348,13 @@
       ],
       "pixel_count": 45,
       "population": {
-        "1946": 17330,
-        "1960": 34670,
-        "1975": 72880,
-        "1990": 127361,
-        "2005": 214991,
-        "2015": 282742,
-        "2025": 358630
-      }
+        "1961": 67200,
+        "1994": 169770,
+        "2004": 204185,
+        "2015": 316629,
+        "2021": 366700
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "syria_08_lattakia": {
       "name": "Lattakia (Syria)",
@@ -377,14 +365,14 @@
       ],
       "pixel_count": 34,
       "population": {
-        "1946": 158274,
-        "1960": 239300,
-        "1975": 372646,
-        "1990": 597981,
-        "2005": 858159,
-        "2015": 957004,
-        "2025": 1138201
-      }
+        "1960": 524246,
+        "1970": 389552,
+        "1981": 554384,
+        "2004": 879551,
+        "2011": 1008000,
+        "2021": 1346000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_03_tafilah": {
       "name": "Tafilah (Jordan)",
@@ -395,14 +383,12 @@
       ],
       "pixel_count": 32,
       "population": {
-        "1946": 7507,
-        "1960": 15017,
-        "1975": 31568,
-        "1990": 56221,
-        "2005": 92687,
-        "2015": 120426,
-        "2025": 151574
-      }
+        "1994": 62783,
+        "2004": 75267,
+        "2015": 96291,
+        "2021": 111500
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "lebanon_04_mount_lebanon": {
       "name": "Mount Lebanon (Lebanon)",
@@ -413,14 +399,15 @@
       ],
       "pixel_count": 28,
       "population": {
-        "1946": 493692,
-        "1960": 508129,
-        "1975": 524065,
-        "1990": 501173,
-        "2005": 642410,
-        "2015": 758973,
-        "2025": 859790
-      }
+        "1961": 622300,
+        "1964": 679000,
+        "1970": 833100,
+        "1996": 1145459,
+        "2007": 1484474,
+        "2011": 1516323,
+        "2017": 1802238
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     },
     "lebanon_03_north_lebanon": {
       "name": "North Lebanon (Lebanon)",
@@ -431,14 +418,15 @@
       ],
       "pixel_count": 29,
       "population": {
-        "1946": 90959,
-        "1960": 93619,
-        "1975": 96555,
-        "1990": 365353,
-        "2005": 429677,
-        "2015": 457647,
-        "2025": 463946
-      }
+        "1961": 506100,
+        "1964": 506000,
+        "1970": 364900,
+        "1996": 472436,
+        "2007": 536494,
+        "2011": 580304,
+        "2017": 790951
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     },
     "syria_02_tartus": {
       "name": "Tartus (Syria)",
@@ -449,14 +437,13 @@
       ],
       "pixel_count": 26,
       "population": {
-        "1946": 89798,
-        "1960": 135768,
-        "1975": 211423,
-        "1990": 381132,
-        "2005": 556103,
-        "2015": 570548,
-        "2025": 575261
-      }
+        "1970": 302065,
+        "1981": 443290,
+        "2004": 701395,
+        "2011": 797000,
+        "2021": 1172000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "jordan_00_irbid": {
       "name": "Irbid (Jordan)",
@@ -467,14 +454,13 @@
       ],
       "pixel_count": 25,
       "population": {
-        "1946": 79866,
-        "1960": 159773,
-        "1975": 335861,
-        "1990": 626340,
-        "2005": 1113840,
-        "2015": 1507075,
-        "2025": 1954280
-      }
+        "1961": 274000,
+        "1994": 751634,
+        "2004": 928292,
+        "2015": 1770158,
+        "2021": 2050300
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "jordan_01_madaba": {
       "name": "Madaba (Jordan)",
@@ -485,14 +471,12 @@
       ],
       "pixel_count": 15,
       "population": {
-        "1946": 3840,
-        "1960": 7682,
-        "1975": 16147,
-        "1990": 31370,
-        "2005": 53918,
-        "2015": 71254,
-        "2025": 90716
-      }
+        "1994": 107321,
+        "2004": 129960,
+        "2015": 189192,
+        "2021": 219100
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "israel_03_hamerkaz": {
       "name": "HaMerkaz (Israel)",
@@ -503,14 +487,15 @@
       ],
       "pixel_count": 19,
       "population": {
-        "1946": 268850,
-        "1960": 414469,
-        "1975": 659023,
-        "1990": 916242,
-        "2005": 1575920,
-        "2015": 2028530,
-        "2025": 2579763
-      }
+        "1948": 105489,
+        "1972": 436218,
+        "1983": 830700,
+        "1995": 1213200,
+        "2008": 1770420,
+        "2013": 1976300,
+        "2021": 2304300
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "jordan_05_balqa": {
       "name": "Balqa (Jordan)",
@@ -521,14 +506,13 @@
       ],
       "pixel_count": 16,
       "population": {
-        "1946": 52150,
-        "1960": 104327,
-        "1975": 219307,
-        "1990": 433295,
-        "2005": 734768,
-        "2015": 1090939,
-        "2025": 1491528
-      }
+        "1961": 79100,
+        "1994": 276082,
+        "2004": 346354,
+        "2015": 491709,
+        "2021": 569500
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "lebanon_00_an_nabatiyah": {
       "name": "An Nabatiyah (Lebanon)",
@@ -539,14 +523,12 @@
       ],
       "pixel_count": 15,
       "population": {
-        "1946": 63226,
-        "1960": 65075,
-        "1975": 67116,
-        "1990": 195251,
-        "2005": 296017,
-        "2015": 390980,
-        "2025": 495825
-      }
+        "1996": 205412,
+        "2007": 249231,
+        "2011": 286890,
+        "2017": 383839
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     },
     "lebanon_01_south_lebanon": {
       "name": "South Lebanon (Lebanon)",
@@ -557,14 +539,15 @@
       ],
       "pixel_count": 16,
       "population": {
-        "1946": 51949,
-        "1960": 53468,
-        "1975": 55144,
-        "1990": 202149,
-        "2005": 389159,
-        "2015": 518912,
-        "2025": 649453
-      }
+        "1961": 200800,
+        "1964": 459000,
+        "1970": 249900,
+        "1996": 283057,
+        "2007": 410487,
+        "2011": 459810,
+        "2017": 590078
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     },
     "israel_02_haifa": {
       "name": "Haifa (Israel)",
@@ -575,14 +558,15 @@
       ],
       "pixel_count": 11,
       "population": {
-        "1946": 53805,
-        "1960": 82947,
-        "1975": 131889,
-        "1990": 214355,
-        "2005": 341278,
-        "2015": 411059,
-        "2025": 475662
-      }
+        "1948": 140786,
+        "1972": 483818,
+        "1983": 575300,
+        "1995": 740300,
+        "2008": 888280,
+        "2013": 951900,
+        "2021": 1092700
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "israel_04_jerusalem": {
       "name": "Jerusalem (Israel)",
@@ -593,14 +577,15 @@
       ],
       "pixel_count": 10,
       "population": {
-        "1946": 180485,
-        "1960": 278242,
-        "1975": 442417,
-        "1990": 674469,
-        "2005": 970110,
-        "2015": 1183796,
-        "2025": 1427789
-      }
+        "1948": 84092,
+        "1972": 347363,
+        "1983": 472900,
+        "1995": 662700,
+        "2008": 904140,
+        "2013": 1008400,
+        "2021": 1209700
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "jordan_10_ajlun": {
       "name": "Ajlun (Jordan)",
@@ -611,14 +596,12 @@
       ],
       "pixel_count": 5,
       "population": {
-        "1946": 7926,
-        "1960": 15856,
-        "1975": 33331,
-        "1990": 64601,
-        "2005": 114841,
-        "2015": 159606,
-        "2025": 210186
-      }
+        "1994": 94548,
+        "2004": 118725,
+        "2015": 176080,
+        "2021": 204000
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "jordan_11_jarash": {
       "name": "Jarash (Jordan)",
@@ -629,14 +612,12 @@
       ],
       "pixel_count": 6,
       "population": {
-        "1946": 20409,
-        "1960": 40829,
-        "1975": 85826,
-        "1990": 199110,
-        "2005": 351708,
-        "2015": 504256,
-        "2025": 675515
-      }
+        "1994": 123190,
+        "2004": 153602,
+        "2015": 237059,
+        "2021": 274500
+      },
+      "source": "Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022."
     },
     "palestine_01_gaza_strip": {
       "name": "Gaza Strip (Palestine)",
@@ -647,14 +628,12 @@
       ],
       "pixel_count": 4,
       "population": {
-        "1946": 113549,
-        "1960": 126118,
-        "1975": 141133,
-        "1990": 163354,
-        "2005": 257314,
-        "2015": 328364,
-        "2025": 407386
-      }
+        "1997": 1022207,
+        "2007": 1416543,
+        "2017": 1899291,
+        "2023": 2226544
+      },
+      "source": "Palestinian Central Bureau of Statistics (PCBS). *Population, Housing and Establishment Censuses (1997, 2007, 2017) and Governorate Projections (2023)*. Ramallah: PCBS, 2023."
     },
     "syria_12_quneitra": {
       "name": "Quneitra (Syria)",
@@ -665,14 +644,13 @@
       ],
       "pixel_count": 5,
       "population": {
-        "1946": 9795,
-        "1960": 14810,
-        "1975": 23062,
-        "1990": 45744,
-        "2005": 67941,
-        "2015": 82964,
-        "2025": 117429
-      }
+        "1970": 16490,
+        "1981": 26258,
+        "2004": 66593,
+        "2011": 90000,
+        "2021": 124000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "syria_00_undof": {
       "name": "UNDOF (Syria)",
@@ -682,15 +660,8 @@
         144
       ],
       "pixel_count": 3,
-      "population": {
-        "1946": 4076,
-        "1960": 6162,
-        "1975": 9596,
-        "1990": 12811,
-        "2005": 16279,
-        "2015": 20328,
-        "2025": 27105
-      }
+      "population": {},
+      "source": "United Nations Disengagement Observer Force (UNDOF). *Demilitarized Separation Zone (Unenumerated Buffer Strip)*. UN Peacekeeping / Statoids, 2024."
     },
     "israel_05_tel_aviv": {
       "name": "Tel Aviv (Israel)",
@@ -701,14 +672,15 @@
       ],
       "pixel_count": 2,
       "population": {
-        "1946": 136610,
-        "1960": 210603,
-        "1975": 334868,
-        "1990": 448640,
-        "2005": 700360,
-        "2015": 831884,
-        "2025": 998884
-      }
+        "1948": 301745,
+        "1972": 907238,
+        "1983": 1000200,
+        "1995": 1141900,
+        "2008": 1258770,
+        "2013": 1331300,
+        "2021": 1481400
+      },
+      "source": "Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023."
     },
     "syria_14_damascus": {
       "name": "Damascus (Syria)",
@@ -719,14 +691,13 @@
       ],
       "pixel_count": 2,
       "population": {
-        "1946": 199541,
-        "1960": 301691,
-        "1975": 469805,
-        "1990": 615413,
-        "2005": 869772,
-        "2015": 1031952,
-        "2025": 1277188
-      }
+        "1960": 653472,
+        "1970": 836688,
+        "1981": 1112214,
+        "2004": 1552161,
+        "2011": 1754000
+      },
+      "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022."
     },
     "lebanon_05_beirut": {
       "name": "Beirut (Lebanon)",
@@ -737,14 +708,16 @@
       ],
       "pixel_count": 1,
       "population": {
-        "1946": 374783,
-        "1960": 385742,
-        "1975": 397840,
-        "1990": 113866,
-        "2005": 120578,
-        "2015": 130678,
-        "2025": 134928
-      }
+        "1961": 298100,
+        "1964": 331000,
+        "1970": 474900,
+        "1996": 407403,
+        "2007": 361366,
+        "2011": 384725,
+        "2017": 433249
+      },
+      "source": "Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
     }
-  }
+  },
+  "source": "Central Bureau of Statistics of Syria (CBS). *Population Censuses of the Syrian Arab Republic (1960, 1970, 1981, 2004) and Official Governorate Estimates (2011, 2021)*. Damascus: CBS Syria, 2022. Department of Statistics of Jordan (DoS). *Population and Housing Censuses of Jordan (1961, 1979, 1994, 2004, 2015) and Official Estimates (2021)*. Amman: DoS Jordan, 2022. Israel Central Bureau of Statistics (ICBS). *Population Censuses (1948, 1972, 1983, 1995, 2008) and District Population Estimates (2013, 2021)*. Jerusalem: ICBS, 2023. Palestinian Central Bureau of Statistics (PCBS). *Population, Housing and Establishment Censuses (1997, 2007, 2017) and Governorate Projections (2023)*. Ramallah: PCBS, 2023. Central Administration of Statistics of Lebanon (CAS), and Ministry of Planning. *National Demographic Survey (1970) and Governorate Population Estimates (1996, 2007, 2011, 2017)*. Beirut: CAS Lebanon, 2019."
 }

@@ -17,16 +17,13 @@
       ],
       "pixel_count": 1919,
       "population": {
-        "1932": 206415,
-        "1947": 290336,
-        "1957": 384148,
-        "1965": 489552,
-        "1977": 730673,
-        "1987": 954106,
-        "1997": 1293512,
-        "2015": 2043187,
-        "2025": 2603003
-      }
+        "1957": 253023,
+        "1965": 307000,
+        "1977": 466059,
+        "1987": 820690,
+        "1997": 1023776
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_03_al_muthannia": {
       "name": "Al-Muthannia",
@@ -37,16 +34,12 @@
       ],
       "pixel_count": 712,
       "population": {
-        "1932": 59780,
-        "1947": 84084,
-        "1957": 111253,
-        "1965": 141779,
-        "1977": 212871,
-        "1987": 291640,
-        "1997": 424692,
-        "2015": 764194,
-        "2025": 1025717
-      }
+        "1965": 143000,
+        "1977": 215637,
+        "1987": 315815,
+        "1997": 436825
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_10_ninawa": {
       "name": "Ninawa",
@@ -57,16 +50,14 @@
       ],
       "pixel_count": 543,
       "population": {
-        "1932": 284145,
-        "1947": 399668,
-        "1957": 528807,
-        "1965": 673903,
-        "1977": 1016553,
-        "1987": 1386330,
-        "1997": 2006316,
-        "2015": 3534028,
-        "2025": 4736917
-      }
+        "1957": 755447,
+        "1965": 743000,
+        "1977": 1105671,
+        "1987": 1479430,
+        "1997": 2042852,
+        "2009": 3138303
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_09_an_najaf": {
       "name": "An-Najaf",
@@ -77,16 +68,12 @@
       ],
       "pixel_count": 395,
       "population": {
-        "1932": 91330,
-        "1947": 128462,
-        "1957": 169969,
-        "1965": 216606,
-        "1977": 326382,
-        "1987": 467059,
-        "1997": 712711,
-        "2015": 1289788,
-        "2025": 1751469
-      }
+        "1977": 389680,
+        "1987": 590078,
+        "1997": 775042,
+        "2009": 1221228
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_11_sala_ad_din": {
       "name": "Sala ad-Din",
@@ -97,16 +84,11 @@
       ],
       "pixel_count": 351,
       "population": {
-        "1932": 313603,
-        "1947": 441103,
-        "1957": 583630,
-        "1965": 743769,
-        "1977": 1133474,
-        "1987": 1483763,
-        "1997": 1954016,
-        "2015": 2907608,
-        "2025": 3615592
-      }
+        "1977": 363819,
+        "1987": 726138,
+        "1997": 904432
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_05_diyala": {
       "name": "Diyala",
@@ -117,16 +99,14 @@
       ],
       "pixel_count": 275,
       "population": {
-        "1932": 528602,
-        "1947": 743513,
-        "1957": 983752,
-        "1965": 1253679,
-        "1977": 1921917,
-        "1987": 2536128,
-        "1997": 3185483,
-        "2015": 4251949,
-        "2025": 5263952
-      }
+        "1957": 329836,
+        "1965": 397000,
+        "1977": 587754,
+        "1987": 961073,
+        "1997": 1135223,
+        "2009": 1371035
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_04_as_sulaymaniyah": {
       "name": "As-Sulaymaniyah",
@@ -137,16 +117,14 @@
       ],
       "pixel_count": 252,
       "population": {
-        "1932": 239172,
-        "1947": 336411,
-        "1957": 445110,
-        "1965": 567241,
-        "1977": 838942,
-        "1987": 1038593,
-        "1997": 1339612,
-        "2015": 1942148,
-        "2025": 2343081
-      }
+        "1957": 304895,
+        "1965": 400000,
+        "1977": 690557,
+        "1987": 951723,
+        "1997": 1362739,
+        "2009": 1693995
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_06_wasit": {
       "name": "Wasit",
@@ -157,16 +135,14 @@
       ],
       "pixel_count": 245,
       "population": {
-        "1932": 123515,
-        "1947": 173732,
-        "1957": 229867,
-        "1965": 292939,
-        "1977": 439766,
-        "1987": 582154,
-        "1997": 805823,
-        "2015": 1310141,
-        "2025": 1689171
-      }
+        "1957": 295899,
+        "1965": 334000,
+        "1977": 415140,
+        "1987": 564670,
+        "1997": 783614,
+        "2009": 1150079
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_02_al_basrah": {
       "name": "Al-Basrah",
@@ -177,16 +153,13 @@
       ],
       "pixel_count": 230,
       "population": {
-        "1932": 212238,
-        "1947": 298526,
-        "1957": 394984,
-        "1965": 503362,
-        "1977": 759735,
-        "1987": 1036352,
-        "1997": 1495885,
-        "2015": 2654038,
-        "2025": 3535273
-      }
+        "1957": 503330,
+        "1965": 669000,
+        "1977": 1008626,
+        "1987": 872176,
+        "1997": 1556445
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_07_maysan": {
       "name": "Maysan",
@@ -197,16 +170,14 @@
       ],
       "pixel_count": 220,
       "population": {
-        "1932": 104830,
-        "1947": 147451,
-        "1957": 195094,
-        "1965": 248625,
-        "1977": 371440,
-        "1987": 488284,
-        "1997": 674472,
-        "2015": 1098723,
-        "2025": 1407455
-      }
+        "1957": 329840,
+        "1965": 345000,
+        "1977": 372575,
+        "1987": 487448,
+        "1997": 637126,
+        "2009": 922890
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_01_arbil": {
       "name": "Arbil",
@@ -217,16 +188,14 @@
       ],
       "pixel_count": 209,
       "population": {
-        "1932": 229002,
-        "1947": 322106,
-        "1957": 426184,
-        "1965": 543122,
-        "1977": 804331,
-        "1987": 1028130,
-        "1997": 1376318,
-        "2015": 2187784,
-        "2025": 2764113
-      }
+        "1957": 273383,
+        "1965": 356000,
+        "1977": 541456,
+        "1987": 770439,
+        "1997": 1095992,
+        "2009": 1532081
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_16_dhi_qar": {
       "name": "Dhi-Qar",
@@ -237,16 +206,14 @@
       ],
       "pixel_count": 187,
       "population": {
-        "1932": 182022,
-        "1947": 256025,
-        "1957": 338751,
-        "1965": 431699,
-        "1977": 643469,
-        "1987": 849424,
-        "1997": 1187438,
-        "2015": 1980260,
-        "2025": 2563269
-      }
+        "1957": 458848,
+        "1965": 499000,
+        "1977": 622979,
+        "1987": 921066,
+        "1997": 1184796,
+        "2009": 1744398
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_12_at_ta_mim": {
       "name": "At-Ta'mim",
@@ -257,16 +224,14 @@
       ],
       "pixel_count": 147,
       "population": {
-        "1932": 79436,
-        "1947": 111732,
-        "1957": 147834,
-        "1965": 188398,
-        "1977": 286814,
-        "1987": 420788,
-        "1997": 660672,
-        "2015": 1362418,
-        "2025": 1952670
-      }
+        "1957": 388839,
+        "1965": 474000,
+        "1977": 495425,
+        "1987": 601219,
+        "1997": 753171,
+        "2009": 1325853
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_15_al_qādisiyyah": {
       "name": "Al-Qādisiyyah",
@@ -277,16 +242,14 @@
       ],
       "pixel_count": 118,
       "population": {
-        "1932": 151272,
-        "1947": 212774,
-        "1957": 281524,
-        "1965": 358771,
-        "1977": 529095,
-        "1987": 680820,
-        "1997": 938517,
-        "2015": 1518468,
-        "2025": 1937107
-      }
+        "1957": 520470,
+        "1965": 400000,
+        "1977": 423006,
+        "1987": 559805,
+        "1997": 751331,
+        "2009": 1077614
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_00_dihok": {
       "name": "Dihok",
@@ -297,16 +260,12 @@
       ],
       "pixel_count": 98,
       "population": {
-        "1932": 34803,
-        "1947": 48952,
-        "1957": 64769,
-        "1965": 82541,
-        "1977": 133376,
-        "1987": 250616,
-        "1997": 508835,
-        "2015": 1721722,
-        "2025": 3090061
-      }
+        "1977": 250575,
+        "1987": 293304,
+        "1997": 402970,
+        "2009": 1040969
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_14_babil": {
       "name": "Babil",
@@ -317,16 +276,14 @@
       ],
       "pixel_count": 88,
       "population": {
-        "1932": 195156,
-        "1947": 274499,
-        "1957": 363194,
-        "1965": 462849,
-        "1977": 691871,
-        "1987": 922448,
-        "1997": 1234741,
-        "2015": 2008585,
-        "2025": 2615951
-      }
+        "1957": 354779,
+        "1965": 488000,
+        "1977": 592016,
+        "1987": 1109574,
+        "1997": 1181751,
+        "2009": 1729666
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_17_karbala": {
       "name": "Karbala'",
@@ -337,16 +294,14 @@
       ],
       "pixel_count": 68,
       "population": {
-        "1932": 78754,
-        "1947": 110772,
-        "1957": 146564,
-        "1965": 186779,
-        "1977": 286264,
-        "1987": 413685,
-        "1997": 622696,
-        "2015": 1216775,
-        "2025": 1698231
-      }
+        "1957": 217375,
+        "1965": 340000,
+        "1977": 269822,
+        "1987": 469282,
+        "1997": 594235,
+        "2009": 1013254
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     },
     "iraq_13_baghdad": {
       "name": "Baghdad",
@@ -357,16 +312,15 @@
       ],
       "pixel_count": 9,
       "population": {
-        "1932": 335925,
-        "1947": 472499,
-        "1957": 625171,
-        "1965": 796708,
-        "1977": 1112873,
-        "1987": 1340932,
-        "1997": 1717458,
-        "2015": 2293826,
-        "2025": 2941943
-      }
+        "1957": 1313012,
+        "1965": 2045000,
+        "1977": 3189700,
+        "1987": 3841268,
+        "1997": 5423964,
+        "2009": 6702538
+      },
+      "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
     }
-  }
+  },
+  "source": "Central Statistical Organization of Iraq (CSO), and Kurdistan Region Statistics Office (KRSO). *National Population Censuses (1935, 1947, 1957, 1965, 1977, 1987, 1997) and Official Governorate Estimates (2009, 2021)*. Baghdad: CSO Iraq, 2022."
 }

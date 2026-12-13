@@ -246,12 +246,16 @@
       "1250": 72500,
       "1300": 79500,
       "1350": 74000,
-      "1400": 84500,
+      "1385": 78000,
+      "1393": 64000,
+      "1400": 66500,
       "1450": 89000,
       "1500": 93500
     },
     "sources": [
-      "HANDBOOK"
+      "HANDBOOK",
+      "SHK_S40_Manz1989",
+      "SHK_S40_Jackson2023"
     ],
     "other_names": [
       "Dar al-Mulk",
@@ -260,7 +264,11 @@
       "Do Kuhak, Shiraz",
       "Deh Now, Shiraz"
     ],
-    "evidence_basis": "Capital of Fars spared Mongol destruction by Salghurid submission; flourished continuously under Injuids, Muzaffarids, Timurids and Aq Qoyunlu as a major garden, wine, silk and literary metropolis (Mustawfi 1340; Limbert 2004; Ibn Battuta)."
+    "evidence_basis": "Capital of Fars spared Mongol destruction by Salghurid submission; flourished continuously under Injuids, Muzaffarids, Timurids and Aq Qoyunlu as a major garden, wine, silk and literary metropolis (Mustawfi 1340; Limbert 2004; Ibn Battuta).",
+    "_shock_years": [
+      1393,
+      1400
+    ]
   },
   "Aleppo-Syria": {
     "name": "Aleppo",

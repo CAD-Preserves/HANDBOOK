@@ -241,13 +241,15 @@
       "1886": 14738,
       "1890": 18852,
       "1897": 29006,
+      "1900": 29782,
       "1910": 32369,
       "1914": 29006,
       "1915": 34200,
       "1917": 42500
     },
     "sources": [
-      "HANDBOOK"
+      "HANDBOOK",
+      "W6_Transcaucasia_USSR_Census_1897_1959"
     ],
     "other_names": [
       "Erivan",
@@ -256,7 +258,10 @@
       "Էրեբունի",
       "Կենտրոն"
     ],
-    "evidence_basis": "Exact 1828 cameral survey (11,463, Bournoutian/Zelinskiy), 1853 military-statistical survey (12,850), 1873 Sbornik (11,938), 1886 lists (14,738), 1897 Imperial Census (29,006), and 1910-1917 Kavkazskiy Kalendar."
+    "evidence_basis": "Exact 1828 cameral survey (11,463, Bournoutian/Zelinskiy), 1853 military-statistical survey (12,850), 1873 Sbornik (11,938), 1886 lists (14,738), 1897 Imperial Census (29,006), and 1910-1917 Kavkazskiy Kalendar.",
+    "population_scope": "city_proper",
+    "extent_type": "city_proper",
+    "definition": "city_proper"
   },
   "Shaki-Azerbaijan": {
     "name": "Shaki",

@@ -17,14 +17,12 @@
       ],
       "pixel_count": 7787,
       "population": {
-        "1951": 38912,
-        "1965": 48393,
-        "1977": 62530,
-        "1987": 96924,
-        "2004": 163684,
-        "2014": 216519,
-        "2025": 293492
-      }
+        "1977": 42100,
+        "1987": 94200,
+        "1998": 137200,
+        "2008": 176637
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_00_adrar": {
       "name": "Adrar (Algeria)",
@@ -35,14 +33,12 @@
       ],
       "pixel_count": 6170,
       "population": {
-        "1951": 90298,
-        "1965": 112299,
-        "1977": 144315,
-        "1987": 224650,
-        "2004": 375560,
-        "2014": 488515,
-        "2025": 649169
-      }
+        "1977": 137500,
+        "1987": 216900,
+        "1998": 311600,
+        "2008": 399714
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_02_al_kufrah": {
       "name": "Al Kufrah (Libya)",
@@ -53,14 +49,12 @@
       ],
       "pixel_count": 5413,
       "population": {
-        "1951": 13487,
-        "1965": 15620,
-        "1977": 19785,
-        "1987": 31407,
-        "2004": 47685,
-        "2014": 55315,
-        "2025": 59175
-      }
+        "1984": 25139,
+        "1995": 35091,
+        "2006": 50104,
+        "2020": 55495
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "libya_03_murzuq": {
       "name": "Murzuq (Libya)",
@@ -71,14 +65,12 @@
       ],
       "pixel_count": 3629,
       "population": {
-        "1951": 21450,
-        "1965": 24843,
-        "1977": 31240,
-        "1987": 49094,
-        "2004": 75246,
-        "2014": 88578,
-        "2025": 97184
-      }
+        "1984": 42294,
+        "1995": 52368,
+        "2006": 78772,
+        "2020": 94088
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_08_ouargla": {
       "name": "Ouargla (Algeria)",
@@ -89,14 +81,12 @@
       ],
       "pixel_count": 2860,
       "population": {
-        "1951": 132941,
-        "1965": 165331,
-        "1977": 212662,
-        "1987": 325757,
-        "2004": 515159,
-        "2014": 652061,
-        "2025": 845101
-      }
+        "1977": 197300,
+        "1987": 286700,
+        "1998": 445600,
+        "2008": 558558
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_05_ajdabiya": {
       "name": "Ajdabiya (Libya)",
@@ -107,14 +97,12 @@
       ],
       "pixel_count": 2647,
       "population": {
-        "1951": 47035,
-        "1965": 54477,
-        "1977": 68586,
-        "1987": 107222,
-        "2004": 157847,
-        "2014": 182854,
-        "2025": 195205
-      }
+        "1984": 100547,
+        "1995": 108139,
+        "2006": 177047,
+        "2020": 213728
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_09_illizi": {
       "name": "Illizi (Algeria)",
@@ -125,14 +113,11 @@
       ],
       "pixel_count": 2562,
       "population": {
-        "1951": 6188,
-        "1965": 7696,
-        "1977": 10249,
-        "1987": 18769,
-        "2004": 41373,
-        "2014": 63772,
-        "2025": 99193
-      }
+        "1987": 19700,
+        "1998": 34100,
+        "2008": 52333
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_03_béchar": {
       "name": "Béchar (Algeria)",
@@ -143,14 +128,12 @@
       ],
       "pixel_count": 2216,
       "population": {
-        "1951": 76586,
-        "1965": 95246,
-        "1977": 121053,
-        "1987": 177202,
-        "2004": 264051,
-        "2014": 318518,
-        "2025": 396066
-      }
+        "1977": 126500,
+        "1987": 183900,
+        "1998": 225500,
+        "2008": 270061
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_02_tindouf": {
       "name": "Tindouf (Algeria)",
@@ -161,14 +144,11 @@
       ],
       "pixel_count": 2008,
       "population": {
-        "1951": 3681,
-        "1965": 4578,
-        "1977": 6294,
-        "1987": 13501,
-        "2004": 39930,
-        "2014": 72633,
-        "2025": 130862
-      }
+        "1987": 16300,
+        "1998": 27100,
+        "2008": 49149
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_19_al_jufrah": {
       "name": "Al Jufrah (Libya)",
@@ -179,14 +159,11 @@
       ],
       "pixel_count": 1515,
       "population": {
-        "1951": 14531,
-        "1965": 16829,
-        "1977": 21348,
-        "1987": 34008,
-        "2004": 51479,
-        "2014": 59708,
-        "2025": 63841
-      }
+        "1995": 34576,
+        "2006": 52342,
+        "2020": 60853
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "morocco_00_guelmim___es_semara": {
       "name": "Guelmim - Es-Semara (Morocco)",
@@ -197,14 +174,10 @@
       ],
       "pixel_count": 1340,
       "population": {
-        "1951": 177117,
-        "1965": 229006,
-        "1977": 276305,
-        "1987": 306162,
-        "2004": 355479,
-        "2014": 373939,
-        "2025": 396305
-      }
+        "1994": 386075,
+        "2004": 462410
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "libya_06_ash_shati": {
       "name": "Ash Shati' (Libya)",
@@ -215,14 +188,12 @@
       ],
       "pixel_count": 1279,
       "population": {
-        "1951": 22322,
-        "1965": 25853,
-        "1977": 36176,
-        "1987": 63551,
-        "2004": 96043,
-        "2014": 111203,
-        "2025": 118867
-      }
+        "1984": 46749,
+        "1995": 59997,
+        "2006": 78532,
+        "2020": 95294
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "libya_18_mizdah": {
       "name": "Mizdah (Libya)",
@@ -233,14 +204,9 @@
       ],
       "pixel_count": 1200,
       "population": {
-        "1951": 70447,
-        "1965": 81592,
-        "1977": 102071,
-        "1987": 164823,
-        "2004": 252213,
-        "2014": 292847,
-        "2025": 312889
-      }
+        "1995": 29580
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "western_sahara_00_western_sahara": {
       "name": "Western Sahara (Western Sahara)",
@@ -251,14 +217,13 @@
       ],
       "pixel_count": 1165,
       "population": {
-        "1951": 31000,
-        "1965": 12538,
-        "1977": 8678,
-        "1987": 18748,
-        "2004": 8393,
-        "2014": 13761,
-        "2025": 21651
-      }
+        "1982": 171333,
+        "1994": 268561,
+        "2004": 412713,
+        "2014": 471256,
+        "2024": 574045
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco) & Western Sahara Census Records. *Regional Censuses of Dakhla-Oued Ed-Dahab, Laâyoune-Sakia El Hamra, and Guelmim-Oued Noun (1982, 1994, 2004, 2014, 2024)*. Rabat: HCP, 2025."
     },
     "libya_04_al_butnan": {
       "name": "Al Butnan (Libya)",
@@ -269,14 +234,12 @@
       ],
       "pixel_count": 1059,
       "population": {
-        "1951": 10477,
-        "1965": 12134,
-        "1977": 15994,
-        "1987": 28180,
-        "2004": 46156,
-        "2014": 57059,
-        "2025": 62895
-      }
+        "1984": 94006,
+        "1995": 116106,
+        "2006": 159536,
+        "2020": 195088
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_35_ghardaïa": {
       "name": "Ghardaïa (Algeria)",
@@ -287,14 +250,11 @@
       ],
       "pixel_count": 1026,
       "population": {
-        "1951": 95714,
-        "1965": 119034,
-        "1977": 151682,
-        "1987": 225124,
-        "2004": 341875,
-        "2014": 417355,
-        "2025": 524001
-      }
+        "1987": 216000,
+        "1998": 300500,
+        "2008": 363598
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_06_souss___massa___draâ": {
       "name": "Souss - Massa - Draâ (Morocco)",
@@ -305,14 +265,10 @@
       ],
       "pixel_count": 975,
       "population": {
-        "1951": 989071,
-        "1965": 1278839,
-        "1977": 1629185,
-        "1987": 2115255,
-        "2004": 2819930,
-        "2014": 3194830,
-        "2025": 3649264
-      }
+        "1994": 2635522,
+        "2004": 3113653
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "morocco_02_oued_el_dahab": {
       "name": "Oued el Dahab (Morocco)",
@@ -323,14 +279,10 @@
       ],
       "pixel_count": 952,
       "population": {
-        "1951": 902,
-        "1965": 1166,
-        "1977": 1727,
-        "1987": 2876,
-        "2004": 6442,
-        "2014": 10039,
-        "2025": 15464
-      }
+        "1994": 36751,
+        "2004": 99367
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "morocco_01_laâyoune___boujdour___sakia_": {
       "name": "Laâyoune - Boujdour - Sakia El Hamra (Morocco)",
@@ -341,14 +293,10 @@
       ],
       "pixel_count": 955,
       "population": {
-        "1951": 18832,
-        "1965": 24349,
-        "1977": 40966,
-        "1987": 88920,
-        "2004": 163868,
-        "2014": 213486,
-        "2025": 253789
-      }
+        "1994": 175669,
+        "2004": 256152
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_31_el_bayadh": {
       "name": "El Bayadh (Algeria)",
@@ -359,14 +307,11 @@
       ],
       "pixel_count": 944,
       "population": {
-        "1951": 36920,
-        "1965": 45916,
-        "1977": 59488,
-        "1987": 97397,
-        "2004": 178976,
-        "2014": 246549,
-        "2025": 344159
-      }
+        "1987": 155494,
+        "1998": 168789,
+        "2008": 228624
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_00_ghadamis": {
       "name": "Ghadamis (Libya)",
@@ -377,14 +322,12 @@
       ],
       "pixel_count": 917,
       "population": {
-        "1951": 24594,
-        "1965": 28484,
-        "1977": 35688,
-        "1987": 56123,
-        "2004": 87322,
-        "2014": 103869,
-        "2025": 114166
-      }
+        "1984": 52247,
+        "1995": 15280,
+        "2006": 93224,
+        "2020": 113886
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "morocco_04_oriental": {
       "name": "Oriental (Morocco)",
@@ -395,14 +338,10 @@
       ],
       "pixel_count": 812,
       "population": {
-        "1951": 666128,
-        "1965": 861283,
-        "1977": 1076617,
-        "1987": 1305330,
-        "2004": 1611623,
-        "2014": 1772213,
-        "2025": 1984940
-      }
+        "1994": 1768691,
+        "2004": 1918094
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "morocco_05_meknès___tafilalet": {
       "name": "Meknès - Tafilalet (Morocco)",
@@ -413,14 +352,10 @@
       ],
       "pixel_count": 815,
       "population": {
-        "1951": 891581,
-        "1965": 1152787,
-        "1977": 1435124,
-        "1987": 1701380,
-        "2004": 2100783,
-        "2014": 2331083,
-        "2025": 2582233
-      }
+        "1994": 1903790,
+        "2004": 2141527
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "libya_09_misratah": {
       "name": "Misratah (Libya)",
@@ -431,14 +366,14 @@
       ],
       "pixel_count": 674,
       "population": {
-        "1951": 43177,
-        "1965": 50008,
-        "1977": 59363,
-        "1987": 88239,
-        "2004": 153788,
-        "2014": 190974,
-        "2025": 210637
-      }
+        "1964": 178129,
+        "1973": 177939,
+        "1984": 178295,
+        "1995": 220926,
+        "2006": 550938,
+        "2020": 663853
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "libya_07_ghat": {
       "name": "Ghat (Libya)",
@@ -449,14 +384,11 @@
       ],
       "pixel_count": 668,
       "population": {
-        "1951": 6470,
-        "1965": 7494,
-        "1977": 9499,
-        "1987": 15131,
-        "2004": 23005,
-        "2014": 26813,
-        "2025": 28869
-      }
+        "1995": 16392,
+        "2006": 23199,
+        "2020": 27675
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_05_el_oued": {
       "name": "El Oued (Algeria)",
@@ -467,14 +399,11 @@
       ],
       "pixel_count": 647,
       "population": {
-        "1951": 144222,
-        "1965": 179361,
-        "1977": 230906,
-        "1987": 361095,
-        "2004": 600380,
-        "2014": 773856,
-        "2025": 1025531
-      }
+        "1987": 379512,
+        "1998": 504401,
+        "2008": 647548
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_08_surt": {
       "name": "Surt (Libya)",
@@ -485,14 +414,12 @@
       ],
       "pixel_count": 627,
       "population": {
-        "1951": 14002,
-        "1965": 16217,
-        "1977": 16433,
-        "1987": 20409,
-        "2004": 28863,
-        "2014": 33644,
-        "2025": 36279
-      }
+        "1984": 110996,
+        "1995": 102885,
+        "2006": 193720,
+        "2020": 170869
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "tunisia_00_tataouine": {
       "name": "Tataouine (Tunisia)",
@@ -503,14 +430,13 @@
       ],
       "pixel_count": 544,
       "population": {
-        "1951": 65369,
-        "1965": 78802,
-        "1977": 92455,
-        "1987": 111141,
-        "2004": 135824,
-        "2014": 142630,
-        "2025": 148134
-      }
+        "1984": 100329,
+        "1994": 135703,
+        "2004": 143524,
+        "2014": 149453,
+        "2024": 162654
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_47_djelfa": {
       "name": "Djelfa (Algeria)",
@@ -521,14 +447,12 @@
       ],
       "pixel_count": 492,
       "population": {
-        "1951": 199455,
-        "1965": 248051,
-        "1977": 322896,
-        "1987": 533000,
-        "2004": 977138,
-        "2014": 1382312,
-        "2025": 2030547
-      }
+        "1977": 332500,
+        "1987": 662300,
+        "1998": 797700,
+        "2008": 1092184
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_13_marrakech___tensift___al_hao": {
       "name": "Marrakech - Tensift - Al Haouz (Morocco)",
@@ -539,14 +463,10 @@
       ],
       "pixel_count": 442,
       "population": {
-        "1951": 1118145,
-        "1965": 1445728,
-        "1977": 1815014,
-        "1987": 2266712,
-        "2004": 3036474,
-        "2014": 3509838,
-        "2025": 4041831
-      }
+        "1994": 2724204,
+        "2004": 3102652
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_10_naâma": {
       "name": "Naâma (Algeria)",
@@ -557,14 +477,11 @@
       ],
       "pixel_count": 431,
       "population": {
-        "1951": 26640,
-        "1965": 33130,
-        "1977": 43890,
-        "1987": 78975,
-        "2004": 168710,
-        "2014": 258100,
-        "2025": 398599
-      }
+        "1987": 112900,
+        "1998": 127300,
+        "2008": 192891
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_21_wadi_al_hayaa": {
       "name": "Wadi al Hayaa (Libya)",
@@ -575,14 +492,13 @@
       ],
       "pixel_count": 419,
       "population": {
-        "1951": 22180,
-        "1965": 25689,
-        "1977": 32808,
-        "1987": 52744,
-        "2004": 79464,
-        "2014": 91928,
-        "2025": 98162
-      }
+        "1964": 32000,
+        "1973": 106647,
+        "1984": 48701,
+        "2006": 76258,
+        "2020": 91749
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_36_laghouat": {
       "name": "Laghouat (Algeria)",
@@ -593,14 +509,12 @@
       ],
       "pixel_count": 381,
       "population": {
-        "1951": 69014,
-        "1965": 85828,
-        "1977": 112011,
-        "1987": 191611,
-        "2004": 380608,
-        "2014": 552365,
-        "2025": 812244
-      }
+        "1977": 148400,
+        "1987": 215200,
+        "1998": 317100,
+        "2008": 455602
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_03_kebili": {
       "name": "Kebili (Tunisia)",
@@ -611,14 +525,13 @@
       ],
       "pixel_count": 310,
       "population": {
-        "1951": 59838,
-        "1965": 72134,
-        "1977": 86711,
-        "1987": 110577,
-        "2004": 145607,
-        "2014": 159568,
-        "2025": 173675
-      }
+        "1984": 95371,
+        "1994": 131914,
+        "2004": 143218,
+        "2014": 156961,
+        "2024": 183201
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "morocco_07_taza___al_hoceima___taounate": {
       "name": "Taza - Al Hoceima - Taounate (Morocco)",
@@ -629,14 +542,10 @@
       ],
       "pixel_count": 313,
       "population": {
-        "1951": 731906,
-        "1965": 946332,
-        "1977": 1174565,
-        "1987": 1391012,
-        "2004": 1615724,
-        "2014": 1658960,
-        "2025": 1747200
-      }
+        "1994": 1719844,
+        "2004": 1807113
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_46_biskra": {
       "name": "Biskra (Algeria)",
@@ -647,14 +556,12 @@
       ],
       "pixel_count": 291,
       "population": {
-        "1951": 168662,
-        "1965": 209755,
-        "1977": 267646,
-        "1987": 406360,
-        "2004": 645000,
-        "2014": 816296,
-        "2025": 1059564
-      }
+        "1977": 329900,
+        "1987": 429200,
+        "1998": 575900,
+        "2008": 721356
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_13_al_qubbah": {
       "name": "Al Qubbah (Libya)",
@@ -665,14 +572,9 @@
       ],
       "pixel_count": 288,
       "population": {
-        "1951": 18854,
-        "1965": 21837,
-        "1977": 27451,
-        "1987": 44836,
-        "2004": 73396,
-        "2014": 87432,
-        "2025": 94820
-      }
+        "1995": 58810
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_38_tiaret": {
       "name": "Tiaret (Algeria)",
@@ -683,14 +585,12 @@
       ],
       "pixel_count": 291,
       "population": {
-        "1951": 232849,
-        "1965": 289581,
-        "1977": 363861,
-        "1987": 518868,
-        "2004": 753064,
-        "2014": 902019,
-        "2025": 1106181
-      }
+        "1977": 407300,
+        "1987": 574800,
+        "1998": 725900,
+        "2008": 846823
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_14_fès___boulemane": {
       "name": "Fès - Boulemane (Morocco)",
@@ -701,14 +601,10 @@
       ],
       "pixel_count": 280,
       "population": {
-        "1951": 555870,
-        "1965": 718722,
-        "1977": 910539,
-        "1987": 1162061,
-        "2004": 1590043,
-        "2014": 1846884,
-        "2025": 2170999
-      }
+        "1994": 1322473,
+        "2004": 1573055
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_39_m_sila": {
       "name": "M'Sila (Algeria)",
@@ -719,14 +615,12 @@
       ],
       "pixel_count": 254,
       "population": {
-        "1951": 220634,
-        "1965": 274389,
-        "1977": 340493,
-        "1987": 494165,
-        "2004": 776868,
-        "2014": 972177,
-        "2025": 1240939
-      }
+        "1977": 416700,
+        "1987": 562800,
+        "1998": 805500,
+        "2008": 990591
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_10_chaouia___ouardigha": {
       "name": "Chaouia - Ouardigha (Morocco)",
@@ -737,14 +631,10 @@
       ],
       "pixel_count": 230,
       "population": {
-        "1951": 647391,
-        "1965": 837056,
-        "1977": 1051869,
-        "1987": 1290682,
-        "2004": 1633787,
-        "2014": 1849473,
-        "2025": 2095441
-      }
+        "1994": 1509077,
+        "2004": 1655660
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "morocco_15_tadla___azilal": {
       "name": "Tadla - Azilal (Morocco)",
@@ -755,14 +645,10 @@
       ],
       "pixel_count": 224,
       "population": {
-        "1951": 581816,
-        "1965": 752271,
-        "1977": 934279,
-        "1987": 1115316,
-        "2004": 1381596,
-        "2014": 1533883,
-        "2025": 1690931
-      }
+        "1994": 1324662,
+        "2004": 1450519
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "libya_20_sabha": {
       "name": "Sabha (Libya)",
@@ -773,14 +659,10 @@
       ],
       "pixel_count": 226,
       "population": {
-        "1951": 36918,
-        "1965": 42759,
-        "1977": 50914,
-        "1987": 75279,
-        "2004": 114168,
-        "2014": 132644,
-        "2025": 141840
-      }
+        "1984": 76171,
+        "1995": 93688
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "libya_15_al_marj": {
       "name": "Al Marj (Libya)",
@@ -791,14 +673,11 @@
       ],
       "pixel_count": 201,
       "population": {
-        "1951": 61193,
-        "1965": 70874,
-        "1977": 87951,
-        "1987": 133417,
-        "2004": 196228,
-        "2014": 229305,
-        "2025": 251040
-      }
+        "1995": 93171,
+        "2006": 185848,
+        "2020": 286045
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "morocco_12_doukkala___abda": {
       "name": "Doukkala - Abda (Morocco)",
@@ -809,14 +688,10 @@
       ],
       "pixel_count": 193,
       "population": {
-        "1951": 600278,
-        "1965": 776142,
-        "1977": 964469,
-        "1987": 1174574,
-        "2004": 1481796,
-        "2014": 1631748,
-        "2025": 1832910
-      }
+        "1994": 1793458,
+        "2004": 1984039
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_06_tébessa": {
       "name": "Tébessa (Algeria)",
@@ -827,14 +702,12 @@
       ],
       "pixel_count": 190,
       "population": {
-        "1951": 160853,
-        "1965": 200043,
-        "1977": 251521,
-        "1987": 361553,
-        "2004": 533007,
-        "2014": 638779,
-        "2025": 784460
-      }
+        "1977": 306800,
+        "1987": 409300,
+        "1998": 549100,
+        "2008": 648703
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_40_batna": {
       "name": "Batna (Algeria)",
@@ -845,14 +718,12 @@
       ],
       "pixel_count": 170,
       "population": {
-        "1951": 300356,
-        "1965": 373535,
-        "1977": 474366,
-        "1987": 693302,
-        "2004": 984000,
-        "2014": 1168836,
-        "2025": 1430719
-      }
+        "1977": 513500,
+        "1987": 757100,
+        "1998": 962600,
+        "2008": 1119791
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_03_tanger___tétouan": {
       "name": "Tanger - Tétouan (Morocco)",
@@ -863,14 +734,10 @@
       ],
       "pixel_count": 166,
       "population": {
-        "1951": 746978,
-        "1965": 965820,
-        "1977": 1197262,
-        "1987": 1487690,
-        "2004": 1993005,
-        "2014": 2330096,
-        "2025": 2789804
-      }
+        "1994": 2036032,
+        "2004": 2470372
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_41_khenchela": {
       "name": "Khenchela (Algeria)",
@@ -881,14 +748,11 @@
       ],
       "pixel_count": 143,
       "population": {
-        "1951": 101666,
-        "1965": 126435,
-        "1977": 159348,
-        "1987": 229767,
-        "2004": 337895,
-        "2014": 403676,
-        "2025": 494850
-      }
+        "1987": 243700,
+        "1998": 327900,
+        "2008": 386683
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_11_tlemcen": {
       "name": "Tlemcen (Algeria)",
@@ -899,14 +763,12 @@
       ],
       "pixel_count": 139,
       "population": {
-        "1951": 317696,
-        "1965": 395099,
-        "1977": 488489,
-        "1987": 660259,
-        "2004": 899120,
-        "2014": 1027360,
-        "2025": 1204064
-      }
+        "1977": 535800,
+        "1987": 707500,
+        "1998": 842100,
+        "2008": 949135
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_16_benghazi": {
       "name": "Benghazi (Libya)",
@@ -917,14 +779,14 @@
       ],
       "pixel_count": 140,
       "population": {
-        "1951": 210366,
-        "1965": 243647,
-        "1977": 284398,
-        "1987": 358664,
-        "2004": 499925,
-        "2014": 621798,
-        "2025": 754450
-      }
+        "1964": 332333,
+        "1973": 337423,
+        "1984": 485386,
+        "1995": 500120,
+        "2006": 674951,
+        "2020": 807255
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "morocco_09_rabat___salé___zemmour___zae": {
       "name": "Rabat - Salé - Zemmour - Zaer (Morocco)",
@@ -935,14 +797,10 @@
       ],
       "pixel_count": 132,
       "population": {
-        "1951": 424250,
-        "1965": 548543,
-        "1977": 652444,
-        "1987": 775262,
-        "2004": 1048510,
-        "2014": 1181281,
-        "2025": 1340610
-      }
+        "1994": 1985602,
+        "2004": 2366494
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "algeria_32_saïda": {
       "name": "Saïda (Algeria)",
@@ -953,14 +811,12 @@
       ],
       "pixel_count": 132,
       "population": {
-        "1951": 87687,
-        "1965": 109051,
-        "1977": 136615,
-        "1987": 196360,
-        "2004": 291439,
-        "2014": 350870,
-        "2025": 435256
-      }
+        "1977": 143800,
+        "1987": 235200,
+        "1998": 279500,
+        "2008": 330641
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_37_médéa": {
       "name": "Médéa (Algeria)",
@@ -971,14 +827,12 @@
       ],
       "pixel_count": 132,
       "population": {
-        "1951": 323822,
-        "1965": 402717,
-        "1977": 484390,
-        "1987": 599641,
-        "2004": 694764,
-        "2014": 726980,
-        "2025": 796846
-      }
+        "1977": 475800,
+        "1987": 511000,
+        "1998": 802100,
+        "2008": 819932
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "morocco_08_gharb___chrarda___béni_hssen": {
       "name": "Gharb - Chrarda - Béni Hssen (Morocco)",
@@ -989,14 +843,10 @@
       ],
       "pixel_count": 126,
       "population": {
-        "1951": 582902,
-        "1965": 753674,
-        "1977": 940230,
-        "1987": 1170045,
-        "2004": 1541001,
-        "2014": 1751948,
-        "2025": 2010997
-      }
+        "1994": 1625082,
+        "2004": 1859540
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "tunisia_06_kassérine": {
       "name": "Kassérine (Tunisia)",
@@ -1007,14 +857,13 @@
       ],
       "pixel_count": 122,
       "population": {
-        "1951": 183917,
-        "1965": 221709,
-        "1977": 265365,
-        "1987": 331672,
-        "2004": 421731,
-        "2014": 453200,
-        "2025": 483330
-      }
+        "1984": 297959,
+        "1994": 386908,
+        "2004": 412278,
+        "2014": 439243,
+        "2024": 492741
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "libya_14_al_jabal_al_akhdar": {
       "name": "Al Jabal al Akhdar (Libya)",
@@ -1025,14 +874,14 @@
       ],
       "pixel_count": 119,
       "population": {
-        "1951": 54919,
-        "1965": 63608,
-        "1977": 79973,
-        "1987": 125914,
-        "2004": 192364,
-        "2014": 223495,
-        "2025": 238862
-      }
+        "1964": 132366,
+        "1973": 131940,
+        "1984": 120662,
+        "1995": 152232,
+        "2006": 206180,
+        "2020": 250020
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "tunisia_01_médenine": {
       "name": "Médenine (Tunisia)",
@@ -1043,14 +892,15 @@
       ],
       "pixel_count": 114,
       "population": {
-        "1951": 116652,
-        "1965": 140623,
-        "1977": 167023,
-        "1987": 210262,
-        "2004": 277404,
-        "2014": 303423,
-        "2025": 332112
-      }
+        "1956": 236200,
+        "1966": 242300,
+        "1984": 295889,
+        "1994": 386185,
+        "2004": 432503,
+        "2014": 479520,
+        "2024": 537255
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "libya_10_al_marqab": {
       "name": "Al Marqab (Libya)",
@@ -1061,14 +911,12 @@
       ],
       "pixel_count": 109,
       "population": {
-        "1951": 53663,
-        "1965": 62153,
-        "1977": 75014,
-        "1987": 110857,
-        "2004": 175248,
-        "2014": 209407,
-        "2025": 234831
-      }
+        "1984": 149642,
+        "1995": 251377,
+        "2006": 427886,
+        "2020": 532227
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_33_sidi_bel_abbès": {
       "name": "Sidi Bel Abbès (Algeria)",
@@ -1079,14 +927,12 @@
       ],
       "pixel_count": 108,
       "population": {
-        "1951": 189251,
-        "1965": 235360,
-        "1977": 289403,
-        "1987": 381426,
-        "2004": 512964,
-        "2014": 590998,
-        "2025": 706279
-      }
+        "1977": 321900,
+        "1987": 444000,
+        "1998": 525600,
+        "2008": 604744
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_20_sidi_bou_zid": {
       "name": "Sidi Bou Zid (Tunisia)",
@@ -1097,14 +943,13 @@
       ],
       "pixel_count": 107,
       "population": {
-        "1951": 165230,
-        "1965": 199183,
-        "1977": 237620,
-        "1987": 298622,
-        "2004": 383500,
-        "2014": 414341,
-        "2025": 445254
-      }
+        "1984": 288528,
+        "1994": 377143,
+        "2004": 395506,
+        "2014": 429912,
+        "2024": 489991
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_05_gafsa": {
       "name": "Gafsa (Tunisia)",
@@ -1115,14 +960,15 @@
       ],
       "pixel_count": 104,
       "population": {
-        "1951": 141715,
-        "1965": 170836,
-        "1977": 203645,
-        "1987": 249174,
-        "2004": 299655,
-        "2014": 309913,
-        "2025": 319558
-      }
+        "1956": 259300,
+        "1966": 321200,
+        "1984": 235723,
+        "1994": 307513,
+        "2004": 323709,
+        "2014": 337331,
+        "2024": 388776
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_08_gabès": {
       "name": "Gabès (Tunisia)",
@@ -1133,14 +979,15 @@
       ],
       "pixel_count": 102,
       "population": {
-        "1951": 92411,
-        "1965": 111401,
-        "1977": 134727,
-        "1987": 176650,
-        "2004": 223451,
-        "2014": 240688,
-        "2025": 260728
-      }
+        "1956": 175900,
+        "1966": 203600,
+        "1984": 240016,
+        "1994": 311713,
+        "2004": 342630,
+        "2014": 374300,
+        "2024": 410847
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_09_sfax": {
       "name": "Sfax (Tunisia)",
@@ -1151,14 +998,15 @@
       ],
       "pixel_count": 98,
       "population": {
-        "1951": 300059,
-        "1965": 361718,
-        "1977": 434912,
-        "1987": 559044,
-        "2004": 797059,
-        "2014": 911319,
-        "2025": 1031519
-      }
+        "1956": 338300,
+        "1966": 425100,
+        "1984": 577992,
+        "1994": 733687,
+        "2004": 855256,
+        "2014": 955421,
+        "2024": 1047468
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_21_kairouan": {
       "name": "Kairouan (Tunisia)",
@@ -1169,14 +1017,15 @@
       ],
       "pixel_count": 96,
       "population": {
-        "1951": 249634,
-        "1965": 300932,
-        "1977": 358980,
-        "1987": 446555,
-        "2004": 544814,
-        "2014": 566932,
-        "2025": 596287
-      }
+        "1956": 205000,
+        "1966": 278300,
+        "1984": 421607,
+        "1994": 532709,
+        "2004": 546209,
+        "2014": 570559,
+        "2024": 600803
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_04_tozeur": {
       "name": "Tozeur (Tunisia)",
@@ -1187,14 +1036,13 @@
       ],
       "pixel_count": 94,
       "population": {
-        "1951": 40566,
-        "1965": 48902,
-        "1977": 58585,
-        "1987": 75280,
-        "2004": 103231,
-        "2014": 117344,
-        "2025": 131743
-      }
+        "1984": 67943,
+        "1994": 89055,
+        "2004": 97526,
+        "2014": 107912,
+        "2024": 120036
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_45_oum_el_bouaghi": {
       "name": "Oum el Bouaghi (Algeria)",
@@ -1205,14 +1053,11 @@
       ],
       "pixel_count": 95,
       "population": {
-        "1951": 173974,
-        "1965": 216361,
-        "1977": 271542,
-        "1987": 392280,
-        "2004": 586470,
-        "2014": 707619,
-        "2025": 878261
-      }
+        "1977": 305700,
+        "1987": 402700,
+        "1998": 519200
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_24_sétif": {
       "name": "Sétif (Algeria)",
@@ -1223,14 +1068,12 @@
       ],
       "pixel_count": 88,
       "population": {
-        "1951": 435620,
-        "1965": 541754,
-        "1977": 679029,
-        "1987": 935827,
-        "2004": 1302693,
-        "2014": 1517332,
-        "2025": 1822842
-      }
+        "1977": 686500,
+        "1987": 997500,
+        "1998": 1311400,
+        "2008": 1489979
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_01_an_nuqat_al_khams": {
       "name": "An Nuqat al Khams (Libya)",
@@ -1241,14 +1084,12 @@
       ],
       "pixel_count": 86,
       "population": {
-        "1951": 54334,
-        "1965": 62930,
-        "1977": 74737,
-        "1987": 114035,
-        "2004": 176448,
-        "2014": 208649,
-        "2025": 228901
-      }
+        "1984": 181584,
+        "1995": 166067,
+        "2006": 287662,
+        "2020": 349755
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_34_mascara": {
       "name": "Mascara (Algeria)",
@@ -1259,14 +1100,12 @@
       ],
       "pixel_count": 83,
       "population": {
-        "1951": 225454,
-        "1965": 280383,
-        "1977": 353385,
-        "1987": 503720,
-        "2004": 715225,
-        "2014": 836899,
-        "2025": 1009434
-      }
+        "1977": 407700,
+        "1987": 650600,
+        "1998": 676200,
+        "2008": 784073
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_07_le_kef": {
       "name": "Le Kef (Tunisia)",
@@ -1277,14 +1116,15 @@
       ],
       "pixel_count": 76,
       "population": {
-        "1951": 157813,
-        "1965": 190242,
-        "1977": 223099,
-        "1987": 253955,
-        "2004": 269858,
-        "2014": 258765,
-        "2025": 246959
-      }
+        "1956": 265500,
+        "1966": 311100,
+        "1984": 247672,
+        "1994": 272352,
+        "2004": 258790,
+        "2014": 243156,
+        "2024": 237686
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_30_relizane": {
       "name": "Relizane (Algeria)",
@@ -1295,14 +1135,11 @@
       ],
       "pixel_count": 70,
       "population": {
-        "1951": 199196,
-        "1965": 247727,
-        "1977": 309694,
-        "1987": 430055,
-        "2004": 591030,
-        "2014": 676698,
-        "2025": 800325
-      }
+        "1987": 545100,
+        "1998": 642200,
+        "2008": 726180
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_29_aïn_defla": {
       "name": "Aïn Defla (Algeria)",
@@ -1313,14 +1150,11 @@
       ],
       "pixel_count": 63,
       "population": {
-        "1951": 215283,
-        "1965": 267735,
-        "1977": 334820,
-        "1987": 470708,
-        "2004": 662385,
-        "2014": 769850,
-        "2025": 924884
-      }
+        "1987": 536200,
+        "1998": 660300,
+        "2008": 766013
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_26_bouira": {
       "name": "Bouira (Algeria)",
@@ -1331,14 +1165,12 @@
       ],
       "pixel_count": 68,
       "population": {
-        "1951": 253907,
-        "1965": 315768,
-        "1977": 387365,
-        "1987": 516663,
-        "2004": 684165,
-        "2014": 767729,
-        "2025": 891799
-      }
+        "1977": 374300,
+        "1987": 525500,
+        "1998": 629700,
+        "2008": 695583
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_19_siliana": {
       "name": "Siliana (Tunisia)",
@@ -1349,14 +1181,13 @@
       ],
       "pixel_count": 62,
       "population": {
-        "1951": 125981,
-        "1965": 151869,
-        "1977": 179867,
-        "1987": 209421,
-        "2004": 223795,
-        "2014": 214016,
-        "2025": 204214
-      }
+        "1984": 222038,
+        "1994": 244910,
+        "2004": 233985,
+        "2014": 223087,
+        "2024": 216242
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_20_chlef": {
       "name": "Chlef (Algeria)",
@@ -1367,14 +1198,12 @@
       ],
       "pixel_count": 64,
       "population": {
-        "1951": 339523,
-        "1965": 422244,
-        "1977": 533255,
-        "1987": 750968,
-        "2004": 1024075,
-        "2014": 1193897,
-        "2025": 1440733
-      }
+        "1977": 429807,
+        "1987": 679717,
+        "1998": 858695,
+        "2008": 1002088
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_13_skikda": {
       "name": "Skikda (Algeria)",
@@ -1385,14 +1214,12 @@
       ],
       "pixel_count": 57,
       "population": {
-        "1951": 218190,
-        "1965": 271350,
-        "1977": 332394,
-        "1987": 452275,
-        "2004": 631827,
-        "2014": 730776,
-        "2025": 868603
-      }
+        "1977": 466900,
+        "1987": 619100,
+        "1998": 786200,
+        "2008": 898680
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_25_bordj_bou_arréridj": {
       "name": "Bordj Bou Arréridj (Algeria)",
@@ -1403,14 +1230,11 @@
       ],
       "pixel_count": 62,
       "population": {
-        "1951": 214020,
-        "1965": 266164,
-        "1977": 340879,
-        "1987": 491004,
-        "2004": 687658,
-        "2014": 795744,
-        "2025": 950424
-      }
+        "1987": 429000,
+        "1998": 555400,
+        "2008": 628475
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_07_souk_ahras": {
       "name": "Souk Ahras (Algeria)",
@@ -1421,14 +1245,11 @@
       ],
       "pixel_count": 59,
       "population": {
-        "1951": 126977,
-        "1965": 157914,
-        "1977": 201638,
-        "1987": 295783,
-        "2004": 437347,
-        "2014": 526602,
-        "2025": 650280
-      }
+        "1987": 298200,
+        "1998": 367500,
+        "2008": 438127
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_42_guelma": {
       "name": "Guelma (Algeria)",
@@ -1439,14 +1260,12 @@
       ],
       "pixel_count": 55,
       "population": {
-        "1951": 159990,
-        "1965": 198970,
-        "1977": 251152,
-        "1987": 351606,
-        "2004": 476140,
-        "2014": 541441,
-        "2025": 636536
-      }
+        "1977": 277000,
+        "1987": 353300,
+        "1998": 430000,
+        "2008": 482430
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_18_béja": {
       "name": "Béja (Tunisia)",
@@ -1457,14 +1276,15 @@
       ],
       "pixel_count": 56,
       "population": {
-        "1951": 185172,
-        "1965": 223223,
-        "1977": 262310,
-        "1987": 304606,
-        "2004": 342463,
-        "2014": 336656,
-        "2025": 328381
-      }
+        "1956": 248600,
+        "1966": 320700,
+        "1984": 274706,
+        "1994": 303853,
+        "2004": 304501,
+        "2014": 303032,
+        "2024": 311417
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_17_bizerte": {
       "name": "Bizerte (Tunisia)",
@@ -1475,14 +1295,15 @@
       ],
       "pixel_count": 53,
       "population": {
-        "1951": 146652,
-        "1965": 176787,
-        "1977": 215820,
-        "1987": 285389,
-        "2004": 354651,
-        "2014": 370008,
-        "2025": 402395
-      }
+        "1956": 258500,
+        "1966": 329600,
+        "1984": 394670,
+        "1994": 483086,
+        "2004": 524128,
+        "2014": 568219,
+        "2024": 607388
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_15_béjaïa": {
       "name": "Béjaïa (Algeria)",
@@ -1493,14 +1314,12 @@
       ],
       "pixel_count": 48,
       "population": {
-        "1951": 301231,
-        "1965": 374623,
-        "1977": 463285,
-        "1987": 611232,
-        "2004": 727151,
-        "2014": 763569,
-        "2025": 855701
-      }
+        "1977": 511600,
+        "1987": 697700,
+        "1998": 856800,
+        "2008": 912577
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_44_mila": {
       "name": "Mila (Algeria)",
@@ -1511,14 +1330,11 @@
       ],
       "pixel_count": 51,
       "population": {
-        "1951": 213119,
-        "1965": 265043,
-        "1977": 326444,
-        "1987": 446104,
-        "2004": 615376,
-        "2014": 707483,
-        "2025": 839115
-      }
+        "1987": 504100,
+        "1998": 674500,
+        "2008": 766886
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_02_jendouba": {
       "name": "Jendouba (Tunisia)",
@@ -1529,14 +1345,15 @@
       ],
       "pixel_count": 51,
       "population": {
-        "1951": 233100,
-        "1965": 281000,
-        "1977": 329541,
-        "1987": 378015,
-        "2004": 404533,
-        "2014": 387583,
-        "2025": 370817
-      }
+        "1956": 196100,
+        "1966": 254800,
+        "1984": 359429,
+        "1994": 404783,
+        "2004": 416608,
+        "2014": 401477,
+        "2024": 404352
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "libya_12_az_zawiyah": {
       "name": "Az Zawiyah (Libya)",
@@ -1547,14 +1364,12 @@
       ],
       "pixel_count": 46,
       "population": {
-        "1951": 73962,
-        "1965": 85663,
-        "1977": 100988,
-        "1987": 154229,
-        "2004": 240295,
-        "2014": 281804,
-        "2025": 306804
-      }
+        "1984": 220075,
+        "1995": 156248,
+        "2006": 290993,
+        "2020": 351306
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_28_tissemsilt": {
       "name": "Tissemsilt (Algeria)",
@@ -1565,14 +1380,11 @@
       ],
       "pixel_count": 42,
       "population": {
-        "1951": 83609,
-        "1965": 103979,
-        "1977": 126620,
-        "1987": 166084,
-        "2004": 222570,
-        "2014": 274819,
-        "2025": 332406
-      }
+        "1987": 227500,
+        "1998": 264200,
+        "2008": 294476
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_13_nabeul": {
       "name": "Nabeul (Tunisia)",
@@ -1583,14 +1395,15 @@
       ],
       "pixel_count": 46,
       "population": {
-        "1951": 237109,
-        "1965": 285832,
-        "1977": 340936,
-        "1987": 440461,
-        "2004": 601686,
-        "2014": 679686,
-        "2025": 767136
-      }
+        "1956": 240400,
+        "1966": 324100,
+        "1984": 461405,
+        "1994": 578618,
+        "2004": 693890,
+        "2014": 787920,
+        "2024": 863172
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_10_mahdia": {
       "name": "Mahdia (Tunisia)",
@@ -1601,14 +1414,13 @@
       ],
       "pixel_count": 42,
       "population": {
-        "1951": 117795,
-        "1965": 142000,
-        "1977": 168663,
-        "1987": 212004,
-        "2004": 273019,
-        "2014": 295803,
-        "2025": 320200
-      }
+        "1984": 270435,
+        "1994": 335744,
+        "2004": 377853,
+        "2014": 410812,
+        "2024": 449985
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_22_zaghouan": {
       "name": "Zaghouan (Tunisia)",
@@ -1619,14 +1431,13 @@
       ],
       "pixel_count": 41,
       "population": {
-        "1951": 73966,
-        "1965": 89165,
-        "1977": 108452,
-        "1987": 139797,
-        "2004": 181286,
-        "2014": 197101,
-        "2025": 213525
-      }
+        "1984": 118743,
+        "1994": 143036,
+        "2004": 160963,
+        "2014": 176945,
+        "2024": 201065
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_16_tizi_ouzou": {
       "name": "Tizi Ouzou (Algeria)",
@@ -1637,14 +1448,12 @@
       ],
       "pixel_count": 40,
       "population": {
-        "1951": 446623,
-        "1965": 555437,
-        "1977": 688112,
-        "1987": 882620,
-        "2004": 1016295,
-        "2014": 1042072,
-        "2025": 1115501
-      }
+        "1977": 702000,
+        "1987": 931500,
+        "1998": 1108700,
+        "2008": 1127607
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_04_el_tarf": {
       "name": "El Tarf (Algeria)",
@@ -1655,14 +1464,11 @@
       ],
       "pixel_count": 36,
       "population": {
-        "1951": 117571,
-        "1965": 146216,
-        "1977": 171154,
-        "1987": 216886,
-        "2004": 287901,
-        "2014": 328488,
-        "2025": 392762
-      }
+        "1987": 276836,
+        "1998": 352588,
+        "2008": 408414
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_12_sousse": {
       "name": "Sousse (Tunisia)",
@@ -1673,14 +1479,15 @@
       ],
       "pixel_count": 40,
       "population": {
-        "1951": 100531,
-        "1965": 121189,
-        "1977": 146666,
-        "1987": 200399,
-        "2004": 291929,
-        "2014": 343016,
-        "2025": 409908
-      }
+        "1956": 447100,
+        "1966": 521100,
+        "1984": 322491,
+        "1994": 433709,
+        "2004": 544413,
+        "2014": 674971,
+        "2024": 762281
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "libya_11_tajura__wa_an_nawahi_al_arba": {
       "name": "Tajura' wa an Nawahi al Arba (Libya)",
@@ -1690,15 +1497,8 @@
         181
       ],
       "pixel_count": 40,
-      "population": {
-        "1951": 168816,
-        "1965": 195523,
-        "1977": 192576,
-        "1987": 258310,
-        "2004": 512981,
-        "2014": 644461,
-        "2025": 721164
-      }
+      "population": {},
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_22_oran": {
       "name": "Oran (Algeria)",
@@ -1709,14 +1509,12 @@
       ],
       "pixel_count": 38,
       "population": {
-        "1951": 292169,
-        "1965": 363352,
-        "1977": 413088,
-        "1987": 486457,
-        "2004": 675566,
-        "2014": 795544,
-        "2025": 966853
-      }
+        "1977": 691700,
+        "1987": 916600,
+        "1998": 1213800,
+        "2008": 1454078
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_14_jijel": {
       "name": "Jijel (Algeria)",
@@ -1727,14 +1525,12 @@
       ],
       "pixel_count": 34,
       "population": {
-        "1951": 166346,
-        "1965": 206874,
-        "1977": 262675,
-        "1987": 367353,
-        "2004": 472874,
-        "2014": 520315,
-        "2025": 605793
-      }
+        "1977": 342500,
+        "1987": 471300,
+        "1998": 573200,
+        "2008": 636948
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_21_mostaganem": {
       "name": "Mostaganem (Algeria)",
@@ -1745,14 +1541,12 @@
       ],
       "pixel_count": 33,
       "population": {
-        "1951": 188695,
-        "1965": 234668,
-        "1977": 291452,
-        "1987": 408512,
-        "2004": 584268,
-        "2014": 684773,
-        "2025": 827721
-      }
+        "1977": 360900,
+        "1987": 605600,
+        "1998": 631100,
+        "2008": 737118
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_43_constantine": {
       "name": "Constantine (Algeria)",
@@ -1763,14 +1557,12 @@
       ],
       "pixel_count": 31,
       "population": {
-        "1951": 335463,
-        "1965": 417194,
-        "1977": 517821,
-        "1987": 667534,
-        "2004": 879797,
-        "2014": 997453,
-        "2025": 1138669
-      }
+        "1977": 478300,
+        "1987": 679700,
+        "1998": 810900,
+        "2008": 938475
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_19_tipaza": {
       "name": "Tipaza (Algeria)",
@@ -1781,14 +1573,11 @@
       ],
       "pixel_count": 30,
       "population": {
-        "1951": 201585,
-        "1965": 250699,
-        "1977": 312865,
-        "1987": 422818,
-        "2004": 661612,
-        "2014": 815683,
-        "2025": 1012101
-      }
+        "1987": 615100,
+        "1998": 506100,
+        "2008": 591010
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_27_blida": {
       "name": "Blida (Algeria)",
@@ -1799,14 +1588,12 @@
       ],
       "pixel_count": 30,
       "population": {
-        "1951": 270088,
-        "1965": 335892,
-        "1977": 417882,
-        "1987": 575849,
-        "2004": 875989,
-        "2014": 1088759,
-        "2025": 1395965
-      }
+        "1977": 501000,
+        "1987": 704500,
+        "1998": 784300,
+        "2008": 1002937
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "algeria_23_aïn_témouchent": {
       "name": "Aïn Témouchent (Algeria)",
@@ -1817,14 +1604,11 @@
       ],
       "pixel_count": 26,
       "population": {
-        "1951": 68762,
-        "1965": 85515,
-        "1977": 107687,
-        "1987": 151249,
-        "2004": 209336,
-        "2014": 240926,
-        "2025": 285269
-      }
+        "1987": 271500,
+        "1998": 327300,
+        "2008": 371239
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_16_manubah": {
       "name": "Manubah (Tunisia)",
@@ -1835,14 +1619,11 @@
       ],
       "pixel_count": 23,
       "population": {
-        "1951": 526600,
-        "1965": 634810,
-        "1977": 784316,
-        "1987": 1107183,
-        "2004": 1497464,
-        "2014": 1700700,
-        "2025": 2010585
-      }
+        "2004": 335912,
+        "2014": 379518,
+        "2024": 418354
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_12_annaba": {
       "name": "Annaba (Algeria)",
@@ -1853,14 +1634,12 @@
       ],
       "pixel_count": 22,
       "population": {
-        "1951": 161033,
-        "1965": 200267,
-        "1977": 254371,
-        "1987": 336425,
-        "2004": 421309,
-        "2014": 474609,
-        "2025": 546059
-      }
+        "1977": 350000,
+        "1987": 454000,
+        "1998": 557800,
+        "2008": 609499
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "libya_17_al_jifarah": {
       "name": "Al Jifarah (Libya)",
@@ -1871,14 +1650,11 @@
       ],
       "pixel_count": 18,
       "population": {
-        "1951": 21806,
-        "1965": 25255,
-        "1977": 32442,
-        "1987": 48100,
-        "2004": 67800,
-        "2014": 79020,
-        "2025": 88159
-      }
+        "1995": 221789,
+        "2006": 453198,
+        "2020": 548855
+      },
+      "source": "Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021."
     },
     "algeria_17_boumerdès": {
       "name": "Boumerdès (Algeria)",
@@ -1889,14 +1665,11 @@
       ],
       "pixel_count": 19,
       "population": {
-        "1951": 211112,
-        "1965": 262548,
-        "1977": 331236,
-        "1987": 469500,
-        "2004": 683331,
-        "2014": 822067,
-        "2025": 1005374
-      }
+        "1987": 646900,
+        "1998": 647400,
+        "2008": 802083
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     },
     "tunisia_11_monastir": {
       "name": "Monastir (Tunisia)",
@@ -1907,14 +1680,13 @@
       ],
       "pixel_count": 11,
       "population": {
-        "1951": 60226,
-        "1965": 72602,
-        "1977": 87531,
-        "1987": 117058,
-        "2004": 169999,
-        "2014": 198242,
-        "2025": 231046
-      }
+        "1984": 278478,
+        "1994": 363901,
+        "2004": 455590,
+        "2014": 548828,
+        "2024": 599769
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "morocco_11_grand_casablanca": {
       "name": "Grand Casablanca (Morocco)",
@@ -1925,14 +1697,10 @@
       ],
       "pixel_count": 12,
       "population": {
-        "1951": 646835,
-        "1965": 836338,
-        "1977": 926392,
-        "1987": 959703,
-        "2004": 1325217,
-        "2014": 1591805,
-        "2025": 1899137
-      }
+        "1994": 3126785,
+        "2004": 3631061
+      },
+      "source": "Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006."
     },
     "tunisia_14_ben_arous__tunis_sud": {
       "name": "Ben Arous (Tunis Sud) (Tunisia)",
@@ -1943,14 +1711,13 @@
       ],
       "pixel_count": 9,
       "population": {
-        "1951": 27036,
-        "1965": 32592,
-        "1977": 36927,
-        "1987": 45827,
-        "2004": 65876,
-        "2014": 78225,
-        "2025": 93882
-      }
+        "1984": 246193,
+        "1994": 371745,
+        "2004": 505773,
+        "2014": 631842,
+        "2024": 722828
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "tunisia_15_tunis": {
       "name": "Tunis (Tunisia)",
@@ -1961,14 +1728,15 @@
       ],
       "pixel_count": 4,
       "population": {
-        "1951": 122628,
-        "1965": 147826,
-        "1977": 170061,
-        "1987": 221971,
-        "2004": 337921,
-        "2014": 415046,
-        "2025": 510307
-      }
+        "1956": 748000,
+        "1966": 789800,
+        "1984": 774364,
+        "1994": 887803,
+        "2004": 983861,
+        "2014": 1056247,
+        "2024": 1075306
+      },
+      "source": "Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025."
     },
     "algeria_18_alger": {
       "name": "Alger (Algeria)",
@@ -1979,14 +1747,13 @@
       ],
       "pixel_count": 3,
       "population": {
-        "1951": 316412,
-        "1965": 393502,
-        "1977": 445966,
-        "1987": 460910,
-        "2004": 635541,
-        "2014": 748019,
-        "2025": 901607
-      }
+        "1977": 1587900,
+        "1987": 1687600,
+        "1998": 2562400,
+        "2008": 2988145
+      },
+      "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010."
     }
-  }
+  },
+  "source": "Office National des Statistiques (ONS). *Recensements Généraux de la Population et de l'Habitat (1977, 1987, 1998, 2008)*. Algiers: ONS Algeria, 2010. Bureau of Statistics and Census (BSC Libya) & Statoids. *National Population Censuses (1964, 1973, 1984, 1995, 2006) and Official Registry Estimates (2020)*. Tripoli: BSC Libya, 2021. Haut-Commissariat au Plan (HCP Morocco). *Recensements Généraux de la Population et de l'Habitat (1994, 2004 — 16-Region System)*. Rabat: HCP, 2006. Institut National de la Statistique (INS Tunisia). *Recensements Généraux de la Population et de l'Habitat (1975, 1984, 1994, 2004, 2014, 2024)*. Tunis: INS, 2025. Haut-Commissariat au Plan (HCP Morocco) & Western Sahara Census Records. *Regional Censuses of Dakhla-Oued Ed-Dahab, Laâyoune-Sakia El Hamra, and Guelmim-Oued Noun (1982, 1994, 2004, 2014, 2024)*. Rabat: HCP, 2025."
 }

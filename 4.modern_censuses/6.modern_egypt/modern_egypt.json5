@@ -17,15 +17,17 @@
       ],
       "pixel_count": 5805,
       "population": {
-        "1952": 314493,
-        "1960": 380332,
-        "1976": 545704,
-        "1986": 727309,
-        "1996": 871110,
-        "2006": 1147524,
-        "2017": 2157110,
-        "2025": 3796416
-      }
+        "1951": 29100,
+        "1960": 34000,
+        "1966": 59400,
+        "1976": 112500,
+        "1986": 113700,
+        "1996": 141800,
+        "2006": 187256,
+        "2017": 241247,
+        "2023": 266926
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_02_al_bahr_al_ahmar": {
       "name": "Al Bahr al Ahmar",
@@ -36,15 +38,15 @@
       ],
       "pixel_count": 2463,
       "population": {
-        "1952": 328360,
-        "1960": 397102,
-        "1976": 595407,
-        "1986": 927538,
-        "1996": 1122102,
-        "2006": 1299386,
-        "2017": 1547708,
-        "2025": 1675894
-      }
+        "1966": 38000,
+        "1976": 56191,
+        "1986": 90491,
+        "1996": 157314,
+        "2006": 288661,
+        "2017": 359888,
+        "2023": 403077
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_03_matruh": {
       "name": "Matruh",
@@ -55,15 +57,17 @@
       ],
       "pixel_count": 2130,
       "population": {
-        "1952": 45138,
-        "1960": 54588,
-        "1976": 73442,
-        "1986": 86139,
-        "1996": 117520,
-        "2006": 157166,
-        "2017": 217174,
-        "2025": 261900
-      }
+        "1951": 52500,
+        "1960": 103000,
+        "1966": 123700,
+        "1976": 85200,
+        "1986": 160600,
+        "1996": 212000,
+        "2006": 322341,
+        "2017": 425624,
+        "2023": 547702
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_16_al_jizah": {
       "name": "Al Jizah",
@@ -74,15 +78,18 @@
       ],
       "pixel_count": 496,
       "population": {
-        "1952": 1538647,
-        "1960": 1860763,
-        "1976": 2621014,
-        "1986": 3611947,
-        "1996": 4936090,
-        "2006": 6482598,
-        "2017": 8662600,
-        "2025": 10242089
-      }
+        "1951": 682200,
+        "1957": 1117000,
+        "1960": 1336000,
+        "1966": 1650400,
+        "1976": 2416700,
+        "1986": 3700100,
+        "1996": 4784099,
+        "2006": 6272571,
+        "2017": 8632021,
+        "2023": 9514540
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_06_janub_sina": {
       "name": "Janub Sina'",
@@ -93,15 +100,13 @@
       ],
       "pixel_count": 385,
       "population": {
-        "1952": 46794,
-        "1960": 56591,
-        "1976": 79767,
-        "1986": 104191,
-        "1996": 123116,
-        "2006": 135292,
-        "2017": 148091,
-        "2025": 153533
-      }
+        "1986": 29000,
+        "1996": 54800,
+        "2006": 149335,
+        "2017": 102018,
+        "2023": 116479
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_00_shamal_sina": {
       "name": "Shamal Sina'",
@@ -112,15 +117,17 @@
       ],
       "pixel_count": 368,
       "population": {
-        "1952": 42824,
-        "1960": 51789,
-        "1976": 69722,
-        "1986": 80043,
-        "1996": 103693,
-        "2006": 131007,
-        "2017": 163212,
-        "2025": 182299
-      }
+        "1951": 30000,
+        "1960": 49000,
+        "1966": 130800,
+        "1976": 10100,
+        "1986": 171500,
+        "1996": 252200,
+        "2006": 339752,
+        "2017": 450328,
+        "2023": 508109
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_17_al_minya": {
       "name": "Al Minya",
@@ -131,15 +138,18 @@
       ],
       "pixel_count": 255,
       "population": {
-        "1952": 1211880,
-        "1960": 1465588,
-        "1976": 2061150,
-        "1986": 2792130,
-        "1996": 3659224,
-        "2006": 4564699,
-        "2017": 5651827,
-        "2025": 6309321
-      }
+        "1951": 928300,
+        "1957": 1476000,
+        "1960": 1560000,
+        "1966": 1705600,
+        "1976": 2054100,
+        "1986": 2648000,
+        "1996": 3310129,
+        "2006": 4179309,
+        "2017": 5497095,
+        "2023": 6337595
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_01_aswan": {
       "name": "Aswan",
@@ -150,15 +160,18 @@
       ],
       "pixel_count": 194,
       "population": {
-        "1952": 222784,
-        "1960": 269423,
-        "1976": 373883,
-        "1986": 469982,
-        "1996": 593881,
-        "2006": 720980,
-        "2017": 890049,
-        "2025": 996253
-      }
+        "1951": 305200,
+        "1957": 340000,
+        "1960": 386000,
+        "1966": 520600,
+        "1976": 618500,
+        "1986": 801400,
+        "1996": 974068,
+        "2006": 1184432,
+        "2017": 1473975,
+        "2023": 1656218
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_13_al_buhayrah": {
       "name": "Al Buhayrah",
@@ -169,15 +182,18 @@
       ],
       "pixel_count": 155,
       "population": {
-        "1952": 1143065,
-        "1960": 1382366,
-        "1976": 1939907,
-        "1986": 2593269,
-        "1996": 3360229,
-        "2006": 4159368,
-        "2017": 5173714,
-        "2025": 5797951
-      }
+        "1951": 1060900,
+        "1957": 1484000,
+        "1960": 1685000,
+        "1966": 1978900,
+        "1976": 2464400,
+        "1986": 3248800,
+        "1996": 3994300,
+        "2006": 4737129,
+        "2017": 6171613,
+        "2023": 6878289
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_05_as_suways": {
       "name": "As Suways",
@@ -188,15 +204,18 @@
       ],
       "pixel_count": 120,
       "population": {
-        "1952": 107910,
-        "1960": 130500,
-        "1976": 185139,
-        "1986": 277478,
-        "1996": 357314,
-        "2006": 433174,
-        "2017": 569398,
-        "2025": 674382
-      }
+        "1951": 49700,
+        "1957": 163000,
+        "1960": 204000,
+        "1966": 264100,
+        "1976": 194000,
+        "1986": 326800,
+        "1996": 417527,
+        "2006": 510935,
+        "2017": 728180,
+        "2023": 792551
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_18_al_fayyum": {
       "name": "Al Fayyum",
@@ -207,15 +226,13 @@
       ],
       "pixel_count": 81,
       "population": {
-        "1952": 698803,
-        "1960": 845098,
-        "1976": 1195135,
-        "1986": 1659717,
-        "1996": 2204529,
-        "2006": 2810902,
-        "2017": 3634486,
-        "2025": 4175612
-      }
+        "1986": 1544047,
+        "1996": 1989772,
+        "2006": 2511027,
+        "2017": 3596954,
+        "2023": 4080645
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_10_al_isma_iliyah": {
       "name": "Al Isma`iliyah",
@@ -226,15 +243,16 @@
       ],
       "pixel_count": 78,
       "population": {
-        "1952": 283208,
-        "1960": 342497,
-        "1976": 476419,
-        "1986": 619447,
-        "1996": 787413,
-        "2006": 956040,
-        "2017": 1232139,
-        "2025": 1422486
-      }
+        "1960": 285000,
+        "1966": 344800,
+        "1976": 354000,
+        "1986": 544400,
+        "1996": 714800,
+        "2006": 942832,
+        "2017": 1303993,
+        "2023": 1452743
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_09_ash_sharqiyah": {
       "name": "Ash Sharqiyah",
@@ -245,15 +263,18 @@
       ],
       "pixel_count": 66,
       "population": {
-        "1952": 1634419,
-        "1960": 1976584,
-        "1976": 2764934,
-        "1986": 3620727,
-        "1996": 4895051,
-        "2006": 6166558,
-        "2017": 7989426,
-        "2025": 9310986
-      }
+        "1951": 1119500,
+        "1957": 1635000,
+        "1960": 1820000,
+        "1966": 2108000,
+        "1976": 2617900,
+        "1986": 3420100,
+        "1996": 4281100,
+        "2006": 5340058,
+        "2017": 7163824,
+        "2023": 7909342
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_19_bani_suwayf": {
       "name": "Bani Suwayf",
@@ -264,15 +285,18 @@
       ],
       "pixel_count": 69,
       "population": {
-        "1952": 684441,
-        "1960": 827729,
-        "1976": 1163097,
-        "1986": 1575195,
-        "1996": 2073347,
-        "2006": 2606130,
-        "2017": 3267812,
-        "2025": 3669995
-      }
+        "1951": 561200,
+        "1957": 793000,
+        "1960": 860000,
+        "1966": 927900,
+        "1976": 1110100,
+        "1986": 1443000,
+        "1996": 1859214,
+        "2006": 2290527,
+        "2017": 3154100,
+        "2023": 3592039
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_08_ad_daqahliyah": {
       "name": "Ad Daqahliyah",
@@ -283,15 +307,18 @@
       ],
       "pixel_count": 49,
       "population": {
-        "1952": 1628609,
-        "1960": 1969558,
-        "1976": 2759224,
-        "1986": 3620327,
-        "1996": 4671954,
-        "2006": 5735947,
-        "2017": 7052634,
-        "2025": 7886440
-      }
+        "1951": 1215700,
+        "1957": 1849000,
+        "1960": 2015000,
+        "1966": 2285300,
+        "1976": 2737300,
+        "1986": 3500500,
+        "1996": 4223900,
+        "2006": 4985187,
+        "2017": 6492381,
+        "2023": 7050004
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_12_kafr_ash_shaykh": {
       "name": "Kafr ash Shaykh",
@@ -302,15 +329,16 @@
       ],
       "pixel_count": 47,
       "population": {
-        "1952": 1008666,
-        "1960": 1219830,
-        "1976": 1729258,
-        "1986": 2386899,
-        "1996": 3074979,
-        "2006": 3774969,
-        "2017": 4585600,
-        "2025": 5069548
-      }
+        "1957": 832000,
+        "1960": 973000,
+        "1966": 1118500,
+        "1976": 1407200,
+        "1986": 1800100,
+        "1996": 2223700,
+        "2017": 3362185,
+        "2023": 3718316
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_24_qina": {
       "name": "Qina",
@@ -321,15 +349,18 @@
       ],
       "pixel_count": 48,
       "population": {
-        "1952": 1570243,
-        "1960": 1898973,
-        "1976": 2551469,
-        "1986": 2470609,
-        "1996": 2528640,
-        "2006": 2547400,
-        "2017": 3167869,
-        "2025": 4484859
-      }
+        "1951": 928300,
+        "1957": 1219000,
+        "1960": 1351000,
+        "1966": 1470800,
+        "1976": 1709300,
+        "1986": 2252300,
+        "1996": 2442016,
+        "2006": 3001494,
+        "2017": 3164281,
+        "2023": 3640916
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_15_al_qahirah": {
       "name": "Al Qahirah",
@@ -340,15 +371,18 @@
       ],
       "pixel_count": 44,
       "population": {
-        "1952": 1827817,
-        "1960": 2210471,
-        "1976": 2949066,
-        "1986": 3045168,
-        "1996": 3768313,
-        "2006": 4344570,
-        "2017": 5073244,
-        "2025": 5506879
-      }
+        "1951": 1307400,
+        "1957": 1726000,
+        "1960": 3349000,
+        "1966": 4219900,
+        "1976": 5074000,
+        "1986": 6052800,
+        "1996": 6801000,
+        "2006": 7786640,
+        "2017": 9539673,
+        "2023": 10248385
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_23_suhaj": {
       "name": "Suhaj",
@@ -359,15 +393,18 @@
       ],
       "pixel_count": 32,
       "population": {
-        "1952": 1051189,
-        "1960": 1271255,
-        "1976": 1789834,
-        "1986": 2380280,
-        "1996": 3019962,
-        "2006": 3660334,
-        "2017": 4421768,
-        "2025": 4863796
-      }
+        "1951": 1117900,
+        "1957": 1449000,
+        "1960": 1579000,
+        "1966": 1689400,
+        "1976": 1924800,
+        "1986": 2455100,
+        "1996": 3123100,
+        "2006": 3746377,
+        "2017": 4967409,
+        "2023": 5727271
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_25_asyut": {
       "name": "Asyut",
@@ -378,15 +415,18 @@
       ],
       "pixel_count": 34,
       "population": {
-        "1952": 944862,
-        "1960": 1142670,
-        "1976": 1593263,
-        "1986": 2079431,
-        "1996": 2704444,
-        "2006": 3354419,
-        "2017": 4172402,
-        "2025": 4684747
-      }
+        "1951": 1203900,
+        "1957": 1203000,
+        "1960": 1330000,
+        "1966": 1418200,
+        "1976": 1697400,
+        "1986": 2223000,
+        "1996": 2802334,
+        "2006": 3441597,
+        "2017": 4383289,
+        "2023": 5061934
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_14_al_iskandariyah": {
       "name": "Al Iskandariyah",
@@ -397,15 +437,18 @@
       ],
       "pixel_count": 37,
       "population": {
-        "1952": 641595,
-        "1960": 775913,
-        "1976": 992666,
-        "1986": 829017,
-        "1996": 1022422,
-        "2006": 1251250,
-        "2017": 1635493,
-        "2025": 1916437
-      }
+        "1951": 682100,
+        "1957": 1290000,
+        "1960": 1516000,
+        "1966": 1801100,
+        "1976": 2317700,
+        "1986": 2917300,
+        "1996": 3339100,
+        "2006": 4110015,
+        "2017": 5163750,
+        "2023": 5546663
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_22_al_gharbiyah": {
       "name": "Al Gharbiyah",
@@ -416,15 +459,18 @@
       ],
       "pixel_count": 28,
       "population": {
-        "1952": 1445772,
-        "1960": 1748444,
-        "1976": 2455075,
-        "1986": 3197832,
-        "1996": 4012365,
-        "2006": 4833303,
-        "2017": 5877429,
-        "2025": 6518737
-      }
+        "1951": 1963700,
+        "1957": 1567000,
+        "1960": 1715000,
+        "1966": 1901100,
+        "1976": 2293200,
+        "1986": 2871000,
+        "1996": 3406020,
+        "2006": 4010298,
+        "2017": 4999633,
+        "2023": 5439085
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_20_al_minufiyah": {
       "name": "Al Minufiyah",
@@ -435,15 +481,18 @@
       ],
       "pixel_count": 17,
       "population": {
-        "1952": 782686,
-        "1960": 946541,
-        "1976": 1328986,
-        "1986": 1779094,
-        "1996": 2325285,
-        "2006": 2887340,
-        "2017": 3618315,
-        "2025": 4087817
-      }
+        "1951": 1157400,
+        "1957": 1260000,
+        "1960": 1348000,
+        "1966": 1458000,
+        "1976": 1710800,
+        "1986": 2227100,
+        "1996": 2760400,
+        "2006": 3270404,
+        "2017": 4301601,
+        "2023": 4736945
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_21_al_qalyubiyah": {
       "name": "Al Qalyubiyah",
@@ -454,15 +503,18 @@
       ],
       "pixel_count": 14,
       "population": {
-        "1952": 2048472,
-        "1960": 2477320,
-        "1976": 3565158,
-        "1986": 5016154,
-        "1996": 6536946,
-        "2006": 7944186,
-        "2017": 9988836,
-        "2025": 11448504
-      }
+        "1951": 607300,
+        "1957": 758000,
+        "1960": 988000,
+        "1966": 1211800,
+        "1976": 1680800,
+        "1986": 2514200,
+        "1996": 3301200,
+        "2006": 4237003,
+        "2017": 5627420,
+        "2023": 6137688
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_11_dumyat": {
       "name": "Dumyat",
@@ -473,15 +525,18 @@
       ],
       "pixel_count": 8,
       "population": {
-        "1952": 235116,
-        "1960": 284337,
-        "1976": 396579,
-        "1986": 526281,
-        "1996": 690236,
-        "2006": 861177,
-        "2017": 1065845,
-        "2025": 1191234
-      }
+        "1951": 40300,
+        "1957": 333000,
+        "1960": 388000,
+        "1966": 431600,
+        "1976": 576300,
+        "1986": 741300,
+        "1996": 913555,
+        "2006": 1092316,
+        "2017": 1496765,
+        "2023": 1618239
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_07_bur_sa_id": {
       "name": "Bur Sa`id",
@@ -492,15 +547,18 @@
       ],
       "pixel_count": 5,
       "population": {
-        "1952": 2870,
-        "1960": 3470,
-        "1976": 4740,
-        "1986": 5631,
-        "1996": 7315,
-        "2006": 9110,
-        "2017": 11509,
-        "2025": 13051
-      }
+        "1951": 161800,
+        "1957": 416000,
+        "1960": 245000,
+        "1966": 283000,
+        "1976": 262800,
+        "1986": 399800,
+        "1996": 472300,
+        "2006": 570768,
+        "2017": 749371,
+        "2023": 791749
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     },
     "egypt_26_luxor": {
       "name": "Luxor",
@@ -511,15 +569,11 @@
       ],
       "pixel_count": 1,
       "population": {
-        "1952": 9339,
-        "1960": 11294,
-        "1976": 15515,
-        "1986": 19522,
-        "1996": 34350,
-        "2006": 94253,
-        "2017": 364976,
-        "2025": 836578
-      }
+        "2017": 1250209,
+        "2023": 1400640
+      },
+      "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
     }
-  }
+  },
+  "source": "Central Agency for Public Mobilization and Statistics (CAPMAS). *Population Censuses of Egypt (1937–2017) and Official Governorate Estimates (2023)*. Cairo: CAPMAS, 2024."
 }
