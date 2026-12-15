@@ -259,6 +259,18 @@
       hgis_and_svg_checked_unavailable: true,
       tier_justification: "Strictly local Africa Research Files archive mandated for Maghreb historical plates (zero web scraping for Africa); checked OHM Maghreb 1500-1918 (lacks Regency of Algiers internal Beylik subdivisions) and local atlas scan is a 4320x2432 raster JPEG.",
       geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/africa_algeria_ottoman/africa_algeria_ottoman.geojson"
+    },
+    {
+      plate_id: "egypt_khedivate_1880",
+      year: 1880,
+      era: "1805..1898",
+      title: "Subdivisions of the Khedivate of Egypt and Sudan under Khedive Ismail (1880 CE / 1302 AH: 37 ADM1 Mudiriyahs/Governorates/Ma'muriyahs + 9 ADM2 autonomous & sub-provincial districts)",
+      source_url: "local://histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/egypt_khedivate_1880_full.png",
+      image_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/raw_sources/plates/egypt_khedivate_1880_egypt.jpg",
+      acquisition_tier: "raster_traced",
+      hgis_and_svg_checked_unavailable: true,
+      tier_justification: "Directly traced from user-provided 1880 AD/1302 AH primary subdivision plates of Egypt proper and Egypt-Sudan under Khedive Ismail with TPS+ICP NE-10m coastline registration.",
+      geojson_path: "histmap/1.data_raw/population_regional/HANDBOOK/_shared/subadmin/parsed/egypt_khedivate_1880/egypt_khedivate_1880.geojson"
     }
   ]
 }
